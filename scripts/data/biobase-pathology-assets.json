@@ -1,0 +1,274 @@
+{
+  "source": "https://www.biobase.com/product-list/pathology-lab-equipments",
+  "scrapedAt": "2026-11-11",
+  "skippedDuplicates": [],
+  "skippedNonProducts": [
+    {
+      "source": "https://www.biobase.com/product/pathology-lab-equipment-flow-chart",
+      "reason": "Diagram alur laboratorium patologi, bukan produk"
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1531",
+      "name": "BIOBASE Slide & Paraffin Block Storage Cabinet BKC-E / BKC-SP Series",
+      "source": "https://www.biobase.com/product/slides-cabinet-bkc-e1-1-bkc-e2-1-bkc-e3",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604101452301413.jpg",
+        "file": "public/images/products/product-1531.jpg"
+      }
+    },
+    {
+      "id": "product-1532",
+      "name": "BIOBASE Paraffin Dispenser BK-RLY",
+      "source": "https://www.biobase.com/product/paraffin-dispenser-bk-rly",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210291400555676.jpg",
+        "file": "public/images/products/product-1532.jpg"
+      }
+    },
+    {
+      "id": "product-1533",
+      "name": "BIOBASE Automated Tissue Stainer BK-RS3",
+      "source": "https://www.biobase.com/product/automated-tissue-stainer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506271046396965.jpg",
+        "file": "public/images/products/product-1533.jpg"
+      }
+    },
+    {
+      "id": "product-1534",
+      "name": "BIOBASE Automated Tissue Stainer BK-RS1A",
+      "source": "https://www.biobase.com/product/automated-tissue-stainer-bk-rs1a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209021608107727.jpg",
+        "file": "public/images/products/product-1534.jpg"
+      }
+    },
+    {
+      "id": "product-1535",
+      "name": "BIOBASE Slide Dryer (Hot Plate) BH-I / BH-II",
+      "source": "https://www.biobase.com/product/slide-dryer-hot-plate",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604200842249307.jpg",
+        "file": "public/images/products/product-1535.jpg"
+      }
+    },
+    {
+      "id": "product-1536",
+      "name": "BIOBASE Tissue Flotation Water Bath BT-I / BT-III",
+      "source": "https://www.biobase.com/product/tissue-flotation-water-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605160908327177.jpg",
+        "file": "public/images/products/product-1536.jpg"
+      }
+    },
+    {
+      "id": "product-1537",
+      "name": "BIOBASE Tissue Flotation Water Bath & Slide Dryer BTH-I / BTH-III",
+      "source": "https://www.biobase.com/product/tissue-flotation-water-bath-slide-dryer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604200834320586.jpg",
+        "file": "public/images/products/product-1537.jpg"
+      }
+    },
+    {
+      "id": "product-1538",
+      "name": "BIOBASE Tissue Flotation Water Bath & Slide Dryer BTH-V",
+      "source": "https://www.biobase.com/product/tissue-flotation-water-bath-slide-dryer-bth-v",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604200832147054.jpg",
+        "file": "public/images/products/product-1538.jpg"
+      }
+    },
+    {
+      "id": "product-1539",
+      "name": "BIOBASE Tissue Flotation Water Bath & Slide Dryer BTH-VI",
+      "source": "https://www.biobase.com/product/tissue-flotation-water-bath-slide-dryer-bth-vi",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604200827495582.jpg",
+        "file": "public/images/products/product-1539.jpg"
+      }
+    },
+    {
+      "id": "product-1540",
+      "name": "BIOBASE Automatic Microtome BK-2228",
+      "source": "https://www.biobase.com/product/automatic-microtome-bk-2228",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181530376014.jpg",
+        "file": "public/images/products/product-1540.jpg"
+      }
+    },
+    {
+      "id": "product-1541",
+      "name": "BIOBASE Semi-Automatic Microtome BK-2238",
+      "source": "https://www.biobase.com/product/automatic-microtome-bk-2238",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181528328735.jpg",
+        "file": "public/images/products/product-1541.jpg"
+      }
+    },
+    {
+      "id": "product-1542",
+      "name": "BIOBASE Manual Rotary Microtome BK-2178",
+      "source": "https://www.biobase.com/product/automatic-microtome-bk-2178",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202307181704426912.jpg",
+        "file": "public/images/products/product-1542.jpg"
+      }
+    },
+    {
+      "id": "product-1543",
+      "name": "BIOBASE Manual Rotary Microtome BK-2258",
+      "source": "https://www.biobase.com/product/manual-rotary-microtome-bk-2258",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208171604572902.jpg",
+        "file": "public/images/products/product-1543.jpg"
+      }
+    },
+    {
+      "id": "product-1544",
+      "name": "BIOBASE Cryostat Microtome BK-2328",
+      "source": "https://www.biobase.com/product/cryostat-microtome-bk-2328",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181531526374.jpg",
+        "file": "public/images/products/product-1544.jpg"
+      }
+    },
+    {
+      "id": "product-1545",
+      "name": "BIOBASE Tissue Cooling Center BK-CPV",
+      "source": "https://www.biobase.com/product/tissue-cooling-center-bk-cpv",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604200821334865.jpg",
+        "file": "public/images/products/product-1545.jpg"
+      }
+    },
+    {
+      "id": "product-1546",
+      "name": "BIOBASE Tissue Embedding Center BK-TEV",
+      "source": "https://www.biobase.com/product/tissue-embedding-center",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181554348480.jpg",
+        "file": "public/images/products/product-1546.jpg"
+      }
+    },
+    {
+      "id": "product-1547",
+      "name": "BIOBASE Tissue Cooling Center BK-CPII",
+      "source": "https://www.biobase.com/product/tissue-cooling-center-bk-cpii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181549326321.jpg",
+        "file": "public/images/products/product-1547.jpg"
+      }
+    },
+    {
+      "id": "product-1548",
+      "name": "BIOBASE Tissue Embedding Center BK-TEII",
+      "source": "https://www.biobase.com/product/tissue-embedding-center-bk-teii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181541240348.jpg",
+        "file": "public/images/products/product-1548.jpg"
+      }
+    },
+    {
+      "id": "product-1549",
+      "name": "BIOBASE Tissue Cooling Center BK-CPIV",
+      "source": "https://www.biobase.com/product/tissue-cooling-center",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202302181046599352.jpg",
+        "file": "public/images/products/product-1549.jpg"
+      }
+    },
+    {
+      "id": "product-1550",
+      "name": "BIOBASE Tissue Embedding Center BK-TEI",
+      "source": "https://www.biobase.com/product/tissue-embedding-center-bk-tei",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411201611432153.jpg",
+        "file": "public/images/products/product-1550.jpg"
+      }
+    },
+    {
+      "id": "product-1551",
+      "name": "BIOBASE Automated Tissue Processor BK-TS6",
+      "source": "https://www.biobase.com/product/automated-tissue-processor-bk-ts6",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506271102528324.jpg",
+        "file": "public/images/products/product-1551.jpg"
+      }
+    },
+    {
+      "id": "product-1552",
+      "name": "BIOBASE Automated Tissue Processor BK-TS4",
+      "source": "https://www.biobase.com/product/automated-tissue-processor-bk-ts4",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506271101221497.jpg",
+        "file": "public/images/products/product-1552.jpg"
+      }
+    },
+    {
+      "id": "product-1553",
+      "name": "BIOBASE Automated Tissue Processor BK-TS2B",
+      "source": "https://www.biobase.com/product/automated-tissue-processor-bk-ts2b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202307251130156886.jpg",
+        "file": "public/images/products/product-1553.jpg"
+      }
+    },
+    {
+      "id": "product-1554",
+      "name": "BIOBASE Automated Tissue Processor BK-TS1B",
+      "source": "https://www.biobase.com/product/automated-tissue-processor-bk-ts1b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311201317035337.jpg",
+        "file": "public/images/products/product-1554.jpg"
+      }
+    },
+    {
+      "id": "product-1555",
+      "name": "BIOBASE Oxygen Bomb Calorimeter BK-1A / BK-1A+",
+      "source": "https://www.biobase.com/product/oxygen-bomb-calorimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510091602410708.jpg",
+        "file": "public/images/products/product-1555.jpg"
+      }
+    },
+    {
+      "id": "product-1556",
+      "name": "BIOBASE Automatic Cryostat Microtome BK-3000",
+      "source": "https://www.biobase.com/product/biobase-bk-3000-automatic-cryostat-microtome",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161559531866.jpg",
+        "file": "public/images/products/product-1556.jpg"
+      }
+    },
+    {
+      "id": "product-1557",
+      "name": "BIOBASE Paraffin Therapy Instrument BLL-15A",
+      "source": "https://www.biobase.com/product/paraffin-therapy-instrument",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311181348135463.jpg",
+        "file": "public/images/products/product-1557.jpg"
+      }
+    },
+    {
+      "id": "product-1558",
+      "name": "BIOBASE Manual Rotary Microtome BK-2218 / BK-2268",
+      "source": "https://www.biobase.com/product/biobase-bk-2250-bk-2218-bk-2268-manual-rotary-microtome",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205061601268221.jpg",
+        "file": "public/images/products/product-1558.jpg"
+      }
+    },
+    {
+      "id": "product-1559",
+      "name": "BIOBASE Automatic & Semi-automatic Microtome BK-2478 / BK-2488 / BK-2498",
+      "source": "https://www.biobase.com/product/biobase-bk-2478-automatic-and-semi-automatic-microtome-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161604254315.jpg",
+        "file": "public/images/products/product-1559.jpg"
+      }
+    }
+  ]
+}

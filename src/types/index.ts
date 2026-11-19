@@ -49,6 +49,14 @@ export type ProductInfoGroup = {
   note?: string;
 };
 
+/** Dokumen PDF tambahan pada halaman detail produk. */
+export type ProductDocument = {
+  /** Label tombol, mis. "Katalog Lengkap HERMLE (EN)". */
+  label: string;
+  /** Path file di /public, mis. "/brochures/hermle/katalog.pdf". */
+  url: string;
+};
+
 export type Product = {
   id: string;
   /** Slug URL unik: lowercase, tanpa spasi/karakter aneh. Dibuat otomatis dari nama produk. */
@@ -115,6 +123,11 @@ export type Product = {
    * Biarkan kosong bila brosur belum tersedia - tombol Download Brochure otomatis disembunyikan.
    */
   brochureUrl?: string;
+  /**
+   * Dokumen PDF pendukung selain brosur utama (mis. katalog rotor/aksesori).
+   * Opsional - tombolnya hanya tampil bila array terisi.
+   */
+  documents?: ProductDocument[];
   image: string;
   imageAlt: string;
 };

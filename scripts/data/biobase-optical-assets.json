@@ -1,0 +1,954 @@
+{
+  "source": "https://www.biobase.com/product-list/optical-instruments",
+  "scrapedAt": "2026-11-11",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/uvvis-spectrophotometer-bk-uv1600g-bk-v1600g",
+      "models": "BK-UV1600G / BK-V1600G",
+      "duplicateOf": "product-1488"
+    },
+    {
+      "source": "https://www.biobase.com/product/high-speed-automatic-polarimeter-bk-p532",
+      "models": "BK-P532",
+      "duplicateOf": "product-1493"
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1427",
+      "name": "BIOBASE Digital Biological Microscope DM-125 / DM-300M",
+      "source": "https://www.biobase.com/product/dm-125-dm-300m-lcd-digital-microscope-with-lcd-screen",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204221142427952.jpg",
+        "file": "public/images/products/product-1427.jpg"
+      }
+    },
+    {
+      "id": "product-1428",
+      "name": "BIOBASE Fluorescence Biological Microscope XY-1 / XY-2",
+      "source": "https://www.biobase.com/product/biobase-xy-1-trinocular-stereo-fluorescence-microscope-manufacturers",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301456153161.jpg",
+        "file": "public/images/products/product-1428.jpg"
+      }
+    },
+    {
+      "id": "product-1429",
+      "name": "BIOBASE Polarizing Biological Microscope BMP-107B / BMP-107T",
+      "source": "https://www.biobase.com/product/bmp-107t-trinocular-binocular-polarizing-biological-microscope-digital",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181019583403.jpg",
+        "file": "public/images/products/product-1429.jpg"
+      }
+    },
+    {
+      "id": "product-1430",
+      "name": "BIOBASE Fluorescence Biological Microscope BFM-100",
+      "source": "https://www.biobase.com/product/fluorescence-biological-microscope-bfm-100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261406507356.jpg",
+        "file": "public/images/products/product-1430.jpg"
+      }
+    },
+    {
+      "id": "product-1431",
+      "name": "BIOBASE Inverted Biological Microscope BMI-202",
+      "source": "https://www.biobase.com/product/inverted-biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205121651107068.jpg",
+        "file": "public/images/products/product-1431.jpg"
+      }
+    },
+    {
+      "id": "product-1432",
+      "name": "BIOBASE Multi-function Digital Biological Microscope BMM-1000 / BMM-2000",
+      "source": "https://www.biobase.com/product/biobase-bmm-1000-bmm-2000-multi-function-digital-biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181049483351.jpg",
+        "file": "public/images/products/product-1432.jpg"
+      }
+    },
+    {
+      "id": "product-1433",
+      "name": "BIOBASE Metallurgical Microscope MM-5000",
+      "source": "https://www.biobase.com/product/biobase-mm-5000-metallogical-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205141346567230.jpg",
+        "file": "public/images/products/product-1433.jpg"
+      }
+    },
+    {
+      "id": "product-1434",
+      "name": "BIOBASE Digital Laboratory Biological Microscope XS-208 Series",
+      "source": "https://www.biobase.com/product/biobase-xs-208-digital-laboratory-biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181056561108.jpg",
+        "file": "public/images/products/product-1434.jpg"
+      }
+    },
+    {
+      "id": "product-1435",
+      "name": "BIOBASE Laboratory Biological Microscope XSB Series",
+      "source": "https://www.biobase.com/product/laboratory-biological-microscope-xsb-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205141007023753.jpg",
+        "file": "public/images/products/product-1435.jpg"
+      }
+    },
+    {
+      "id": "product-1436",
+      "name": "BIOBASE Laboratory Biological Microscope BX-102B / BX-102C / BX-103C",
+      "source": "https://www.biobase.com/product/laboratory-biological-microscope-bx-102b-bx-102c-bx-103c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205141034153378.jpg",
+        "file": "public/images/products/product-1436.jpg"
+      }
+    },
+    {
+      "id": "product-1437",
+      "name": "BIOBASE Laboratory Biological Microscope BX-101A / BX-101B / BX-102A",
+      "source": "https://www.biobase.com/product/laboratory-biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205141034164090.jpg",
+        "file": "public/images/products/product-1437.jpg"
+      }
+    },
+    {
+      "id": "product-1438",
+      "name": "BIOBASE Metallurgical Microscope XJD-100 / XJD-200 / XDS-1 / 4XC",
+      "source": "https://www.biobase.com/product/biobase-xjd-100-xjd-200-xds-1-optical-metallurgical-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411091551494112.jpg",
+        "file": "public/images/products/product-1438.jpg"
+      }
+    },
+    {
+      "id": "product-1439",
+      "name": "BIOBASE Stereo Zoom Microscope SZM-45 / SZM-45T & Stereo Microscope ST-20 / ST-40 / ST-60",
+      "source": "https://www.biobase.com/product/biobase-szm-45-szm-45t-binocular-trinocular-stereo-zoom-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181118500353.jpg",
+        "file": "public/images/products/product-1439.jpg"
+      }
+    },
+    {
+      "id": "product-1440",
+      "name": "BIOBASE Stereo Zoom Microscope SZM-XTZD",
+      "source": "https://www.biobase.com/product/stereo-zoom-microscope-szm-xtzd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202501091751176727.jpg",
+        "file": "public/images/products/product-1440.jpg"
+      }
+    },
+    {
+      "id": "product-1441",
+      "name": "BIOBASE Stereo Zoom Microscope SZM-E Series",
+      "source": "https://www.biobase.com/product/stereo-zoom-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604141418112902.jpg",
+        "file": "public/images/products/product-1441.jpg"
+      }
+    },
+    {
+      "id": "product-1442",
+      "name": "BIOBASE Atomic Absorption Spectrophotometer BK-AA860B Pro",
+      "source": "https://www.biobase.com/product/atomic-absorption-spectrophotometer-bk-aa860b-pro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506211506100570.jpg",
+        "file": "public/images/products/product-1442.jpg"
+      }
+    },
+    {
+      "id": "product-1443",
+      "name": "BIOBASE Atomic Absorption Spectrophotometer BK-AA3618 / BK-AA3638 / BK-AA3668",
+      "source": "https://www.biobase.com/product/atomic-absorption-spectrophotometer-bk-aa3618-bk-aa3638-bk-aa3668",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603051444147800.jpg",
+        "file": "public/images/products/product-1443.jpg"
+      }
+    },
+    {
+      "id": "product-1444",
+      "name": "BIOBASE Atomic Absorption Spectrophotometer BK-AA220AES",
+      "source": "https://www.biobase.com/product/atomic-absorption-spectrophotometer-bk-aa220aes",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506161511187679.jpg",
+        "file": "public/images/products/product-1444.jpg"
+      }
+    },
+    {
+      "id": "product-1445",
+      "name": "BIOBASE Atomic Absorption Spectrophotometer BK-AA180B",
+      "source": "https://www.biobase.com/product/atomic-absorption-spectrophotometer-bk-aa180b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506161111379143.jpg",
+        "file": "public/images/products/product-1445.jpg"
+      }
+    },
+    {
+      "id": "product-1446",
+      "name": "BIOBASE Atomic Absorption Spectrophotometer BK-AA4530F",
+      "source": "https://www.biobase.com/product/bk-aa4530f-atomic-absorption-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210201722583234.jpg",
+        "file": "public/images/products/product-1446.jpg"
+      }
+    },
+    {
+      "id": "product-1447",
+      "name": "BIOBASE Atomic Absorption Spectrophotometer BK-AA320N",
+      "source": "https://www.biobase.com/product/biobase-bk-aa320n-atomic-absorption-spectrophotometer-aas",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304201342011341.jpg",
+        "file": "public/images/products/product-1447.jpg"
+      }
+    },
+    {
+      "id": "product-1448",
+      "name": "BIOBASE Near Infrared NIR Spectrophotometer BK-S430",
+      "source": "https://www.biobase.com/product/biobase-bk-s430-grating-monochromator-near-infrared-nir-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510241646076288.jpg",
+        "file": "public/images/products/product-1448.jpg"
+      }
+    },
+    {
+      "id": "product-1449",
+      "name": "BIOBASE Fluorescence Spectrophotometer BK-F96PRO / BK-F93",
+      "source": "https://www.biobase.com/product/biobase-bk-f96pro-fluorescence-spectrophotometer-for-jewelry-gems",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509261605572955.jpg",
+        "file": "public/images/products/product-1449.jpg"
+      }
+    },
+    {
+      "id": "product-1450",
+      "name": "BIOBASE Biological Microscope BM-Z102 / BM-Z104 / BM-Z106 / BM-Z110 / BM-Z112",
+      "source": "https://www.biobase.com/product/biological-microscope-bm-z102-bm-f104-bm-z106-bm-z110-bm-z112",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407301753143759.jpg",
+        "file": "public/images/products/product-1450.jpg"
+      }
+    },
+    {
+      "id": "product-1451",
+      "name": "BIOBASE FT-IR Spectrometer BKFT-530A / BKFT-530APro",
+      "source": "https://www.biobase.com/product/ft-ir-spectrometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506251708473274.jpg",
+        "file": "public/images/products/product-1451.jpg"
+      }
+    },
+    {
+      "id": "product-1452",
+      "name": "BIOBASE Flame Spectrophotometer BK-FP Series",
+      "source": "https://www.biobase.com/product/biobase-bk-fp-series-lab-flame-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202501081403374008.jpg",
+        "file": "public/images/products/product-1452.jpg"
+      }
+    },
+    {
+      "id": "product-1453",
+      "name": "BIOBASE Flame Photometer BK-FP B Series",
+      "source": "https://www.biobase.com/product/flame-photometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512251622266919.jpg",
+        "file": "public/images/products/product-1453.jpg"
+      }
+    },
+    {
+      "id": "product-1454",
+      "name": "BIOBASE Biological Microscope BM-F Series",
+      "source": "https://www.biobase.com/product/biological-microscopebm-f101-bm-f102-bm-f103-bm-f104-bm-f105-bm-f106-bm-f108",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407301442350591.jpg",
+        "file": "public/images/products/product-1454.jpg"
+      }
+    },
+    {
+      "id": "product-1455",
+      "name": "BIOBASE Biological Microscope BM-B Series",
+      "source": "https://www.biobase.com/product/biological-microscopebm-bm-b100-bm-b101-bm-b102-bm-b103-bm-b104-bm-b105-bm-b106-bm-b108",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407301747466078.jpg",
+        "file": "public/images/products/product-1455.jpg"
+      }
+    },
+    {
+      "id": "product-1456",
+      "name": "BIOBASE Biological Microscope BM-A106 / BM-A118 / BM-A206 / BM-T300 / BM-T310",
+      "source": "https://www.biobase.com/product/biological-microscope-bm-a106-bm-a118-bm-a206",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407301757101876.jpg",
+        "file": "public/images/products/product-1456.jpg"
+      }
+    },
+    {
+      "id": "product-1457",
+      "name": "BIOBASE Micro-Volume UV/VIS Spectrophotometer BK-CW1000 / BK-CW2000",
+      "source": "https://www.biobase.com/product/micro-volume-uvvis-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210171158305517.jpg",
+        "file": "public/images/products/product-1457.jpg"
+      }
+    },
+    {
+      "id": "product-1458",
+      "name": "BIOBASE Micro-Volume UV/VIS Spectrophotometer BK-CW2000B",
+      "source": "https://www.biobase.com/product/micro-volume-uvvis-spectrophotometer-bk-cw2000b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609121308273627.jpg",
+        "file": "public/images/products/product-1458.jpg"
+      }
+    },
+    {
+      "id": "product-1459",
+      "name": "BIOBASE Biological Microscope BBM-17 / BBM-17A / BBM-17AP / BBM-17AD",
+      "source": "https://www.biobase.com/product/biological-microscope-bbm-17-bbm-17a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309071116461797.jpg",
+        "file": "public/images/products/product-1459.jpg"
+      }
+    },
+    {
+      "id": "product-1460",
+      "name": "BIOBASE Micro-Volume UV/VIS Spectrophotometer BK-CW1000B",
+      "source": "https://www.biobase.com/product/micro-volume-uvvis-spectrophotometer-bk-cw1000b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202607171709497607.jpg",
+        "file": "public/images/products/product-1460.jpg"
+      }
+    },
+    {
+      "id": "product-1461",
+      "name": "BIOBASE Combination Emergency Shower Eye Washer SEW-C1 / SEW-C2",
+      "source": "https://www.biobase.com/product/combination-emergency-shower-eye-washer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609121148495153.jpg",
+        "file": "public/images/products/product-1461.jpg"
+      }
+    },
+    {
+      "id": "product-1462",
+      "name": "BIOBASE Deck Mounted Eye Washer EW-DM1 / EW-DM2",
+      "source": "https://www.biobase.com/product/deck-mounted-eye-washer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241038466899.jpg",
+        "file": "public/images/products/product-1462.jpg"
+      }
+    },
+    {
+      "id": "product-1463",
+      "name": "BIOBASE Wall Mounted Eye Washer & Shower Eye Washer S-WM2 / S-CM3 / SEW-WM1",
+      "source": "https://www.biobase.com/product/wall-mounted-shower-eye-washe-s-wm2-s-cm3-sew-wm1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609121141275583.jpg",
+        "file": "public/images/products/product-1463.jpg"
+      }
+    },
+    {
+      "id": "product-1464",
+      "name": "BIOBASE Digital Microscope BXTV Series / BXM-1B",
+      "source": "https://www.biobase.com/product/digital-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202501031531433734.jpg",
+        "file": "public/images/products/product-1464.jpg"
+      }
+    },
+    {
+      "id": "product-1465",
+      "name": "BIOBASE Stereo Zoom Microscope BSM-3000B / BSM-3000C",
+      "source": "https://www.biobase.com/product/stereo-zoom-microscope-bsm-3000b-bsm-3000c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071335051173.jpg",
+        "file": "public/images/products/product-1465.jpg"
+      }
+    },
+    {
+      "id": "product-1466",
+      "name": "BIOBASE Biological Microscope BBM-7130B / BBM-7130C",
+      "source": "https://www.biobase.com/product/biological-microscope-bbm-7130b-bbm-7130c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071332194855.jpg",
+        "file": "public/images/products/product-1466.jpg"
+      }
+    },
+    {
+      "id": "product-1467",
+      "name": "BIOBASE Biological Microscope BBM-3310B / BBM-3310C",
+      "source": "https://www.biobase.com/product/biological-microscope-bbm-3310b-bbm-3310c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071328526403.jpg",
+        "file": "public/images/products/product-1467.jpg"
+      }
+    },
+    {
+      "id": "product-1468",
+      "name": "BIOBASE Biological Microscope BBM-3210 Series",
+      "source": "https://www.biobase.com/product/biological-microscope-bbm-3210a-bbm-3210b-bbm-3210c-bbm-3210e-bbm-3210f",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071324577795.jpg",
+        "file": "public/images/products/product-1468.jpg"
+      }
+    },
+    {
+      "id": "product-1469",
+      "name": "BIOBASE Biological Microscope BBM-3110 Series",
+      "source": "https://www.biobase.com/product/biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071311133065.jpg",
+        "file": "public/images/products/product-1469.jpg"
+      }
+    },
+    {
+      "id": "product-1470",
+      "name": "BIOBASE Digital Biological Microscope BM-2CBAD / BM-2CBAP / BM-8CAD / BM-8CAP",
+      "source": "https://www.biobase.com/product/biological-microscope-bm-2cbad-bm-2cbap-bm-8cad-bm-8cap",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411111015089168.jpg",
+        "file": "public/images/products/product-1470.jpg"
+      }
+    },
+    {
+      "id": "product-1471",
+      "name": "BIOBASE Teaching Microscope BBM-18F2 / BBM-18F3 / BBM-18F5",
+      "source": "https://www.biobase.com/product/teaching-microscope-bbm-18f2-bbm-18f3-bbm-18f5",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408151637116126.jpg",
+        "file": "public/images/products/product-1471.jpg"
+      }
+    },
+    {
+      "id": "product-1472",
+      "name": "BIOBASE Trinocular Inverted Microscope BMI-37XC / BMI-37XE",
+      "source": "https://www.biobase.com/product/trinocular-inverted-microscope-bmi-37xc-bmi-37xe",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504101703445111.jpg",
+        "file": "public/images/products/product-1472.jpg"
+      }
+    },
+    {
+      "id": "product-1473",
+      "name": "BIOBASE Digital Biological Microscope DM-18NS",
+      "source": "https://www.biobase.com/product/digital-biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309070934079145.jpg",
+        "file": "public/images/products/product-1473.jpg"
+      }
+    },
+    {
+      "id": "product-1474",
+      "name": "BIOBASE Trinocular UIS Biological Microscope BM-20A / BM-20AD",
+      "source": "https://www.biobase.com/product/trinocular-uis-biological-microscope-bm-20a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309131042376528.jpg",
+        "file": "public/images/products/product-1474.jpg"
+      }
+    },
+    {
+      "id": "product-1475",
+      "name": "BIOBASE Medical Biological Microscope BM-8C / BM-8CA",
+      "source": "https://www.biobase.com/product/medical-trinocular-biological-microscope-bm-8ca",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606151330046884.jpg",
+        "file": "public/images/products/product-1475.jpg"
+      }
+    },
+    {
+      "id": "product-1476",
+      "name": "BIOBASE Biological Microscope BM-2CA / BM-2CBA",
+      "source": "https://www.biobase.com/product/biological-microscope-bm-2ca",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309121710336287.jpg",
+        "file": "public/images/products/product-1476.jpg"
+      }
+    },
+    {
+      "id": "product-1477",
+      "name": "BIOBASE UV/VIS Spectrophotometer BK-UV1000 / BK-V1000 / BK-UV1200 / BK-V1200",
+      "source": "https://www.biobase.com/product/uvvis-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408091526090526.jpg",
+        "file": "public/images/products/product-1477.jpg"
+      }
+    },
+    {
+      "id": "product-1478",
+      "name": "BIOBASE Inverted Biological Microscope BMI-100",
+      "source": "https://www.biobase.com/product/biobase-bmi-100-inverted-biological-microscope-trinocular",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181022223621.jpg",
+        "file": "public/images/products/product-1478.jpg"
+      }
+    },
+    {
+      "id": "product-1479",
+      "name": "BIOBASE Fluorescence Biological Microscope BFM-37XYIII",
+      "source": "https://www.biobase.com/product/fluorescence-biological-microscope-bm-37xyiii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606150842271706.jpg",
+        "file": "public/images/products/product-1479.jpg"
+      }
+    },
+    {
+      "id": "product-1480",
+      "name": "BIOBASE Built-in Camera Biological Microscope BMB-117M / BMB-300M",
+      "source": "https://www.biobase.com/product/build-in-camera-biological-microscope-bmb-117m-bmb-300m",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412301719412159.jpg",
+        "file": "public/images/products/product-1480.jpg"
+      }
+    },
+    {
+      "id": "product-1481",
+      "name": "BIOBASE UV-Vis-NIR Spectrophotometer BK-UN600PLUS",
+      "source": "https://www.biobase.com/product/uv-vis-nir-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202607291150290152.jpg",
+        "file": "public/images/products/product-1481.jpg"
+      }
+    },
+    {
+      "id": "product-1482",
+      "name": "BIOBASE Double Beam Scanning UV/VIS Spectrophotometer BK-D560 / BK-D580 / BK-D590",
+      "source": "https://www.biobase.com/product/biobase-bk-d560-uv-vis-visible-double-beam-scanning-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503221428428896.jpg",
+        "file": "public/images/products/product-1482.jpg"
+      }
+    },
+    {
+      "id": "product-1483",
+      "name": "BIOBASE Automatic Polarimeter BK-P1 / BK-P2",
+      "source": "https://www.biobase.com/product/biobase-bk-p1-bk-p2-bk-p3-digital-sugar-auto-polarimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161657328025.jpg",
+        "file": "public/images/products/product-1483.jpg"
+      }
+    },
+    {
+      "id": "product-1484",
+      "name": "BIOBASE Double Beam Scanning UV/VIS Spectrophotometer BK-D2800G",
+      "source": "https://www.biobase.com/product/double-beam-scanning-uv-vis-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605050936338732.jpg",
+        "file": "public/images/products/product-1484.jpg"
+      }
+    },
+    {
+      "id": "product-1485",
+      "name": "BIOBASE Fluorescence Biological Microscope BFM-13CYII",
+      "source": "https://www.biobase.com/product/fluorescence-biological-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606150826267672.jpg",
+        "file": "public/images/products/product-1485.jpg"
+      }
+    },
+    {
+      "id": "product-1486",
+      "name": "BIOBASE Fluorescence Biological Microscope BFM-21AYFIV",
+      "source": "https://www.biobase.com/product/fluorescence-biological-microscope-bfm-21ayfiv",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606150836230039.jpg",
+        "file": "public/images/products/product-1486.jpg"
+      }
+    },
+    {
+      "id": "product-1487",
+      "name": "BIOBASE Economical Biological Microscope BME-500D / BME-20E / BME-30SM / BME-500V",
+      "source": "https://www.biobase.com/product/economical-biological-microscope-bme-500d-bme-20e-bme-30sm-bme-500v",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605131520163682.jpg",
+        "file": "public/images/products/product-1487.jpg"
+      }
+    },
+    {
+      "id": "product-1488",
+      "name": "BIOBASE UV/VIS Spectrophotometer BK-V / BK-UV G Series",
+      "source": "https://www.biobase.com/product/uvvis-spectrophotometer-bk-v-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503311533502748.jpg",
+        "file": "public/images/products/product-1488.jpg"
+      }
+    },
+    {
+      "id": "product-1489",
+      "name": "BIOBASE FT-IR Spectrometer BKFT-20",
+      "source": "https://www.biobase.com/product/ft-ir-spectrometer-bkft-20",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511241548215723.jpg",
+        "file": "public/images/products/product-1489.jpg"
+      }
+    },
+    {
+      "id": "product-1490",
+      "name": "BIOBASE Benchtop Grating Spectrophotometer BK-GS821",
+      "source": "https://www.biobase.com/product/benchtop-grating-spectrophotometer-bk-gs821",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409231527225462.jpg",
+        "file": "public/images/products/product-1490.jpg"
+      }
+    },
+    {
+      "id": "product-1491",
+      "name": "BIOBASE Micro-Volume UV/VIS Spectrophotometer BK-CW500P",
+      "source": "https://www.biobase.com/product/micro-volume-uvvis-spectrophotometer-bk-cw500p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604301638581398.jpg",
+        "file": "public/images/products/product-1491.jpg"
+      }
+    },
+    {
+      "id": "product-1492",
+      "name": "BIOBASE UV/VIS Spectrophotometer UV-1100",
+      "source": "https://www.biobase.com/product/uvvis-spectrophotometer-uv-1100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403140930194796.jpg",
+        "file": "public/images/products/product-1492.jpg"
+      }
+    },
+    {
+      "id": "product-1493",
+      "name": "BIOBASE High Speed Automatic Polarimeter BK-P532 / BK-P533A",
+      "source": "https://www.biobase.com/product/high-speed-automatic-polarimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241341559307.jpg",
+        "file": "public/images/products/product-1493.jpg"
+      }
+    },
+    {
+      "id": "product-1494",
+      "name": "BIOBASE Automatic Refractometer BK-R30",
+      "source": "https://www.biobase.com/product/refractometer-bk-r30",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406241607446748.jpg",
+        "file": "public/images/products/product-1494.jpg"
+      }
+    },
+    {
+      "id": "product-1495",
+      "name": "BIOBASE Automatic Digital Refractometer BK-R756",
+      "source": "https://www.biobase.com/product/automatic-digital-refractometer-bk-r756",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311070954438637.jpg",
+        "file": "public/images/products/product-1495.jpg"
+      }
+    },
+    {
+      "id": "product-1496",
+      "name": "BIOBASE Abbe Digital Refractometer BK-RZT / BK-R2S",
+      "source": "https://www.biobase.com/product/biobase-bk-rzt-bk-r2s-abbe-digital-honey-refractometer-honey",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507291614180992.jpg",
+        "file": "public/images/products/product-1496.jpg"
+      }
+    },
+    {
+      "id": "product-1497",
+      "name": "BIOBASE Portable Refractometer BK-PR Series",
+      "source": "https://www.biobase.com/product/biobase-portbale-auto-digital-refractometer-handheld-sugar-optical",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021141392449.jpg",
+        "file": "public/images/products/product-1497.jpg"
+      }
+    },
+    {
+      "id": "product-1498",
+      "name": "BIOBASE Portable Digital Refractometer PDR-WN / PDR-K / PDR-C Series",
+      "source": "https://www.biobase.com/product/portable-digital-refractometers",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507231533576888.jpg",
+        "file": "public/images/products/product-1498.jpg"
+      }
+    },
+    {
+      "id": "product-1499",
+      "name": "BIOBASE Portable Digital Refractometer PDR / PDR-F Series",
+      "source": "https://www.biobase.com/product/portable-digital-refractometers-pdr-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261450134797.jpg",
+        "file": "public/images/products/product-1499.jpg"
+      }
+    },
+    {
+      "id": "product-1500",
+      "name": "BIOBASE Disc Polarimeter BK-P4 / BK-P4L",
+      "source": "https://www.biobase.com/product/biobase-bk-p4-manual-measure-disc-polarimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509181447136145.jpg",
+        "file": "public/images/products/product-1500.jpg"
+      }
+    },
+    {
+      "id": "product-1501",
+      "name": "BIOBASE Digital Automatic Polarimeter BK-P2S / BK-P2B",
+      "source": "https://www.biobase.com/product/biobase-bk-p2s-bk-p2b-digital-polarimeter-automatic",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161658585284.jpg",
+        "file": "public/images/products/product-1501.jpg"
+      }
+    },
+    {
+      "id": "product-1502",
+      "name": "BIOBASE Automatic Digital Polarimeter BK-P610",
+      "source": "https://www.biobase.com/product/automatic-digital-polarimeter-bk-p610",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202404171140350551.jpg",
+        "file": "public/images/products/product-1502.jpg"
+      }
+    },
+    {
+      "id": "product-1503",
+      "name": "BIOBASE Automatic Polarimeter BK-P210",
+      "source": "https://www.biobase.com/product/automatic-polarimeter-bk-p210",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202404171138535564.jpg",
+        "file": "public/images/products/product-1503.jpg"
+      }
+    },
+    {
+      "id": "product-1504",
+      "name": "BIOBASE Automatic Polarimeter BK-P3",
+      "source": "https://www.biobase.com/product/automatic-polarimeter-bk-p3",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507231613408797.jpg",
+        "file": "public/images/products/product-1504.jpg"
+      }
+    },
+    {
+      "id": "product-1505",
+      "name": "BIOBASE UV/VIS Spectrophotometer BK-UV1800 / BK-UV1600 / BK-V1800 / BK-V1600",
+      "source": "https://www.biobase.com/product/biobase-bk-uv1800-bk-uv1600-uv-vis-visible-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503201638343872.jpg",
+        "file": "public/images/products/product-1505.jpg"
+      }
+    },
+    {
+      "id": "product-1506",
+      "name": "BIOBASE Scanning UV/VIS Spectrophotometer BK-UV1900 / BK-V1900",
+      "source": "https://www.biobase.com/product/biobase-bk-uv1900-bk-v1900-scanning-uv-vis-visible-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503201640087861.jpg",
+        "file": "public/images/products/product-1506.jpg"
+      }
+    },
+    {
+      "id": "product-1507",
+      "name": "BIOBASE Scanning UV/VIS Spectrophotometer BK-S360 / BK-S380 / BK-S390",
+      "source": "https://www.biobase.com/product/scanning-uvvis-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210201607251139.jpg",
+        "file": "public/images/products/product-1507.jpg"
+      }
+    },
+    {
+      "id": "product-1508",
+      "name": "BIOBASE Optional Polarimeter Accessories",
+      "source": "https://www.biobase.com/product/optional-polarimeter-accessories",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507231656351270.jpg",
+        "file": "public/images/products/product-1508.jpg"
+      }
+    },
+    {
+      "id": "product-1509",
+      "name": "BIOBASE Removable Eye Washer & Wall Mounted Eye Washer EW-R2 / EW-R3 / EW-WN1",
+      "source": "https://www.biobase.com/product/removable-eye-washer-wall-mounted-eye-washer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241043060453.jpg",
+        "file": "public/images/products/product-1509.jpg"
+      }
+    },
+    {
+      "id": "product-1510",
+      "name": "BIOBASE Atomic Force Microscope BK-AFM1000",
+      "source": "https://www.biobase.com/product/atomic-force-microscopy",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409061448212972.jpg",
+        "file": "public/images/products/product-1510.jpg"
+      }
+    },
+    {
+      "id": "product-1511",
+      "name": "BIOBASE Inverted Biological Microscope BMI-39XD",
+      "source": "https://www.biobase.com/product/inverted-biological-microscope-bmi-39xd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309211146241995.jpg",
+        "file": "public/images/products/product-1511.jpg"
+      }
+    },
+    {
+      "id": "product-1512",
+      "name": "BIOBASE UV-VIS Spectrophotometer Accessories",
+      "source": "https://www.biobase.com/product/uv-vis-spectrophotometer-accessories",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503221518417054.jpg",
+        "file": "public/images/products/product-1512.jpg"
+      }
+    },
+    {
+      "id": "product-1513",
+      "name": "BIOBASE Micro-Volume UV/VIS Spectrophotometer BK-CW500",
+      "source": "https://www.biobase.com/product/micro-volume-uvvis-spectrophotometer-bk-cw500",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503181601107057.jpg",
+        "file": "public/images/products/product-1513.jpg"
+      }
+    },
+    {
+      "id": "product-1514",
+      "name": "BIOBASE Automatic Refractometer BK-R670",
+      "source": "https://www.biobase.com/product/biobase-bk-r670-automatic-refractometer-refractometers",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161640434527.jpg",
+        "file": "public/images/products/product-1514.jpg"
+      }
+    },
+    {
+      "id": "product-1515",
+      "name": "BIOBASE Double Beam Scanning UV/VIS Spectrophotometer BK-D2600",
+      "source": "https://www.biobase.com/product/double-beam-scanning-uvvis-spectrophotometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408261421489356.jpg",
+        "file": "public/images/products/product-1515.jpg"
+      }
+    },
+    {
+      "id": "product-1516",
+      "name": "BIOBASE UV-Vis Spectrophotometer BK-D9X",
+      "source": "https://www.biobase.com/product/uv-vis-spectrophotometer-bk-d9x",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408171021252999.jpg",
+        "file": "public/images/products/product-1516.jpg"
+      }
+    },
+    {
+      "id": "product-1517",
+      "name": "BIOBASE UV/VIS Spectrophotometer BK-V2001 / BK-UV2002 / BK-V2003 / BK-UV2004 / BK-UV2006",
+      "source": "https://www.biobase.com/product/uvvis-spectrophotometer-bk-v2001-bk-uv2002-bk-v2003-bk-uv2004-bk-uv2006",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408112119546320.jpg",
+        "file": "public/images/products/product-1517.jpg"
+      }
+    },
+    {
+      "id": "product-1518",
+      "name": "BIOBASE NIR Spectrometer BK-S450",
+      "source": "https://www.biobase.com/product/nir-spectrometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408112101130905.jpg",
+        "file": "public/images/products/product-1518.jpg"
+      }
+    },
+    {
+      "id": "product-1519",
+      "name": "BIOBASE Stereo Microscope BM-12TC",
+      "source": "https://www.biobase.com/product/stereo-microscope-bm-12tc",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407161634358004.jpg",
+        "file": "public/images/products/product-1519.jpg"
+      }
+    },
+    {
+      "id": "product-1520",
+      "name": "BIOBASE Trinocular Phase Contrast Microscope BM-PH",
+      "source": "https://www.biobase.com/product/three-eye-phase-contrast-microscope-bm-ph",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407121645235949.jpg",
+        "file": "public/images/products/product-1520.jpg"
+      }
+    },
+    {
+      "id": "product-1521",
+      "name": "BIOBASE Touch Screen UV/Vis Spectrophotometer BK-UV6T",
+      "source": "https://www.biobase.com/product/touch-screen-uvvis-spectrophotometer-bk-uv6t",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403231525255471.jpg",
+        "file": "public/images/products/product-1521.jpg"
+      }
+    },
+    {
+      "id": "product-1522",
+      "name": "BIOBASE Trinocular Inverted Microscope BK-TIM37XC",
+      "source": "https://www.biobase.com/product/trinocular-inverted-microscope-bk-tim37xc",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309130932468953.jpg",
+        "file": "public/images/products/product-1522.jpg"
+      }
+    },
+    {
+      "id": "product-1523",
+      "name": "BIOBASE Visual Disc Polarimeter BK-P4S",
+      "source": "https://www.biobase.com/product/visual-disc-polarimeter-bk-p4s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202302070950262172.jpg",
+        "file": "public/images/products/product-1523.jpg"
+      }
+    },
+    {
+      "id": "product-1524",
+      "name": "BIOBASE Zoom Stereo Microscope SZM-608T",
+      "source": "https://www.biobase.com/product/zoom-stereo-microscope-szm-608t",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212142223269955.jpg",
+        "file": "public/images/products/product-1524.jpg"
+      }
+    },
+    {
+      "id": "product-1525",
+      "name": "BIOBASE Laboratory Biological Microscope BMR-620",
+      "source": "https://www.biobase.com/product/laboratory-biological-microscope-bmr-620",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212142220518579.jpg",
+        "file": "public/images/products/product-1525.jpg"
+      }
+    },
+    {
+      "id": "product-1526",
+      "name": "BIOBASE Laboratory Biological Microscope BMR-300",
+      "source": "https://www.biobase.com/product/laboratory-biological-microscope-bmr-300",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212141818006132.jpg",
+        "file": "public/images/products/product-1526.jpg"
+      }
+    },
+    {
+      "id": "product-1527",
+      "name": "BIOBASE Laboratory Biological Microscope DM-800M",
+      "source": "https://www.biobase.com/product/laboratory-biological-microscope-dm-800m",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212141814001223.jpg",
+        "file": "public/images/products/product-1527.jpg"
+      }
+    },
+    {
+      "id": "product-1528",
+      "name": "BIOBASE Automatic Polarimeter BK-P810 / BK-P850 Series",
+      "source": "https://www.biobase.com/product/polarimeter-bk-p-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261519402155.jpg",
+        "file": "public/images/products/product-1528.jpg"
+      }
+    },
+    {
+      "id": "product-1529",
+      "name": "BIOBASE Benchtop Grating Spectrophotometer BK-GS6060",
+      "source": "https://www.biobase.com/product/benchtop-grating-spectrophotometer-bk-gs6060",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261423038154.jpg",
+        "file": "public/images/products/product-1529.jpg"
+      }
+    },
+    {
+      "id": "product-1530",
+      "name": "BIOBASE Inverted Microscope XDS-403 / NIB-100",
+      "source": "https://www.biobase.com/product/inverted-microscope",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205141132451819.jpg",
+        "file": "public/images/products/product-1530.jpg"
+      }
+    }
+  ]
+}

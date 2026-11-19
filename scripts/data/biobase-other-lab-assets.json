@@ -1,0 +1,1748 @@
+{
+  "source": "https://www.biobase.com/product-list/other-lab-equipments",
+  "scrapedAt": "2026-11-12",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/morgue-freezer-bk-xg1-bk-xg2-bk-xg3-bk-xg4-bk-xg6",
+      "models": [
+        "BK-XG1",
+        "BK-XG2",
+        "BK-XG3",
+        "BK-XG4",
+        "BK-XG6"
+      ],
+      "duplicateOf": "product-1696 (katalog yang sudah ada)"
+    },
+    {
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-80lh",
+      "models": [
+        "SCSJ-II-80LPro"
+      ],
+      "duplicateOf": "product-1732 (SCSJ-II-80LPro / 100LPro, batch ini)",
+      "note": "Halaman ini mencantumkan ukuran eksternal 690 × 455 × 1125 mm dan DI outlet × 2, berbeda dari halaman SCSJ-II-80LPro/100LPro; perlu verifikasi."
+    },
+    {
+      "source": "https://www.biobase.com/product/deep-well-plate",
+      "models": [
+        "802121",
+        "802123",
+        "802124",
+        "802125"
+      ],
+      "duplicateOf": "product-1876 (Magnetic Rod Sleeve and Deep Well Plate, batch ini)",
+      "note": "Spesifikasi identik dengan BK-DWP96C/R/RI dan BK-MRS96C; nomor order alternatif dan fitur tambahan digabung ke produk tersebut."
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1698",
+      "name": "BIOBASE Automatic Laser Nanoparticle Size Analyzer BPSA-N9",
+      "source": "https://www.biobase.com/product/automatic-laser-nanoparticle-size-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602251540341701.jpg",
+        "file": "public/images/products/product-1698.jpg"
+      }
+    },
+    {
+      "id": "product-1699",
+      "name": "BIOBASE Automatic Laser Particle Size Analyzer BPSA Series",
+      "source": "https://www.biobase.com/product/automatic-laser-particle-size-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602251603071349.jpg",
+        "file": "public/images/products/product-1699.jpg"
+      }
+    },
+    {
+      "id": "product-1700",
+      "name": "BIOBASE Digital 3D Rocking Shaker BK-YC20D",
+      "source": "https://www.biobase.com/product/digital-3d-rocking-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202611091430213310.jpg",
+        "file": "public/images/products/product-1700.jpg"
+      }
+    },
+    {
+      "id": "product-1701",
+      "name": "BIOBASE Automatic Printing Medical Sealer MS101-PD / MS101-T / MS101-TT",
+      "source": "https://www.biobase.com/product/printing-medical-sealer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212071509269305.jpg",
+        "file": "public/images/products/product-1701.jpg"
+      }
+    },
+    {
+      "id": "product-1702",
+      "name": "BIOBASE Automatic Medical Sealer MS100-L",
+      "source": "https://www.biobase.com/product/automatic-medical-sealer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212071507565280.jpg",
+        "file": "public/images/products/product-1702.jpg"
+      }
+    },
+    {
+      "id": "product-1703",
+      "name": "BIOBASE Automatic Medical Sealer MS-10 / MS-30P",
+      "source": "https://www.biobase.com/product/automatic-medical-sealer-ms-10-ms-30p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406011030300228.jpg",
+        "file": "public/images/products/product-1703.jpg"
+      }
+    },
+    {
+      "id": "product-1704",
+      "name": "BIOBASE Manual Medical Sealer MS-H1",
+      "source": "https://www.biobase.com/product/manual-medical-sealer-ms-h1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202607011549219604.jpg",
+        "file": "public/images/products/product-1704.jpg"
+      }
+    },
+    {
+      "id": "product-1705",
+      "name": "BIOBASE Blood Bag Tube Sealer BK-HSI / BK-HSII",
+      "source": "https://www.biobase.com/product/fully-automatic-high-frequency-heat-sealer-bk-hsi-bk-hsii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408112106328268.jpg",
+        "file": "public/images/products/product-1705.jpg"
+      }
+    },
+    {
+      "id": "product-1706",
+      "name": "BIOBASE High Frequency Heat Sealer BJPX-PR / BJPX-PR-II",
+      "source": "https://www.biobase.com/product/high-frequency-heat-sealer-bjpx-pr",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504261417301987.jpg",
+        "file": "public/images/products/product-1706.jpg"
+      }
+    },
+    {
+      "id": "product-1707",
+      "name": "BIOBASE Handheld Blood Bag Tube Sealer BK-HS01",
+      "source": "https://www.biobase.com/product/automatic-handheld-high-frequency-heat-sealer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509161136588770.jpg",
+        "file": "public/images/products/product-1707.jpg"
+      }
+    },
+    {
+      "id": "product-1708",
+      "name": "BIOBASE Tissue Grinding Machine BK-24S / BK-48S / BK-96S / BK-96LS / BK-96LDS",
+      "source": "https://www.biobase.com/product/grinding-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506210933513402.jpg",
+        "file": "public/images/products/product-1708.jpg"
+      }
+    },
+    {
+      "id": "product-1709",
+      "name": "BIOBASE Gas Cylinder Cabinet BKSC-1Q / BKSC-2Q / BKSC-3Q",
+      "source": "https://www.biobase.com/product/gas-cylinder-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205311328226048.jpg",
+        "file": "public/images/products/product-1709.jpg"
+      }
+    },
+    {
+      "id": "product-1710",
+      "name": "BIOBASE Flammable & Toxic Substances Integrated Storage Cabinet CSC-1840Y / CSC-1840B",
+      "source": "https://www.biobase.com/product/flammable-toxic-substances-integrated-storage-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509041637198028.jpg",
+        "file": "public/images/products/product-1710.jpg"
+      }
+    },
+    {
+      "id": "product-1711",
+      "name": "BIOBASE Toxic Chemical Storage Cabinet CSC-12D – CSC-90D",
+      "source": "https://www.biobase.com/product/toxic-chemical-storage-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191415249456.jpg",
+        "file": "public/images/products/product-1711.jpg"
+      }
+    },
+    {
+      "id": "product-1712",
+      "name": "BIOBASE Strong Acid & Alkali Storage Cabinet BABC-4P – BABC-90P",
+      "source": "https://www.biobase.com/product/strong-acid-alkali-storage-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408261108379043.jpg",
+        "file": "public/images/products/product-1712.jpg"
+      }
+    },
+    {
+      "id": "product-1713",
+      "name": "BIOBASE Weak Acid and Alkali Chemicals Storage Cabinet BKSC-B Series",
+      "source": "https://www.biobase.com/product/weak-acid-and-alkali-chemicals-storage-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202206241329193309.jpg",
+        "file": "public/images/products/product-1713.jpg"
+      }
+    },
+    {
+      "id": "product-1714",
+      "name": "BIOBASE Combustible Chemicals Storage Cabinet BKSC-R Series",
+      "source": "https://www.biobase.com/product/combustible-chemicals-storage-cabinet-bksc-r",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209271737053770.jpg",
+        "file": "public/images/products/product-1714.jpg"
+      }
+    },
+    {
+      "id": "product-1715",
+      "name": "BIOBASE Flammable Chemicals Safety Storage Cabinet BKSC-Y Series",
+      "source": "https://www.biobase.com/product/safety-storage-cabinet-bksc-y",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209271731360063.jpg",
+        "file": "public/images/products/product-1715.jpg"
+      }
+    },
+    {
+      "id": "product-1716",
+      "name": "BIOBASE Dispensing Peristaltic Pump DPP Series",
+      "source": "https://www.biobase.com/product/dispensing-peristaltic-pump-dpp-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209211509540220.jpg",
+        "file": "public/images/products/product-1716.jpg"
+      }
+    },
+    {
+      "id": "product-1717",
+      "name": "BIOBASE Intelligent Flow Rate Peristaltic Pump FPP Series",
+      "source": "https://www.biobase.com/product/intelligent-flow-rate-peristaltic-pump-fpp-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209211457101359.jpg",
+        "file": "public/images/products/product-1717.jpg"
+      }
+    },
+    {
+      "id": "product-1718",
+      "name": "BIOBASE Standard Peristaltic Pump SPP Series",
+      "source": "https://www.biobase.com/product/standard-peristaltic-pump-spp-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209211443069128.jpg",
+        "file": "public/images/products/product-1718.jpg"
+      }
+    },
+    {
+      "id": "product-1719",
+      "name": "BIOBASE Dispensing Peristaltic Pump DPP-100-BF / DPP-300-BF / DPP-600-BF",
+      "source": "https://www.biobase.com/product/dispensing-peristaltic-pump-bk-t100-bf",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411252049350620.jpg",
+        "file": "public/images/products/product-1719.jpg"
+      }
+    },
+    {
+      "id": "product-1720",
+      "name": "BIOBASE Standard Peristaltic Pump SPP-100-2J / SPP-300-2J",
+      "source": "https://www.biobase.com/product/standard-peristaltic-pump-bkt-100-2j",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202206161631582975.jpg",
+        "file": "public/images/products/product-1720.jpg"
+      }
+    },
+    {
+      "id": "product-1721",
+      "name": "BIOBASE Laboratory Diaphragm Vacuum Pump GM Series",
+      "source": "https://www.biobase.com/product/biobase-gm-020-gm-05-gm-05-gm-033-gm-10-laboratory-vacuum-pump",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110141614225470.jpg",
+        "file": "public/images/products/product-1721.jpg"
+      }
+    },
+    {
+      "id": "product-1722",
+      "name": "BIOBASE Automatic Intelligent Distillation Apparatus BBD-F600",
+      "source": "https://www.biobase.com/product/automatic-intelligent-distillation-apparatus",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610221049054059.jpg",
+        "file": "public/images/products/product-1722.jpg"
+      }
+    },
+    {
+      "id": "product-1723",
+      "name": "BIOBASE Hotplate Magnetic Stirrer BK-MS400",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-bk-ms400",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610221038557957.jpg",
+        "file": "public/images/products/product-1723.jpg"
+      }
+    },
+    {
+      "id": "product-1724",
+      "name": "BIOBASE Refrigerated Water Bath Constant Temperature Shaker RSWB-30C / RSWB-30R",
+      "source": "https://www.biobase.com/product/refrigeraterefrigerated-water-bath-constant-temperature-shakerd-water-bath-constant-temperature-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509241348181793.jpg",
+        "file": "public/images/products/product-1724.jpg"
+      }
+    },
+    {
+      "id": "product-1725",
+      "name": "BIOBASE Ultrapure Water Purifier BK-UP-12V (Customized)",
+      "source": "https://www.biobase.com/product/ultrapuer-water-purifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610201156579017.jpg",
+        "file": "public/images/products/product-1725.jpg"
+      }
+    },
+    {
+      "id": "product-1726",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-300LF / SCSJ-II-600LF / SCSJ-II-1000LF",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504241600328831.jpg",
+        "file": "public/images/products/product-1726.jpg"
+      }
+    },
+    {
+      "id": "product-1727",
+      "name": "BIOBASE Magnetic Stirring Water Bath MSW-101S",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-df-101s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202307181527162273.jpg",
+        "file": "public/images/products/product-1727.jpg"
+      }
+    },
+    {
+      "id": "product-1728",
+      "name": "BIOBASE Magnetic Stirring Water Bath MSW-SCG1 – MSW-SCG8",
+      "source": "https://www.biobase.com/product/magnetic-stirring-water-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506191738584110.jpg",
+        "file": "public/images/products/product-1728.jpg"
+      }
+    },
+    {
+      "id": "product-1729",
+      "name": "BIOBASE Pure Water Hydrogen Generator HGC-200 / HGC-300 / HGC-600",
+      "source": "https://www.biobase.com/product/biobase-hgc-series-portable-pure-water-hho-hydrogen-generator-hydrogen",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131004280076.jpg",
+        "file": "public/images/products/product-1729.jpg"
+      }
+    },
+    {
+      "id": "product-1730",
+      "name": "BIOBASE Refrigerated and Heating Circulator BJPX-DL Series",
+      "source": "https://www.biobase.com/product/refrigerated-and-heating-circulator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508111130092492.jpg",
+        "file": "public/images/products/product-1730.jpg"
+      }
+    },
+    {
+      "id": "product-1731",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-120LPro / SCSJ-II-150LPro / SCSJ-II-200LPro",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-scsj-ii-120lpro-scsj-ii-150lpro-scsj-ii-200lpro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606011339068129.jpg",
+        "file": "public/images/products/product-1731.jpg"
+      }
+    },
+    {
+      "id": "product-1732",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-80LPro / SCSJ-II-100LPro",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-scsj-ii-80lpro-scsj-ii-100lpro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606011354156997.jpg",
+        "file": "public/images/products/product-1732.jpg"
+      }
+    },
+    {
+      "id": "product-1733",
+      "name": "BIOBASE Jar Tester BJT-4 / BJT-6",
+      "source": "https://www.biobase.com/product/jar-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241531229083.jpg",
+        "file": "public/images/products/product-1733.jpg"
+      }
+    },
+    {
+      "id": "product-1734",
+      "name": "BIOBASE Nitrogen & Hydrogen & Air Generator NHA-300G / NHA-300II",
+      "source": "https://www.biobase.com/product/biobase-nha-300-nitrogen-hydrogen-air-generator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241453456978.jpg",
+        "file": "public/images/products/product-1734.jpg"
+      }
+    },
+    {
+      "id": "product-1735",
+      "name": "BIOBASE Laboratory Nitrogen Generator NG-300II / NG-500II / NG-300P / NG-500P",
+      "source": "https://www.biobase.com/product/biobase-ng-300-ng-300h-ng-500-ng-500h-laboratory-nitrogen-generator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161316303112.jpg",
+        "file": "public/images/products/product-1735.jpg"
+      }
+    },
+    {
+      "id": "product-1736",
+      "name": "BIOBASE Hydrogen Generator HG-300II / HG-500II",
+      "source": "https://www.biobase.com/product/hydrogen-generator-hg-300ii-hg-500ii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021142289357.jpg",
+        "file": "public/images/products/product-1736.jpg"
+      }
+    },
+    {
+      "id": "product-1737",
+      "name": "BIOBASE Hydrogen Generator BK-HYG-600P",
+      "source": "https://www.biobase.com/product/hydrogen-generator-bk-hyg-500a-bk-hyg-600p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211171700417348.jpg",
+        "file": "public/images/products/product-1737.jpg"
+      }
+    },
+    {
+      "id": "product-1738",
+      "name": "BIOBASE Hydrogen Generator BK-HYG-300P",
+      "source": "https://www.biobase.com/product/hydrogen-generator-bk-hyg-300p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209031526272320.jpg",
+        "file": "public/images/products/product-1738.jpg"
+      }
+    },
+    {
+      "id": "product-1739",
+      "name": "BIOBASE QP-Eco Series Nitrogen Generator NG-EcoP15 (Customized)",
+      "source": "https://www.biobase.com/product/qp-eco-series-nitrogengenerators",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202608241456044755.jpg",
+        "file": "public/images/products/product-1739.jpg"
+      }
+    },
+    {
+      "id": "product-1740",
+      "name": "BIOBASE Water Circulating Vacuum Pump SHZ-DIII / SHZ-95B",
+      "source": "https://www.biobase.com/product/water-circulating-vacuum-pump",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503281033460751.jpg",
+        "file": "public/images/products/product-1740.jpg"
+      }
+    },
+    {
+      "id": "product-1741",
+      "name": "BIOBASE Manifolds Vacuum Filtration MVF Series",
+      "source": "https://www.biobase.com/product/manifolds-vacuum-filtration",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208011716059048.jpg",
+        "file": "public/images/products/product-1741.jpg"
+      }
+    },
+    {
+      "id": "product-1742",
+      "name": "BIOBASE Freezer Racks BK-LD Series (Stainless Steel)",
+      "source": "https://www.biobase.com/product/vertical-freezer-rack",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506171645470682.jpg",
+        "file": "public/images/products/product-1742.jpg"
+      }
+    },
+    {
+      "id": "product-1743",
+      "name": "BIOBASE Magnetic Stirrer Optional Accessories",
+      "source": "https://www.biobase.com/product/magnetic-stirrer-optional-accessories",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609121113329781.jpg",
+        "file": "public/images/products/product-1743.jpg"
+      }
+    },
+    {
+      "id": "product-1744",
+      "name": "BIOBASE Multi-Position Magnetic Stirrer MS-M-S10 / MS-H-S10 / 84-1 / 524G / H01-1D",
+      "source": "https://www.biobase.com/product/multi-position-magnetic-stirrer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205181451171307.jpg",
+        "file": "public/images/products/product-1744.jpg"
+      }
+    },
+    {
+      "id": "product-1745",
+      "name": "BIOBASE Multi-Position Magnetic Stirrer BK-ST6",
+      "source": "https://www.biobase.com/product/multi-position-hotplate-magnetic-stirrer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408261507444041.jpg",
+        "file": "public/images/products/product-1745.jpg"
+      }
+    },
+    {
+      "id": "product-1746",
+      "name": "BIOBASE Magnetic Stirrer MS-S / MS-PA / MS-PB",
+      "source": "https://www.biobase.com/product/magnetic-stirrer-ms-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205181046515931.jpg",
+        "file": "public/images/products/product-1746.jpg"
+      }
+    },
+    {
+      "id": "product-1747",
+      "name": "BIOBASE Magnetic Stirrer BK-ST20L",
+      "source": "https://www.biobase.com/product/magnetic-stirrer-bk-st20l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405111158330011.jpg",
+        "file": "public/images/products/product-1747.jpg"
+      }
+    },
+    {
+      "id": "product-1748",
+      "name": "BIOBASE Mini Magnetic Stirrer BJPX-SC11-MN",
+      "source": "https://www.biobase.com/product/mini-magnetic-stirrer-bjpx-sc11-mn",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202404151507493422.jpg",
+        "file": "public/images/products/product-1748.jpg"
+      }
+    },
+    {
+      "id": "product-1749",
+      "name": "BIOBASE Magnetic Stirrer BK-ST1",
+      "source": "https://www.biobase.com/product/magnetic-stirrer-bk-st1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503041314319398.jpg",
+        "file": "public/images/products/product-1749.jpg"
+      }
+    },
+    {
+      "id": "product-1750",
+      "name": "BIOBASE Magnetic Stirrer Ecostir-E",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-ecostir-e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151640484856.jpg",
+        "file": "public/images/products/product-1750.jpg"
+      }
+    },
+    {
+      "id": "product-1751",
+      "name": "BIOBASE Hotplate Magnetic Stirrer BS-2H / BS-3H / BS-4H / BS-4HC",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205181002565834.jpg",
+        "file": "public/images/products/product-1751.jpg"
+      }
+    },
+    {
+      "id": "product-1752",
+      "name": "BIOBASE Hotplate Magnetic Stirrer MS Series (MS7-H550 / MS-H / MS-H280)",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-ms-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205181023485648.jpg",
+        "file": "public/images/products/product-1752.jpg"
+      }
+    },
+    {
+      "id": "product-1753",
+      "name": "BIOBASE Hotplate Magnetic Stirrer MYP11-2 / MYP11-2A / SH05-3G / X85-2 / X85-2S",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-myp-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205181016450514.jpg",
+        "file": "public/images/products/product-1753.jpg"
+      }
+    },
+    {
+      "id": "product-1754",
+      "name": "BIOBASE Hotplate Magnetic Stirrer BJPX-SC11-Pro",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-bjpx-sc11-pro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409041346437652.jpg",
+        "file": "public/images/products/product-1754.jpg"
+      }
+    },
+    {
+      "id": "product-1755",
+      "name": "BIOBASE Syphilis Orbital Shaker BJPX-SMD",
+      "source": "https://www.biobase.com/product/syphilis-orbital-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606150913593587.jpg",
+        "file": "public/images/products/product-1755.jpg"
+      }
+    },
+    {
+      "id": "product-1756",
+      "name": "BIOBASE Table Top Large Capacity Shaker BJPX-SZ10 / BJPX-SZ11",
+      "source": "https://www.biobase.com/product/table-top-large-capacity-shaker-bjpx-sz10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281502503098.jpg",
+        "file": "public/images/products/product-1756.jpg"
+      }
+    },
+    {
+      "id": "product-1757",
+      "name": "BIOBASE Orbital Shaker SK-O10",
+      "source": "https://www.biobase.com/product/orbital-shaker-sk-o10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202401120944278257.jpg",
+        "file": "public/images/products/product-1757.jpg"
+      }
+    },
+    {
+      "id": "product-1758",
+      "name": "BIOBASE Orbital Shaker SK-O180-S",
+      "source": "https://www.biobase.com/product/orbital-shaker-sk-o180-s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151115467655.jpg",
+        "file": "public/images/products/product-1758.jpg"
+      }
+    },
+    {
+      "id": "product-1759",
+      "name": "BIOBASE Magnetic Stirrer 98-2 / H03-A / 85-1 / 85-2A / 90-1 / 90-1B / 96-1 / H01-2",
+      "source": "https://www.biobase.com/product/magnetic-stirrer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205181129291601.jpg",
+        "file": "public/images/products/product-1759.jpg"
+      }
+    },
+    {
+      "id": "product-1760",
+      "name": "BIOBASE Decolorization Shaker SK-D700 / SK-R800 / SK-O900 / SK-L108",
+      "source": "https://www.biobase.com/product/decolorization-shaker-bjpx-k700-bjpx-k800-bjpx-k900-bjpx-ts108",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202401111344561096.jpg",
+        "file": "public/images/products/product-1760.jpg"
+      }
+    },
+    {
+      "id": "product-1761",
+      "name": "BIOBASE Ultrasonic Cleaner UC-D / UC-J Series",
+      "source": "https://www.biobase.com/product/ultrasonic-cleaner",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409101332028692.jpg",
+        "file": "public/images/products/product-1761.jpg"
+      }
+    },
+    {
+      "id": "product-1762",
+      "name": "BIOBASE Ultrasonic Cleaner UC-AD Series",
+      "source": "https://www.biobase.com/product/ultrasonic-cleaner-bk-ad-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210151159217160.jpg",
+        "file": "public/images/products/product-1762.jpg"
+      }
+    },
+    {
+      "id": "product-1763",
+      "name": "BIOBASE Ultrasonic Cleaner UC-VAD Series",
+      "source": "https://www.biobase.com/product/ultrasonic-cleaner-bk-vad-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210151359498707.jpg",
+        "file": "public/images/products/product-1763.jpg"
+      }
+    },
+    {
+      "id": "product-1764",
+      "name": "BIOBASE Electric Steam Generator BK-ZFQ-96 / BK-ZFQ-120",
+      "source": "https://www.biobase.com/product/electric-steam-generator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202303180927247270.jpg",
+        "file": "public/images/products/product-1764.jpg"
+      }
+    },
+    {
+      "id": "product-1765",
+      "name": "BIOBASE Simple Steam Generator BK-ZFQ-Y90",
+      "source": "https://www.biobase.com/product/simple-steam-generator-bk-zfq-y90",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202305291057483423.jpg",
+        "file": "public/images/products/product-1765.jpg"
+      }
+    },
+    {
+      "id": "product-1766",
+      "name": "BIOBASE Oxygen Production System BSZY-3 / BSZY-6 / BSZY-10",
+      "source": "https://www.biobase.com/product/oxygen-production-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507291624445974.jpg",
+        "file": "public/images/products/product-1766.jpg"
+      }
+    },
+    {
+      "id": "product-1767",
+      "name": "BIOBASE Auto-control Electric-heating Water Distiller WD-A5 / WD-A10 / WD-A20",
+      "source": "https://www.biobase.com/product/auto-control-electric-heating-water-distiller",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205121802270338.jpg",
+        "file": "public/images/products/product-1767.jpg"
+      }
+    },
+    {
+      "id": "product-1768",
+      "name": "BIOBASE Electric-heating Water Distiller WD-5 / WD-10 / WD-20",
+      "source": "https://www.biobase.com/product/biobase-wd-5-electric-heating-water-distillation-distiller-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508051559392407.jpg",
+        "file": "public/images/products/product-1768.jpg"
+      }
+    },
+    {
+      "id": "product-1769",
+      "name": "BIOBASE Separatory Funnel Shaker BK-SFS-2LX6 / BK-SFS-2LX8",
+      "source": "https://www.biobase.com/product/separatory-funnel-shaker-bk-sfs-2lx6-bk-sfs-2lx8",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202502171741012855.jpg",
+        "file": "public/images/products/product-1769.jpg"
+      }
+    },
+    {
+      "id": "product-1770",
+      "name": "BIOBASE Separatory Funnel Shaker BK-VS06 / BK-VS08 / BK-VS10",
+      "source": "https://www.biobase.com/product/separatory-funnel-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210240922091539.jpg",
+        "file": "public/images/products/product-1770.jpg"
+      }
+    },
+    {
+      "id": "product-1771",
+      "name": "BIOBASE Solvent Filtration Apparatus SFA-50.1L / SFA-50.2L / SFA-50.PT",
+      "source": "https://www.biobase.com/product/solvent-filtration-apparatus",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208011719170816.jpg",
+        "file": "public/images/products/product-1771.jpg"
+      }
+    },
+    {
+      "id": "product-1772",
+      "name": "BIOBASE Industrial Dehumidifier BKDH-6.8DT / BKDH-12KT / BKDH-15KT / BKDH-20KT",
+      "source": "https://www.biobase.com/product/industrial-dehumidifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231654352567.jpg",
+        "file": "public/images/products/product-1772.jpg"
+      }
+    },
+    {
+      "id": "product-1773",
+      "name": "BIOBASE Tissue Grinding Machine BHY2",
+      "source": "https://www.biobase.com/product/tissue-grinding-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202502261112572083.jpg",
+        "file": "public/images/products/product-1773.jpg"
+      }
+    },
+    {
+      "id": "product-1774",
+      "name": "BIOBASE Laser Dust Particle Counter CLJ-2803",
+      "source": "https://www.biobase.com/product/laser-dust-particle-counter-clj-2803",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301329291890.jpg",
+        "file": "public/images/products/product-1774.jpg"
+      }
+    },
+    {
+      "id": "product-1775",
+      "name": "BIOBASE Jacketed Glass Reactor JGR-1L s.d. JGR-50L",
+      "source": "https://www.biobase.com/product/jacketed-glass-reactor",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241528303498.jpg",
+        "file": "public/images/products/product-1775.jpg"
+      }
+    },
+    {
+      "id": "product-1776",
+      "name": "BIOBASE Commercial Dehumidifier BKDH-890D / BKDH-8138D",
+      "source": "https://www.biobase.com/product/commercial-dehumidifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231653231506.jpg",
+        "file": "public/images/products/product-1776.jpg"
+      }
+    },
+    {
+      "id": "product-1777",
+      "name": "BIOBASE Home Dehumidifier BKDH-850D / BKDH-860D / BKDH-860E",
+      "source": "https://www.biobase.com/product/home-dehumidifier-bkdh-850d-bkdh-860d-bkdh-860e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231646169619.jpg",
+        "file": "public/images/products/product-1777.jpg"
+      }
+    },
+    {
+      "id": "product-1778",
+      "name": "BIOBASE Home Dehumidifier BKDH-820E / BKDH-830E",
+      "source": "https://www.biobase.com/product/home-dehumidifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231643500878.jpg",
+        "file": "public/images/products/product-1778.jpg"
+      }
+    },
+    {
+      "id": "product-1779",
+      "name": "BIOBASE Water Purifier Consumables",
+      "source": "https://www.biobase.com/product/water-purifier-consumables",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506261539140758.jpg",
+        "file": "public/images/products/product-1779.jpg"
+      }
+    },
+    {
+      "id": "product-1780",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-20L / SCSJ-II-30L / SCSJ-II-40L",
+      "source": "https://www.biobase.com/product/water-purifier-laboratory-scsj-ii-20l-scsj-ii-30l-scsj-ii-40l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606011314058545.jpg",
+        "file": "public/images/products/product-1780.jpg"
+      }
+    },
+    {
+      "id": "product-1781",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-120L / SCSJ-II-150L / SCSJ-II-200L",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-scsj-ii-120l-scsj-ii-150l-scsj-ii-200l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606011328191529.jpg",
+        "file": "public/images/products/product-1781.jpg"
+      }
+    },
+    {
+      "id": "product-1782",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-60L / SCSJ-II-60LZ / SCSJ-II-80L / SCSJ-II-100L",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-scsj-ii-60l-scsj-ii-80l-scsj-ii-100l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606011324089549.jpg",
+        "file": "public/images/products/product-1782.jpg"
+      }
+    },
+    {
+      "id": "product-1783",
+      "name": "BIOBASE Overhead Stirrer OS40-S / OS20-S / OS40-Pro / OS20-Pro",
+      "source": "https://www.biobase.com/product/overhead-stirrer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205211031005946.jpg",
+        "file": "public/images/products/product-1783.jpg"
+      }
+    },
+    {
+      "id": "product-1784",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-10D / SCSJ-20D / SCSJ-30D",
+      "source": "https://www.biobase.com/product/water-purifierautomatic-rodl-water-10lh-20lh-30lh",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506111643210877.jpg",
+        "file": "public/images/products/product-1784.jpg"
+      }
+    },
+    {
+      "id": "product-1785",
+      "name": "BIOBASE Ultrapure Water Purifier SCSJ-40D / SCSJ-60D / SCSJ-120D / SCSJ-40U / SCSJ-60U / SCSJ-120U",
+      "source": "https://www.biobase.com/product/water-purifierautomatic-rodiultra-pure-water-4060120lh",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506111731224428.jpg",
+        "file": "public/images/products/product-1785.jpg"
+      }
+    },
+    {
+      "id": "product-1786",
+      "name": "BIOBASE Ultrapure Water Purifier SCSJ-10L/20L/30L, SCSJ-F, SCSJ-V dan SCSJ-VF Series",
+      "source": "https://www.biobase.com/product/water-purifierautomatic-roultra-pure-water",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506111723038642.jpg",
+        "file": "public/images/products/product-1786.jpg"
+      }
+    },
+    {
+      "id": "product-1787",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II 15 / SCSJ-II 30",
+      "source": "https://www.biobase.com/product/water-purifier-automatic-ro-water",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209271711162723.jpg",
+        "file": "public/images/products/product-1787.jpg"
+      }
+    },
+    {
+      "id": "product-1788",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-III 15 / SCSJ-III 30",
+      "source": "https://www.biobase.com/product/water-purifier-automatic-rodi-water-scsj-iii-15-scsj-iii-30",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509241658375737.jpg",
+        "file": "public/images/products/product-1788.jpg"
+      }
+    },
+    {
+      "id": "product-1789",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-V 45 / SCSJ-V 63 / SCSJ-V 94 / SCSJ-V 125",
+      "source": "https://www.biobase.com/product/biobase-scsj-45-scsj-63-lab-ro-machine-water-purifier-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110141107315414.jpg",
+        "file": "public/images/products/product-1789.jpg"
+      }
+    },
+    {
+      "id": "product-1790",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-IV 45 / SCSJ-IV 63 / SCSJ-IV 94 / SCSJ-IV 125",
+      "source": "https://www.biobase.com/product/water-purifier-medium-type-automatic-ro-water-scsj-iv-45-scsj-iv-63-scsj-iv-94-scsj-iv-125",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508051511273336.jpg",
+        "file": "public/images/products/product-1790.jpg"
+      }
+    },
+    {
+      "id": "product-1791",
+      "name": "BIOBASE Ultrapure Water Purifier SCSJ-VI / SCSJ-VII / SCSJ-VIII / SCSJ-IX",
+      "source": "https://www.biobase.com/product/water-purifier-medium-type-automatic-ultra-pure-water-scsj-vi-scsj-vii-scsj-viii-scsj-ix",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209271716557947.jpg",
+        "file": "public/images/products/product-1791.jpg"
+      }
+    },
+    {
+      "id": "product-1792",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-II-300L / SCSJ-II-500L / SCSJ-II-1000L",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-300lh-500lh-1000lh",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504241603258347.jpg",
+        "file": "public/images/products/product-1792.jpg"
+      }
+    },
+    {
+      "id": "product-1793",
+      "name": "BIOBASE Water Softener BKRSY-500 / BK-WS1000 / BKRSY-1000 / BKRSY-2000",
+      "source": "https://www.biobase.com/product/water-softener-bkrsd-500-bkrsd-1000-bkrsd-2000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202305191703060902.jpg",
+        "file": "public/images/products/product-1793.jpg"
+      }
+    },
+    {
+      "id": "product-1794",
+      "name": "BIOBASE Constant Temperature Incubator Shaker BK-YC35 / BK-CIS30",
+      "source": "https://www.biobase.com/product/constant-temperature-incubator-shaker-bk-yc35-bk-cis30",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081613214524.jpg",
+        "file": "public/images/products/product-1794.jpg"
+      }
+    },
+    {
+      "id": "product-1795",
+      "name": "BIOBASE Decolorization Shaker SK-O900L / SK-L108L",
+      "source": "https://www.biobase.com/product/decolorization-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231559316868.jpg",
+        "file": "public/images/products/product-1795.jpg"
+      }
+    },
+    {
+      "id": "product-1796",
+      "name": "BIOBASE Table Top Capacity Shaker BK-YC20",
+      "source": "https://www.biobase.com/product/table-top-capacity-shaker-bk-yc20",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503311500417552.jpg",
+        "file": "public/images/products/product-1796.jpg"
+      }
+    },
+    {
+      "id": "product-1797",
+      "name": "BIOBASE Orbital and Linear Shaker SK-O330-Pro / SK-L330-Pro / SK-O180-Pro / SK-L180-Pro",
+      "source": "https://www.biobase.com/product/orbital-and-linear-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511181621245354.jpg",
+        "file": "public/images/products/product-1797.jpg"
+      }
+    },
+    {
+      "id": "product-1798",
+      "name": "BIOBASE Table Top Shaker BK-YC30",
+      "source": "https://www.biobase.com/product/table-top-capacity-shaker-bk-yc30",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406141429363827.jpg",
+        "file": "public/images/products/product-1798.jpg"
+      }
+    },
+    {
+      "id": "product-1799",
+      "name": "BIOBASE Standard Peristaltic Pump BT101S / BT301S / BT601S",
+      "source": "https://www.biobase.com/product/standard-peristaltic-pump-bt-s-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504241547076781.jpg",
+        "file": "public/images/products/product-1799.jpg"
+      }
+    },
+    {
+      "id": "product-1800",
+      "name": "BIOBASE Flow Rate Peristaltic Pump BT101L / BT301L / BT601L",
+      "source": "https://www.biobase.com/product/flow-rate-peristaltic-pump-bt-l-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504241538053537.jpg",
+        "file": "public/images/products/product-1800.jpg"
+      }
+    },
+    {
+      "id": "product-1801",
+      "name": "BIOBASE Dispensing Peristaltic Pump BT101F / BT301F / BT601F",
+      "source": "https://www.biobase.com/product/dispensing-peristaltic-pump-bt-f-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504241545345132.jpg",
+        "file": "public/images/products/product-1801.jpg"
+      }
+    },
+    {
+      "id": "product-1802",
+      "name": "BIOBASE Ultrasonic Cleaner Three Adjustable Frequencies Type UC-20ST s.d. UC-200STI",
+      "source": "https://www.biobase.com/product/ultrasonic-cleaner-three-adjustable-frequencies-type",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510171434593210.jpg",
+        "file": "public/images/products/product-1802.jpg"
+      }
+    },
+    {
+      "id": "product-1803",
+      "name": "BIOBASE Ultrasonic Cleaner Single Frequency Type UC-A dan UC-S Series",
+      "source": "https://www.biobase.com/product/ultrasonic-cleaner-single-frequency-type",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211041559197382.jpg",
+        "file": "public/images/products/product-1803.jpg"
+      }
+    },
+    {
+      "id": "product-1804",
+      "name": "BIOBASE Ultrasonic Cleaner Double Adjustable Frequencies Type",
+      "source": "https://www.biobase.com/product/double-adjustable-frequencies-type",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405231145337443.jpg",
+        "file": "public/images/products/product-1804.jpg"
+      }
+    },
+    {
+      "id": "product-1805",
+      "name": "BIOBASE Table Top Shaker SK-810",
+      "source": "https://www.biobase.com/product/table-top-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121036205975.jpg",
+        "file": "public/images/products/product-1805.jpg"
+      }
+    },
+    {
+      "id": "product-1806",
+      "name": "BIOBASE Table Top Shaker SK-852 / SK-872 / SK-882F",
+      "source": "https://www.biobase.com/product/table-top-large-capacity-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510201645337414.jpg",
+        "file": "public/images/products/product-1806.jpg"
+      }
+    },
+    {
+      "id": "product-1807",
+      "name": "BIOBASE Table Top Shaker SK-851 / SK-871 / SK-830F / SK-881F",
+      "source": "https://www.biobase.com/product/table-top-small-capacity-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510201640393222.jpg",
+        "file": "public/images/products/product-1807.jpg"
+      }
+    },
+    {
+      "id": "product-1808",
+      "name": "BIOBASE Hotplate Magnetic Stirrer MS-H-10 / MS-H-11",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-bjpx-sc10-bjpx-sc11",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409041348250417.jpg",
+        "file": "public/images/products/product-1808.jpg"
+      }
+    },
+    {
+      "id": "product-1809",
+      "name": "BIOBASE Hotplate Magnetic Stirrer BJPX-SC10-2",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-bjpx-sc10-2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409041340057312.jpg",
+        "file": "public/images/products/product-1809.jpg"
+      }
+    },
+    {
+      "id": "product-1810",
+      "name": "BIOBASE Laboratory Pure Water System BKSROEZ-300 / BKSROEZ-500 / BKSROEZ-750 / BKSROEZ-1000",
+      "source": "https://www.biobase.com/product/laboratory-pure-water-system-bksroez-300-bksroez-500-bksroez-750-bksroez-1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606011331251672.jpg",
+        "file": "public/images/products/product-1810.jpg"
+      }
+    },
+    {
+      "id": "product-1811",
+      "name": "BIOBASE Laboratory Chair BK-LC01",
+      "source": "https://www.biobase.com/product/laboratory-chair-bk-lc01",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405211731348059.jpg",
+        "file": "public/images/products/product-1811.jpg"
+      }
+    },
+    {
+      "id": "product-1812",
+      "name": "BIOBASE Saddle Chair BK-SC01 / BK-SC017",
+      "source": "https://www.biobase.com/product/saddle-chair-bk-sc01",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605131541202225.jpg",
+        "file": "public/images/products/product-1812.jpg"
+      }
+    },
+    {
+      "id": "product-1813",
+      "name": "BIOBASE Laboratory Water Purifier SCSJ-I-10L / SCSJ-I-15L",
+      "source": "https://www.biobase.com/product/biobase-scsj-10l-laboratory-desktop-ro-di-water-purifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110141052360102.jpg",
+        "file": "public/images/products/product-1813.jpg"
+      }
+    },
+    {
+      "id": "product-1814",
+      "name": "BIOBASE Ultrapure Water Purifier BK-UP-40L / BK-UP-60L",
+      "source": "https://www.biobase.com/product/ultrapure-water-purifier-bk-up-40l-bk-up-60l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021458410490.jpg",
+        "file": "public/images/products/product-1814.jpg"
+      }
+    },
+    {
+      "id": "product-1815",
+      "name": "BIOBASE Hotplate Magnetic Stirrer BK-MS280 / BK-MS340",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-bk-ms280",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212121528281119.jpg",
+        "file": "public/images/products/product-1815.jpg"
+      }
+    },
+    {
+      "id": "product-1816",
+      "name": "BIOBASE Hotplate Magnetic Stirrer BK-MS120",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-bk-ms120",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212121528287846.jpg",
+        "file": "public/images/products/product-1816.jpg"
+      }
+    },
+    {
+      "id": "product-1817",
+      "name": "BIOBASE Ultrapure Water Purifier BK-UP-20L / BK-UP-30L",
+      "source": "https://www.biobase.com/product/ultrapure-water-purifier-bk-up-20l-bk-up-30l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208111539072521.jpg",
+        "file": "public/images/products/product-1817.jpg"
+      }
+    },
+    {
+      "id": "product-1818",
+      "name": "BIOBASE Overhead Stirrer BJPX-OHS20",
+      "source": "https://www.biobase.com/product/overhead-stirrer-bjpx-ohs20",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510311615249536.jpg",
+        "file": "public/images/products/product-1818.jpg"
+      }
+    },
+    {
+      "id": "product-1819",
+      "name": "BIOBASE IVC Cage System (Rat / Mouse / Guinea Pig / Rabbit)",
+      "source": "https://www.biobase.com/product/ivc-mouse-cage-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221427323963.jpg",
+        "file": "public/images/products/product-1819.jpg"
+      }
+    },
+    {
+      "id": "product-1820",
+      "name": "BIOBASE 3D and Rocking Shaker SK-D3309-Pro / SK-R330-Pro",
+      "source": "https://www.biobase.com/product/3d-and-rocking-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205171042506673.jpg",
+        "file": "public/images/products/product-1820.jpg"
+      }
+    },
+    {
+      "id": "product-1821",
+      "name": "BIOBASE Plant Canopy Analyzer PCA-PAR",
+      "source": "https://www.biobase.com/product/plant-canopy-analyzer-pca-par",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241412415547.jpg",
+        "file": "public/images/products/product-1821.jpg"
+      }
+    },
+    {
+      "id": "product-1822",
+      "name": "BIOBASE Hand-held Pesticide Residue Meter BK-NY1D",
+      "source": "https://www.biobase.com/product/hand-held-pesticide-residue-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212161021261840.jpg",
+        "file": "public/images/products/product-1822.jpg"
+      }
+    },
+    {
+      "id": "product-1823",
+      "name": "BIOBASE Laser Dust Particle Counter CLJ-2083 / CLJ-2083S",
+      "source": "https://www.biobase.com/product/laser-dust-particle-counter-clj-2083",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231427090176.jpg",
+        "file": "public/images/products/product-1823.jpg"
+      }
+    },
+    {
+      "id": "product-1824",
+      "name": "BIOBASE Dental Water Purifier BKX-CS05 / BKX-CS10",
+      "source": "https://www.biobase.com/product/dental-water-purifier-bkx-cs05-bkx-cs10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512301333382345.jpg",
+        "file": "public/images/products/product-1824.jpg"
+      }
+    },
+    {
+      "id": "product-1825",
+      "name": "BIOBASE Dental Endoscope Aseptic Water Purifier BKRON-200",
+      "source": "https://www.biobase.com/product/dental-endoscope-aseptic-water-purifier",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512241341002146.jpg",
+        "file": "public/images/products/product-1825.jpg"
+      }
+    },
+    {
+      "id": "product-1826",
+      "name": "BIOBASE High-value Consumables Cabinet CMC-01",
+      "source": "https://www.biobase.com/product/high-value-consumables-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512011640285232.jpg",
+        "file": "public/images/products/product-1826.jpg"
+      }
+    },
+    {
+      "id": "product-1827",
+      "name": "BIOBASE Multi-Position Hotplate Magnetic Stirrer BK-MS300-S2 / BK-MS300-S4 / BK-MS300-S6",
+      "source": "https://www.biobase.com/product/multi-position-hotplate-magnetic-stirrer-bk-ms300-s2-bk-ms300-s4-bk-ms300-s6",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507280833497569.jpg",
+        "file": "public/images/products/product-1827.jpg"
+      }
+    },
+    {
+      "id": "product-1828",
+      "name": "BIOBASE Overhead Stirrer OS10-Pro",
+      "source": "https://www.biobase.com/product/overhead-stirrer-os10-pro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151633216997.jpg",
+        "file": "public/images/products/product-1828.jpg"
+      }
+    },
+    {
+      "id": "product-1829",
+      "name": "BIOBASE Overhead Stirrer OS40-H / OS60-H / OS100-H",
+      "source": "https://www.biobase.com/product/overhead-stirrer-os20-h-os40-h",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402171335287797.jpg",
+        "file": "public/images/products/product-1829.jpg"
+      }
+    },
+    {
+      "id": "product-1830",
+      "name": "BIOBASE Hotplate Magnetic Stirrer MS4-H380-E",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-ms4-h380-e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151628188042.jpg",
+        "file": "public/images/products/product-1830.jpg"
+      }
+    },
+    {
+      "id": "product-1831",
+      "name": "BIOBASE Hotplate Magnetic Stirrer MS7-H380-E",
+      "source": "https://www.biobase.com/product/hotplate-magnetic-stirrer-ms7-h380-e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151626082456.jpg",
+        "file": "public/images/products/product-1831.jpg"
+      }
+    },
+    {
+      "id": "product-1832",
+      "name": "BIOBASE Wrist Action Shaker SK-S810",
+      "source": "https://www.biobase.com/product/wrist-action-shaker-sk-s810",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510181543286319.jpg",
+        "file": "public/images/products/product-1832.jpg"
+      }
+    },
+    {
+      "id": "product-1833",
+      "name": "BIOBASE Optional Shaker Accessories (BJPX-SZ / BJPX-SY)",
+      "source": "https://www.biobase.com/product/optional-shaker-accessories",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221052549602.jpg",
+        "file": "public/images/products/product-1833.jpg"
+      }
+    },
+    {
+      "id": "product-1834",
+      "name": "BIOBASE Table Top Shaker BJPX-SY10 / BJPX-SY11",
+      "source": "https://www.biobase.com/product/table-top-shaker-bjpx-sy10-bjpx-sy11",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081623177691.jpg",
+        "file": "public/images/products/product-1834.jpg"
+      }
+    },
+    {
+      "id": "product-1835",
+      "name": "BIOBASE Laboratory Water Purifier BK-DI-20L / BK-DI-30L / BK-DI-40L",
+      "source": "https://www.biobase.com/product/laboratory-water-purifier-20l-30l-40l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202410281127555775.jpg",
+        "file": "public/images/products/product-1835.jpg"
+      }
+    },
+    {
+      "id": "product-1836",
+      "name": "BIOBASE Automatic Surface Tensiometer BKST-200A",
+      "source": "https://www.biobase.com/product/automatic-surface-tensiometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510241700338750.jpg",
+        "file": "public/images/products/product-1836.jpg"
+      }
+    },
+    {
+      "id": "product-1837",
+      "name": "BIOBASE Electronic Universal Testing Machine BK-UTM5",
+      "source": "https://www.biobase.com/product/electronic-universal-testing-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510181538370992.jpg",
+        "file": "public/images/products/product-1837.jpg"
+      }
+    },
+    {
+      "id": "product-1838",
+      "name": "BIOBASE Formaldehyde Climate Chamber BK-FCC1000",
+      "source": "https://www.biobase.com/product/formaldehyde-climate-chamber",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509051657234467.jpg",
+        "file": "public/images/products/product-1838.jpg"
+      }
+    },
+    {
+      "id": "product-1839",
+      "name": "BIOBASE Microwave Vacuum Dryer BK-MVD60",
+      "source": "https://www.biobase.com/product/microwave-vacuum-dryer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508161549156494.jpg",
+        "file": "public/images/products/product-1839.jpg"
+      }
+    },
+    {
+      "id": "product-1840",
+      "name": "BIOBASE Automatic Washing and Dewatering Machine BK-WD30FA / BK-WD50FA",
+      "source": "https://www.biobase.com/product/automatic-washing-and-dewatering-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508091528239978.jpg",
+        "file": "public/images/products/product-1840.jpg"
+      }
+    },
+    {
+      "id": "product-1841",
+      "name": "BIOBASE Mini Spray Dryer SD-Mini",
+      "source": "https://www.biobase.com/product/mini-spray-dryer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508091526270189.jpg",
+        "file": "public/images/products/product-1841.jpg"
+      }
+    },
+    {
+      "id": "product-1842",
+      "name": "BIOBASE Plant Canopy Analyzer PCA-1000",
+      "source": "https://www.biobase.com/product/plant-canopy-analyzer-pca-1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208241047236020.jpg",
+        "file": "public/images/products/product-1842.jpg"
+      }
+    },
+    {
+      "id": "product-1843",
+      "name": "BIOBASE Ground Bearing Capacity Detector BK-GBD12",
+      "source": "https://www.biobase.com/product/ground-bearing-capacity-detector",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301410541466.jpg",
+        "file": "public/images/products/product-1843.jpg"
+      }
+    },
+    {
+      "id": "product-1844",
+      "name": "BIOBASE UV Aging Test Chamber BJPX-UATC1 / BJPX-UATC2 / BJPX-UATC3",
+      "source": "https://www.biobase.com/product/uv-aging-test-chamber",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507051107040975.jpg",
+        "file": "public/images/products/product-1844.jpg"
+      }
+    },
+    {
+      "id": "product-1845",
+      "name": "BIOBASE Mouse Cage BK-CP / BK-SS / BK-R / BK-H / BK-JM Series",
+      "source": "https://www.biobase.com/product/mouse-cage",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231638191486.jpg",
+        "file": "public/images/products/product-1845.jpg"
+      }
+    },
+    {
+      "id": "product-1846",
+      "name": "BIOBASE Compressed Air Collector BK-CAC5",
+      "source": "https://www.biobase.com/product/compressed-air-collector-bk-cac5",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504121510176836.jpg",
+        "file": "public/images/products/product-1846.jpg"
+      }
+    },
+    {
+      "id": "product-1847",
+      "name": "BIOBASE Multi-position Hotplate Magnetic Stirrer MS-H280-S4 / MS-H280-S6",
+      "source": "https://www.biobase.com/product/multi-position-hotplate-magnetic-stirrer-ms-h280-s4-ms-h280-s6",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403231529076614.jpg",
+        "file": "public/images/products/product-1847.jpg"
+      }
+    },
+    {
+      "id": "product-1848",
+      "name": "BIOBASE Balance Calibrator BK-BC2P",
+      "source": "https://www.biobase.com/product/balance-calibrator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503051319220296.jpg",
+        "file": "public/images/products/product-1848.jpg"
+      }
+    },
+    {
+      "id": "product-1849",
+      "name": "BIOBASE Handmade Rock Wool Cleanroom Panel",
+      "source": "https://www.biobase.com/product/handmade-rock-wool-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221342250448.jpg",
+        "file": "public/images/products/product-1849.jpg"
+      }
+    },
+    {
+      "id": "product-1850",
+      "name": "BIOBASE Automatic Thermal Desorption Instrument BK-TD50A",
+      "source": "https://www.biobase.com/product/automatic-thermal-desorption-instrument-bk-td50a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191316392195.jpg",
+        "file": "public/images/products/product-1850.jpg"
+      }
+    },
+    {
+      "id": "product-1851",
+      "name": "BIOBASE Water Softener BKRSY-3000",
+      "source": "https://www.biobase.com/product/water-softener-bkrsy-3000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409091328393843.jpg",
+        "file": "public/images/products/product-1851.jpg"
+      }
+    },
+    {
+      "id": "product-1852",
+      "name": "BIOBASE Handmade PU Cleanroom Panel",
+      "source": "https://www.biobase.com/product/handmade-pu-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221351265577.jpg",
+        "file": "public/images/products/product-1852.jpg"
+      }
+    },
+    {
+      "id": "product-1853",
+      "name": "BIOBASE Handmade Magnesium Oxysulfide Cleanroom Panel",
+      "source": "https://www.biobase.com/product/handmade-magnesium-oxysulfide-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221350231746.jpg",
+        "file": "public/images/products/product-1853.jpg"
+      }
+    },
+    {
+      "id": "product-1854",
+      "name": "BIOBASE Handmade Aluminum Honeycomb Cleanroom Panel",
+      "source": "https://www.biobase.com/product/handmade-aluminum-honeycomb-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221348272790.jpg",
+        "file": "public/images/products/product-1854.jpg"
+      }
+    },
+    {
+      "id": "product-1855",
+      "name": "BIOBASE Handmade Silicon Rock Cleanroom Panel",
+      "source": "https://www.biobase.com/product/handmade-silicon-rock-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221347550194.jpg",
+        "file": "public/images/products/product-1855.jpg"
+      }
+    },
+    {
+      "id": "product-1856",
+      "name": "BIOBASE Handmade Single/Double-side Glass Magnesite Wool Cleanroom Panel",
+      "source": "https://www.biobase.com/product/handmade-singledouble-side-glass-magnesite-wool-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221344521796.jpg",
+        "file": "public/images/products/product-1856.jpg"
+      }
+    },
+    {
+      "id": "product-1857",
+      "name": "BIOBASE Mechanized PU Cleanroom Panel",
+      "source": "https://www.biobase.com/product/mechanized-pu-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221340575217.jpg",
+        "file": "public/images/products/product-1857.jpg"
+      }
+    },
+    {
+      "id": "product-1858",
+      "name": "BIOBASE Mechanized Magnesium Oxysulfide Cleanroom Panel",
+      "source": "https://www.biobase.com/product/mechanized-magnesium-oxysulfide-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221334351556.jpg",
+        "file": "public/images/products/product-1858.jpg"
+      }
+    },
+    {
+      "id": "product-1859",
+      "name": "BIOBASE Mechanized Silicon Rock Cleanroom Panel",
+      "source": "https://www.biobase.com/product/mechanized-silicon-rock-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221330384389.jpg",
+        "file": "public/images/products/product-1859.jpg"
+      }
+    },
+    {
+      "id": "product-1860",
+      "name": "BIOBASE Mechanized Rock Wool Cleanroom Panel",
+      "source": "https://www.biobase.com/product/mechanized-rock-wool-cleanroom-panel",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221328504950.jpg",
+        "file": "public/images/products/product-1860.jpg"
+      }
+    },
+    {
+      "id": "product-1861",
+      "name": "BIOBASE Tower UPS BK-U1101B/H / BK-U1102B/H / BK-U1103B/H",
+      "source": "https://www.biobase.com/product/tower-ups",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207041717194336.jpg",
+        "file": "public/images/products/product-1861.jpg"
+      }
+    },
+    {
+      "id": "product-1862",
+      "name": "BIOBASE Multi-position Magnetic Stirrer with Heating H04-1",
+      "source": "https://www.biobase.com/product/multi-position-magnetic-stirrer-with-heating-h04-1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402171443134238.jpg",
+        "file": "public/images/products/product-1862.jpg"
+      }
+    },
+    {
+      "id": "product-1863",
+      "name": "BIOBASE Blue Light Transilluminator BK-BL1",
+      "source": "https://www.biobase.com/product/blue-light-transilluminator-bk-bl1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212172144228192.jpg",
+        "file": "public/images/products/product-1863.jpg"
+      }
+    },
+    {
+      "id": "product-1864",
+      "name": "BIOBASE UV Transilluminator BK-UV2",
+      "source": "https://www.biobase.com/product/uv-transilluminator-bk-uv2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212172140037449.jpg",
+        "file": "public/images/products/product-1864.jpg"
+      }
+    },
+    {
+      "id": "product-1865",
+      "name": "BIOBASE Cell Culture Plate BK-CP-6 / 12 / 24 / 48 / 96",
+      "source": "https://www.biobase.com/product/cell-culture-plate",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111524244974.jpg",
+        "file": "public/images/products/product-1865.jpg"
+      }
+    },
+    {
+      "id": "product-1866",
+      "name": "BIOBASE Knapsack Electric Disinfection Sprayer BK-KES1",
+      "source": "https://www.biobase.com/product/knapsack-electric-disinfection-sprayer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281447118500.jpg",
+        "file": "public/images/products/product-1866.jpg"
+      }
+    },
+    {
+      "id": "product-1867",
+      "name": "BIOBASE Hand-held Electric Sprayer BK-HES1",
+      "source": "https://www.biobase.com/product/hand-held-electric-sprayer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281446211337.jpg",
+        "file": "public/images/products/product-1867.jpg"
+      }
+    },
+    {
+      "id": "product-1868",
+      "name": "BIOBASE Laboratory Wastewater Treatment System BK-SFS200",
+      "source": "https://www.biobase.com/product/laboratory-wastewater-treatment-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209271724091450.jpg",
+        "file": "public/images/products/product-1868.jpg"
+      }
+    },
+    {
+      "id": "product-1869",
+      "name": "BIOBASE Infusion Pump DPfusion VP1 / VP3",
+      "source": "https://www.biobase.com/product/infusion-pump",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202203301609372649.jpg",
+        "file": "public/images/products/product-1869.jpg"
+      }
+    },
+    {
+      "id": "product-1870",
+      "name": "BIOBASE Automatic Purge and Trap Device BK-PT7900D-II",
+      "source": "https://www.biobase.com/product/automatic-purge-and-trap-device",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191321356763.jpg",
+        "file": "public/images/products/product-1870.jpg"
+      }
+    },
+    {
+      "id": "product-1871",
+      "name": "BIOBASE Self-pressurized Liquid Nitrogen Tank YDZ-30 / YDZ-200",
+      "source": "https://www.biobase.com/product/self-pressurized-liquid-nitrogen-tank",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207131649374789.jpg",
+        "file": "public/images/products/product-1871.jpg"
+      }
+    },
+    {
+      "id": "product-1872",
+      "name": "BIOBASE Ultra-low Volume Sprayer BK-ULS1 / BK-ULS2 / BK-ULS3",
+      "source": "https://www.biobase.com/product/ultra-low-volume-sprayer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209151136107126.jpg",
+        "file": "public/images/products/product-1872.jpg"
+      }
+    },
+    {
+      "id": "product-1873",
+      "name": "BIOBASE Wrist Shaker SK-W810",
+      "source": "https://www.biobase.com/product/wrist-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205171112533211.jpg",
+        "file": "public/images/products/product-1873.jpg"
+      }
+    },
+    {
+      "id": "product-1874",
+      "name": "BIOBASE Triangular Culture Shake Flask BK-CF-125B / 250B / 500B / 1000",
+      "source": "https://www.biobase.com/product/triangular-culture-shake-flask",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111519149986.jpg",
+        "file": "public/images/products/product-1874.jpg"
+      }
+    },
+    {
+      "id": "product-1875",
+      "name": "BIOBASE Screw Cap Tube BK-SCT005 / BK-SCT015 / BK-SCT020",
+      "source": "https://www.biobase.com/product/screw-cap-tube",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111503126852.jpg",
+        "file": "public/images/products/product-1875.jpg"
+      }
+    },
+    {
+      "id": "product-1876",
+      "name": "BIOBASE Magnetic Rod Sleeve and Deep Well Plate BK-MRS96C / BK-DWP96",
+      "source": "https://www.biobase.com/product/magnetic-rod-sleeve",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207211655382532.jpg",
+        "file": "public/images/products/product-1876.jpg"
+      }
+    },
+    {
+      "id": "product-1877",
+      "name": "BIOBASE Water Softener BK-WSE300 / BK-WSE500",
+      "source": "https://www.biobase.com/product/water-softener-bk-wse300-bk-wse500",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207161053487471.jpg",
+        "file": "public/images/products/product-1877.jpg"
+      }
+    },
+    {
+      "id": "product-1878",
+      "name": "BIOBASE Water Softener BK-WSE817 / BK-WSE835",
+      "source": "https://www.biobase.com/product/water-softener-wse-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207161050517076.jpg",
+        "file": "public/images/products/product-1878.jpg"
+      }
+    },
+    {
+      "id": "product-1879",
+      "name": "BIOBASE Hand-held Laser Dust Particle Counter CLJ-H630",
+      "source": "https://www.biobase.com/product/hand-held-laser-dust-particle-counter-clj-h630",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207131710290081.jpg",
+        "file": "public/images/products/product-1879.jpg"
+      }
+    },
+    {
+      "id": "product-1880",
+      "name": "BIOBASE Static Storage Liquid Nitrogen Tank YDS-10 / YDS-20",
+      "source": "https://www.biobase.com/product/static-storage-liquid-nitrogen-tank",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207131636200176.jpg",
+        "file": "public/images/products/product-1880.jpg"
+      }
+    },
+    {
+      "id": "product-1881",
+      "name": "BIOBASE Universal Oscillator BX-Z-HD",
+      "source": "https://www.biobase.com/product/universal-oscillator-bx-z-hd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207041715173161.jpg",
+        "file": "public/images/products/product-1881.jpg"
+      }
+    },
+    {
+      "id": "product-1882",
+      "name": "BIOBASE Centrifuge Bottle BK-CB250 / BK-CB500",
+      "source": "https://www.biobase.com/product/centrifuge-bottle",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111456470346.jpg",
+        "file": "public/images/products/product-1882.jpg"
+      }
+    },
+    {
+      "id": "product-1883",
+      "name": "BIOBASE Cell Culture Flask BK-CF-25 / BK-CF-75 / BK-CF-175",
+      "source": "https://www.biobase.com/product/cell-culture-flask",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111528358550.jpg",
+        "file": "public/images/products/product-1883.jpg"
+      }
+    },
+    {
+      "id": "product-1884",
+      "name": "BIOBASE Cell Culture Dish BK-CD-035 / BK-CD-060 / BK-CD-100",
+      "source": "https://www.biobase.com/product/cell-culture-dish",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111526272056.jpg",
+        "file": "public/images/products/product-1884.jpg"
+      }
+    },
+    {
+      "id": "product-1885",
+      "name": "BIOBASE ELISA Plate 805001 / 805002",
+      "source": "https://www.biobase.com/product/elisa-pate",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204111501037540.jpg",
+        "file": "public/images/products/product-1885.jpg"
+      }
+    },
+    {
+      "id": "product-1886",
+      "name": "BIOBASE Dual Syringe Pump DPfusion SPD2",
+      "source": "https://www.biobase.com/product/dual-syringe-pump",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202203301607456423.jpg",
+        "file": "public/images/products/product-1886.jpg"
+      }
+    },
+    {
+      "id": "product-1887",
+      "name": "BIOBASE Syringe Pump DPfusion SP1",
+      "source": "https://www.biobase.com/product/the-injection-pump",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202203301442015859.jpg",
+        "file": "public/images/products/product-1887.jpg"
+      }
+    }
+  ]
+}

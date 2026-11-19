@@ -1,0 +1,386 @@
+{
+  "source": "https://www.biobase.com/product-list/laboratory-temperature-control-equipments",
+  "scrapedAt": "2026-11-11",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/thermostatic-water-bath-13l-20l",
+      "models": [
+        "SY-1L4H",
+        "SY-1L6H"
+      ],
+      "duplicateOf": "product-1695 (BIOBASE SY Series Laboratory Thermostatic Water Bath, batch ini)",
+      "note": "Data berbeda antarhalaman dicatat di spesifikasi produk SY Series."
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1657",
+      "name": "BIOBASE High Temperature Thermostatic Circulating Oil/Water Bath OB-5L – OB-100L",
+      "source": "https://www.biobase.com/product/high-temperature-thermostatic-circulating-oilwater-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511201522430938.jpg",
+        "file": "public/images/products/product-1657.jpg"
+      }
+    },
+    {
+      "id": "product-1658",
+      "name": "BIOBASE Thermostatic Oil Bath BK-OB2",
+      "source": "https://www.biobase.com/product/oil-bath-bjpx-ob2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402261519412946.jpg",
+        "file": "public/images/products/product-1658.jpg"
+      }
+    },
+    {
+      "id": "product-1659",
+      "name": "BIOBASE Temperature Control Electric Sand Bath BK-SB1 / BK-SB2",
+      "source": "https://www.biobase.com/product/temperature-control-electric-sand-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412021321593277.jpg",
+        "file": "public/images/products/product-1659.jpg"
+      }
+    },
+    {
+      "id": "product-1660",
+      "name": "BIOBASE Thermostatic Oil Bath OB-1 / OB-2 (23,5 L / 37 L)",
+      "source": "https://www.biobase.com/product/biobase-ob-1-ob-2-laboratory-oil-bath-oil",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510171411453019.jpg",
+        "file": "public/images/products/product-1660.jpg"
+      }
+    },
+    {
+      "id": "product-1661",
+      "name": "BIOBASE Thermostatic Oil Bath BK-OB5 / BK-OB10 / BK-OB15 / BK-OB20",
+      "source": "https://www.biobase.com/product/laboratory-bath-5l-10l-15l-20l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505191107035387.jpg",
+        "file": "public/images/products/product-1661.jpg"
+      }
+    },
+    {
+      "id": "product-1662",
+      "name": "BIOBASE Thermostatic Shaking Water Bath SHZ-A10",
+      "source": "https://www.biobase.com/product/thermostatic-shaking-water-bath-shz-a10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202312011733574524.jpg",
+        "file": "public/images/products/product-1662.jpg"
+      }
+    },
+    {
+      "id": "product-1663",
+      "name": "BIOBASE Thermostatic Shaking Water Bath SWB-30C / SWB-30R",
+      "source": "https://www.biobase.com/product/thermostatic-shaking-water-bath-bk-wbs30c-bk-wbs30r",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505291657026531.jpg",
+        "file": "public/images/products/product-1663.jpg"
+      }
+    },
+    {
+      "id": "product-1664",
+      "name": "BIOBASE Ultrasonic Thermostatic Shaking Water Bath SHZ-S10",
+      "source": "https://www.biobase.com/product/ultrasonic-thermostatic-shaking-water-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181002459132.jpg",
+        "file": "public/images/products/product-1664.jpg"
+      }
+    },
+    {
+      "id": "product-1665",
+      "name": "BIOBASE Three-Well Thermostatic Water Bath WB-8D",
+      "source": "https://www.biobase.com/product/electric-heating-thermostat-water-tank-dk-8d",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202307181523290234.jpg",
+        "file": "public/images/products/product-1665.jpg"
+      }
+    },
+    {
+      "id": "product-1666",
+      "name": "BIOBASE Three-Well Thermostatic Water Bath BK-DS3",
+      "source": "https://www.biobase.com/product/three-well-thermostatic-water-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505191122110313.jpg",
+        "file": "public/images/products/product-1666.jpg"
+      }
+    },
+    {
+      "id": "product-1667",
+      "name": "BIOBASE Super Thermostatic Water Bath WB-501 / WB-601",
+      "source": "https://www.biobase.com/product/super-constant-temperature-water-bath-wb-501-wb-601",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221636109345.jpg",
+        "file": "public/images/products/product-1667.jpg"
+      }
+    },
+    {
+      "id": "product-1668",
+      "name": "BIOBASE Thermostatic Water Bath BK-WB Series (BK-WB1 – BK-WB8)",
+      "source": "https://www.biobase.com/product/thermostatic-water-bath-hh-s2-hh-s4-hh-s6-hh-s8",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408151513363412.jpg",
+        "file": "public/images/products/product-1668.jpg"
+      }
+    },
+    {
+      "id": "product-1669",
+      "name": "BIOBASE Thermostatic Water Bath BK-S1 / BK-S2 / BK-S4 / BK-S6 / BK-S8",
+      "source": "https://www.biobase.com/product/bath-circulator-thermostatic-water-bath-bk-s2-bk-s4-bk-s6",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505231637142352.jpg",
+        "file": "public/images/products/product-1669.jpg"
+      }
+    },
+    {
+      "id": "product-1670",
+      "name": "BIOBASE Constant Temperature Water Tank WT-42 / WT-60",
+      "source": "https://www.biobase.com/product/constant-temperature-water-tank",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604061524422355.jpg",
+        "file": "public/images/products/product-1670.jpg"
+      }
+    },
+    {
+      "id": "product-1671",
+      "name": "BIOBASE Thermostatic Water Tank BK-WT11 – BK-WT100",
+      "source": "https://www.biobase.com/product/constant-temperature-water-tank-bjpx-wb26-hh-w420-bjpx-wb100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609121156050034.jpg",
+        "file": "public/images/products/product-1671.jpg"
+      }
+    },
+    {
+      "id": "product-1672",
+      "name": "BIOBASE Thermostatic Water Tank BK-W2 / BK-W4 / BK-W6",
+      "source": "https://www.biobase.com/product/water-tank",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609171024486589.jpg",
+        "file": "public/images/products/product-1672.jpg"
+      }
+    },
+    {
+      "id": "product-1673",
+      "name": "BIOBASE Recirculating Chiller BK-RC610",
+      "source": "https://www.biobase.com/product/recirculating-chiller-bk-rc610",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510311657596215.jpg",
+        "file": "public/images/products/product-1673.jpg"
+      }
+    },
+    {
+      "id": "product-1674",
+      "name": "BIOBASE Recirculating Chiller CCA-420 / DLSB-5/20 / DLSB-20/40",
+      "source": "https://www.biobase.com/product/recirculating-chiller",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503281726133724.jpg",
+        "file": "public/images/products/product-1674.jpg"
+      }
+    },
+    {
+      "id": "product-1675",
+      "name": "BIOBASE Muffle Furnace 1200 °C MX2-12T/TP – MX30.5-12T/TP",
+      "source": "https://www.biobase.com/product/muffle-furnace",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604200857348752.jpg",
+        "file": "public/images/products/product-1675.jpg"
+      }
+    },
+    {
+      "id": "product-1676",
+      "name": "BIOBASE Muffle Furnace 1000 °C MX2-10T/TP – MX30.5-10T/TP",
+      "source": "https://www.biobase.com/product/muffle-furnace-2l-72l-16l-30l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504091645086531.jpg",
+        "file": "public/images/products/product-1676.jpg"
+      }
+    },
+    {
+      "id": "product-1677",
+      "name": "BIOBASE Electronic & Digital Hot Plate SSH-E / SSH-D Series",
+      "source": "https://www.biobase.com/product/biobase-ssh-series-electronic-digital-hot-plates",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071408501484.jpg",
+        "file": "public/images/products/product-1677.jpg"
+      }
+    },
+    {
+      "id": "product-1678",
+      "name": "BIOBASE Aluminum / Ceramic Hot Plate AH-120E – AH-600E/D",
+      "source": "https://www.biobase.com/product/aluminumceramic-hot-plate",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207011443288860.jpg",
+        "file": "public/images/products/product-1678.jpg"
+      }
+    },
+    {
+      "id": "product-1679",
+      "name": "BIOBASE Glass Ceramic Hot Plate HP550-S",
+      "source": "https://www.biobase.com/product/glass-ceramic-hot-plate",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207011407505583.jpg",
+        "file": "public/images/products/product-1679.jpg"
+      }
+    },
+    {
+      "id": "product-1680",
+      "name": "BIOBASE Electronic & Digital Heating Mantle HME-I / HMD-I (100 – 50000 ml)",
+      "source": "https://www.biobase.com/product/electronic-digital-heating-mantles",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071421181490.jpg",
+        "file": "public/images/products/product-1680.jpg"
+      }
+    },
+    {
+      "id": "product-1681",
+      "name": "BIOBASE Electronic & Digital Magnetic Stirring Heating Mantle HME-II / HMD-II",
+      "source": "https://www.biobase.com/product/electronic-digital-magnetic-stirring-heating-mantles",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071429484289.jpg",
+        "file": "public/images/products/product-1681.jpg"
+      }
+    },
+    {
+      "id": "product-1682",
+      "name": "BIOBASE Several Rows Electronic Control Heating Mantle HME-III / HMD-III",
+      "source": "https://www.biobase.com/product/several-rows-electronic-control-heating-mantles",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071416585082.jpg",
+        "file": "public/images/products/product-1682.jpg"
+      }
+    },
+    {
+      "id": "product-1683",
+      "name": "BIOBASE Super Thermostatic Water Bath BK-WT20C",
+      "source": "https://www.biobase.com/product/super-thermostatic-water-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071344333243.jpg",
+        "file": "public/images/products/product-1683.jpg"
+      }
+    },
+    {
+      "id": "product-1684",
+      "name": "BIOBASE Transparent Water Bath SY-6L / SY-8L / SY-20L",
+      "source": "https://www.biobase.com/product/transparent-water-bath-7l-12l-26l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506051106590349.jpg",
+        "file": "public/images/products/product-1684.jpg"
+      }
+    },
+    {
+      "id": "product-1685",
+      "name": "BIOBASE Muffle Furnace MX Series 1000 – 1700 °C",
+      "source": "https://www.biobase.com/product/muffle-furnace-mx-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208091714578113.jpg",
+        "file": "public/images/products/product-1685.jpg"
+      }
+    },
+    {
+      "id": "product-1686",
+      "name": "BIOBASE Muffle Furnace 1200 °C MC2.5-12 / MC5-12 / MC10-12",
+      "source": "https://www.biobase.com/product/biobase-mc25-12-mc5-12-mc10-12-lab-1200-degree-celsius-muffle-furnace",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110160918168687.jpg",
+        "file": "public/images/products/product-1686.jpg"
+      }
+    },
+    {
+      "id": "product-1687",
+      "name": "BIOBASE Thermostatic Shaking Water Bath SWB-301 / SWB-302 / SWB-303",
+      "source": "https://www.biobase.com/product/thermostatic-shaking-water-bath-swb-301-swb-302-swb-303",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603271549174177.jpg",
+        "file": "public/images/products/product-1687.jpg"
+      }
+    },
+    {
+      "id": "product-1688",
+      "name": "BIOBASE Electric Hotplate BJPX-HP3040",
+      "source": "https://www.biobase.com/product/electric-hotplate-bjpx-hpg3040",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503080914368516.jpg",
+        "file": "public/images/products/product-1688.jpg"
+      }
+    },
+    {
+      "id": "product-1689",
+      "name": "BIOBASE Vacuum Atmosphere Furnace MXV7-11TP (7,2 L)",
+      "source": "https://www.biobase.com/product/vacuum-atmosphere-furnace-72l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507121550590409.jpg",
+        "file": "public/images/products/product-1689.jpg"
+      }
+    },
+    {
+      "id": "product-1690",
+      "name": "BIOBASE Thermostatic Shaking Water Bath SWB-A / SWB-B / SWB-C",
+      "source": "https://www.biobase.com/product/biobase-swb-a-swb-b-swb-c-thermostatic-shaking-water-bath-machine-for-lab",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506122103260894.jpg",
+        "file": "public/images/products/product-1690.jpg"
+      }
+    },
+    {
+      "id": "product-1691",
+      "name": "BIOBASE Laboratory Electric Ceramic Hot Plate CH-300 / CH-400",
+      "source": "https://www.biobase.com/product/biobase-ch-300-ch-400-laboratory-electric-ceramic-hot-plate",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506271615132458.jpg",
+        "file": "public/images/products/product-1691.jpg"
+      }
+    },
+    {
+      "id": "product-1692",
+      "name": "BIOBASE Cooling Shaking Water Bath BK-SHA2",
+      "source": "https://www.biobase.com/product/cooling-shaking-water-bath-bk-sha2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081317518195.jpg",
+        "file": "public/images/products/product-1692.jpg"
+      }
+    },
+    {
+      "id": "product-1693",
+      "name": "BIOBASE Electronic & Digital Magnetic Stirring Heating Mantle HME-IIB / HME-IIIB (50 – 20000 ml)",
+      "source": "https://www.biobase.com/product/electronic-digital-magnetic-stirring-heating-mantles-hme-iib-hme-iiib",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212261426352192.jpg",
+        "file": "public/images/products/product-1693.jpg"
+      }
+    },
+    {
+      "id": "product-1694",
+      "name": "BIOBASE Electronic & Digital Heating Mantle HME-IB / HMD-IIC (50 – 20000 ml)",
+      "source": "https://www.biobase.com/product/electronic-digital-heating-mantles-hme-ib-hmd-iic",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212261422386948.jpg",
+        "file": "public/images/products/product-1694.jpg"
+      }
+    },
+    {
+      "id": "product-1695",
+      "name": "BIOBASE SY Series Laboratory Thermostatic Water Bath",
+      "source": "https://www.biobase.com/product/biobase-sy-series-laboratory-thermostatic-water-bath",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110161313539861.jpg",
+        "file": "public/images/products/product-1695.jpg"
+      }
+    },
+    {
+      "id": "product-1696",
+      "name": "BIOBASE Corpse Refrigerator BK-XG1 – BK-XG6",
+      "source": "https://www.biobase.com/product/corpse-refrigerator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231630404579.jpg",
+        "file": "public/images/products/product-1696.jpg"
+      }
+    },
+    {
+      "id": "product-1697",
+      "name": "BIOBASE Vacuum Atmosphere Furnace MXV6-10TP",
+      "source": "https://www.biobase.com/product/vacuum-atmosphere-furnace-mxv6-10tp",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191007224656.jpg",
+        "file": "public/images/products/product-1697.jpg"
+      }
+    }
+  ]
+}

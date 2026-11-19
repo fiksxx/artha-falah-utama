@@ -1,0 +1,554 @@
+{
+  "source": "https://www.biobase.com/product-list/liquid-processing-instruments",
+  "scrapedAt": "2026-11-11",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/toppette-mechanical-single-channel-adjustable-volume-pipettes",
+      "models": [
+        "7010101001",
+        "7010101004",
+        "7010101005",
+        "7010101006",
+        "7010101008",
+        "7010101009",
+        "7010101011",
+        "7010101014"
+      ],
+      "duplicateOf": "product-01 … product-09 (DLAB TopPette Mechanical Pipette, brand-04)",
+      "note": "Varian 7010101016, 7010101045, 7010101044 belum ada di katalog; tidak ditambahkan — perlu keputusan."
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1598",
+      "name": "BIOBASE Vortex Mixer BJPX-VW1",
+      "source": "https://www.biobase.com/product/vortex-mixer-bjpx-vw1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202502251720410025.jpg",
+        "file": "public/images/products/product-1598.jpg"
+      }
+    },
+    {
+      "id": "product-1599",
+      "name": "BIOBASE Roller Mixer BJPX-XSL / BJPX-XSS",
+      "source": "https://www.biobase.com/product/roller-mixer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202611051343236299.jpg",
+        "file": "public/images/products/product-1599.jpg"
+      }
+    },
+    {
+      "id": "product-1600",
+      "name": "BIOBASE Dispensing Pipette BK-DP5000",
+      "source": "https://www.biobase.com/product/dispensing-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610311318054915.jpg",
+        "file": "public/images/products/product-1600.jpg"
+      }
+    },
+    {
+      "id": "product-1601",
+      "name": "BIOBASE Handheld High Speed Homogenizer BK-H6B",
+      "source": "https://www.biobase.com/product/handheld-high-speed-homogenizer-bk-h6b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210180947376970.jpg",
+        "file": "public/images/products/product-1601.jpg"
+      }
+    },
+    {
+      "id": "product-1602",
+      "name": "BIOBASE StepMate Stepper",
+      "source": "https://www.biobase.com/product/stepmate-stepper",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210091529104485.jpg",
+        "file": "public/images/products/product-1602.jpg"
+      }
+    },
+    {
+      "id": "product-1603",
+      "name": "BIOBASE Automatic Micro Liquid Dispenser AMS-01",
+      "source": "https://www.biobase.com/product/automatic-micro-liquid-dispenser-ams-01",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211262054532370.jpg",
+        "file": "public/images/products/product-1603.jpg"
+      }
+    },
+    {
+      "id": "product-1604",
+      "name": "BIOBASE Bottle-Top Dispenser 1 – 50 ml",
+      "source": "https://www.biobase.com/product/bottle-top-dispenser",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402171054337686.jpg",
+        "file": "public/images/products/product-1604.jpg"
+      }
+    },
+    {
+      "id": "product-1605",
+      "name": "BIOBASE Electronic Bottle-Top Dispenser DFIow",
+      "source": "https://www.biobase.com/product/electronic-bottle-top-dispenser",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281356253592.jpg",
+        "file": "public/images/products/product-1605.jpg"
+      }
+    },
+    {
+      "id": "product-1606",
+      "name": "BIOBASE DispensMate Bottle-Top Dispenser",
+      "source": "https://www.biobase.com/product/dispensmate-bottle-top-dispenser",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281352493181.jpg",
+        "file": "public/images/products/product-1606.jpg"
+      }
+    },
+    {
+      "id": "product-1607",
+      "name": "BIOBASE Homogenizer BH-50P",
+      "source": "https://www.biobase.com/product/homogenizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061308195273.jpg",
+        "file": "public/images/products/product-1607.jpg"
+      }
+    },
+    {
+      "id": "product-1608",
+      "name": "BIOBASE DispensMate-E Bottle-Top Dispenser",
+      "source": "https://www.biobase.com/product/dispensmate-e-bottle-top-dispenser",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509231714524607.jpg",
+        "file": "public/images/products/product-1608.jpg"
+      }
+    },
+    {
+      "id": "product-1609",
+      "name": "BIOBASE Pipette Filler BK-PF100",
+      "source": "https://www.biobase.com/product/pipette-filler-bk-pf100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202401120942558616.jpg",
+        "file": "public/images/products/product-1609.jpg"
+      }
+    },
+    {
+      "id": "product-1610",
+      "name": "BIOBASE Levo Plus Pipette Filler",
+      "source": "https://www.biobase.com/product/levo-plus-pipette-filler",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510281719054037.jpg",
+        "file": "public/images/products/product-1610.jpg"
+      }
+    },
+    {
+      "id": "product-1611",
+      "name": "BIOBASE Round Pipette Stand BK-PS001",
+      "source": "https://www.biobase.com/product/pipette-stand-bk-ps001",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408261410369829.jpg",
+        "file": "public/images/products/product-1611.jpg"
+      }
+    },
+    {
+      "id": "product-1612",
+      "name": "BIOBASE Pipette Stand Round / Linear (7030000084 / 7030000085)",
+      "source": "https://www.biobase.com/product/pipette-stand",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281346220967.jpg",
+        "file": "public/images/products/product-1612.jpg"
+      }
+    },
+    {
+      "id": "product-1613",
+      "name": "BIOBASE E-Pipette Single-Channel Electronic Pipette BK-EP Series",
+      "source": "https://www.biobase.com/product/e-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202401120943511159.jpg",
+        "file": "public/images/products/product-1613.jpg"
+      }
+    },
+    {
+      "id": "product-1614",
+      "name": "BIOBASE Rotary Evaporator RE-201D / RE-301 / RE-501 / RE-1002 / RE-2002 / RE-5003",
+      "source": "https://www.biobase.com/product/biobase-small-capacity-rotary-evaporator-rotary",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610150908405736.jpg",
+        "file": "public/images/products/product-1614.jpg"
+      }
+    },
+    {
+      "id": "product-1615",
+      "name": "BIOBASE Electronic Pipette (Cat. No. 7016201001 – 7016201004)",
+      "source": "https://www.biobase.com/product/electonic-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209281334361666.jpg",
+        "file": "public/images/products/product-1615.jpg"
+      }
+    },
+    {
+      "id": "product-1616",
+      "name": "BIOBASE TopPette / MicroPette Plus 12-Channel Adjustable Volume Pipettes",
+      "source": "https://www.biobase.com/product/toppette-mechanical-pipettes",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503261521212995.jpg",
+        "file": "public/images/products/product-1616.jpg"
+      }
+    },
+    {
+      "id": "product-1617",
+      "name": "BIOBASE MicroPette Plus Autoclavable 8-Channel Pipette",
+      "source": "https://www.biobase.com/product/micropette-plus-autoclavable-pipette-7042303004",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121525121576.jpg",
+        "file": "public/images/products/product-1617.jpg"
+      }
+    },
+    {
+      "id": "product-1618",
+      "name": "BIOBASE Multi-Channel Pipette BK-8P / BK-12P Series",
+      "source": "https://www.biobase.com/product/multi-channel-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505201740263351.jpg",
+        "file": "public/images/products/product-1618.jpg"
+      }
+    },
+    {
+      "id": "product-1619",
+      "name": "BIOBASE TopPette Mechanical 8-Channel Pipette",
+      "source": "https://www.biobase.com/product/8-channel-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503261518519141.jpg",
+        "file": "public/images/products/product-1619.jpg"
+      }
+    },
+    {
+      "id": "product-1620",
+      "name": "BIOBASE MicroPette Plus Autoclavable Fixed Volume Pipette",
+      "source": "https://www.biobase.com/product/micropette-plus-autoclavable-fixed-volume-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121611481073.jpg",
+        "file": "public/images/products/product-1620.jpg"
+      }
+    },
+    {
+      "id": "product-1621",
+      "name": "BIOBASE Single Channel Fixed Pipette BK-FP Series",
+      "source": "https://www.biobase.com/product/single-channel-digital-fixed-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202401120942105561.jpg",
+        "file": "public/images/products/product-1621.jpg"
+      }
+    },
+    {
+      "id": "product-1622",
+      "name": "BIOBASE Single Channel Fixed Pipettes (Cat. No. 10102001 – 10102006)",
+      "source": "https://www.biobase.com/product/single-channel-digital-fixed-pipette1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407201021157487.jpg",
+        "file": "public/images/products/product-1622.jpg"
+      }
+    },
+    {
+      "id": "product-1623",
+      "name": "BIOBASE TopPette Mechanical Fixed Volume Pipettes",
+      "source": "https://www.biobase.com/product/toppette-mechanical-fixed-volume-pipettes",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121629526003.jpg",
+        "file": "public/images/products/product-1623.jpg"
+      }
+    },
+    {
+      "id": "product-1624",
+      "name": "BIOBASE Qpette Mechanical Fixed Volume Pipettes",
+      "source": "https://www.biobase.com/product/qpette-mechanical-fixed-volume-pipettes",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121630077612.jpg",
+        "file": "public/images/products/product-1624.jpg"
+      }
+    },
+    {
+      "id": "product-1625",
+      "name": "BIOBASE MicroPette Plus Autoclavable Adjustable Pipette",
+      "source": "https://www.biobase.com/product/micropette-plus-autoclavable-adjustable-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121603462377.jpg",
+        "file": "public/images/products/product-1625.jpg"
+      }
+    },
+    {
+      "id": "product-1626",
+      "name": "BIOBASE Classic Single Channel Adjustable Pipette BK-AP Series",
+      "source": "https://www.biobase.com/product/classic-single-channel-adjustable-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408261431014370.jpg",
+        "file": "public/images/products/product-1626.jpg"
+      }
+    },
+    {
+      "id": "product-1627",
+      "name": "BIOBASE Micro Single Channel Adjustable Pipette",
+      "source": "https://www.biobase.com/product/micro-pipette",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121650123153.jpg",
+        "file": "public/images/products/product-1627.jpg"
+      }
+    },
+    {
+      "id": "product-1628",
+      "name": "BIOBASE Qpette Mechanical Single Channel Adjustable Pipettes",
+      "source": "https://www.biobase.com/product/qpette-mechanical-single-channel-adjustable-pipettes",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606121449197028.jpg",
+        "file": "public/images/products/product-1628.jpg"
+      }
+    },
+    {
+      "id": "product-1629",
+      "name": "BIOBASE Vortex Mixer BK-VX1 / BK-VX2",
+      "source": "https://www.biobase.com/product/vortex-mixer-bk-vx1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610060947592605.jpg",
+        "file": "public/images/products/product-1629.jpg"
+      }
+    },
+    {
+      "id": "product-1630",
+      "name": "BIOBASE Vortex Mixer BK-VX3",
+      "source": "https://www.biobase.com/product/vortex-mixer-bk-vx3",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610060944563953.jpg",
+        "file": "public/images/products/product-1630.jpg"
+      }
+    },
+    {
+      "id": "product-1631",
+      "name": "BIOBASE Small Capacity Rotary Evaporator RE-2000A / RE-2000B / RE-2000E / RE-52A / RE-52C / RE-5299",
+      "source": "https://www.biobase.com/product/biobase-small-capacity-rotary-evaporator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301116195031.jpg",
+        "file": "public/images/products/product-1631.jpg"
+      }
+    },
+    {
+      "id": "product-1632",
+      "name": "BIOBASE Explosion-proof Rotary Evaporator ExRE-1002 / ExRE-2002 / ExRE-5003",
+      "source": "https://www.biobase.com/product/biobase-exre-5003-10l-20l-50l-explosion-proof-rotary-evaporator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301114371960.jpg",
+        "file": "public/images/products/product-1632.jpg"
+      }
+    },
+    {
+      "id": "product-1633",
+      "name": "BIOBASE Rotary Evaporator (New Design) RE 100-Pro",
+      "source": "https://www.biobase.com/product/rotary-evaporator-new-design",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209161727141324.jpg",
+        "file": "public/images/products/product-1633.jpg"
+      }
+    },
+    {
+      "id": "product-1634",
+      "name": "BIOBASE Rotary Evaporator RE-2012",
+      "source": "https://www.biobase.com/product/re-2012-rotary-evaporator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509021533385195.jpg",
+        "file": "public/images/products/product-1634.jpg"
+      }
+    },
+    {
+      "id": "product-1635",
+      "name": "BIOBASE Mini Vortex Mixer MX-Mini",
+      "source": "https://www.biobase.com/product/mini-vortex-mixer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151612217665.jpg",
+        "file": "public/images/products/product-1635.jpg"
+      }
+    },
+    {
+      "id": "product-1636",
+      "name": "BIOBASE Vortex Mixer VM25 / VM25D",
+      "source": "https://www.biobase.com/product/vortex-mixer-vm25-vm25d",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151512202969.jpg",
+        "file": "public/images/products/product-1636.jpg"
+      }
+    },
+    {
+      "id": "product-1637",
+      "name": "BIOBASE Vortex Mixer MX-S / MX-F",
+      "source": "https://www.biobase.com/product/biobase-mx-s-mx-f-mini-vortex-mixer-shaker-lab",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507291100584294.jpg",
+        "file": "public/images/products/product-1637.jpg"
+      }
+    },
+    {
+      "id": "product-1638",
+      "name": "BIOBASE Multi-Tube Vortex Mixer BK-VX2800",
+      "source": "https://www.biobase.com/product/multi-tube-vortex-mixer-bk-vx2800",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202401131624303494.jpg",
+        "file": "public/images/products/product-1638.jpg"
+      }
+    },
+    {
+      "id": "product-1639",
+      "name": "BIOBASE Online Homogenizer BK-OH25 / BK-OH25D",
+      "source": "https://www.biobase.com/product/online-homogenizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409020919401406.jpg",
+        "file": "public/images/products/product-1639.jpg"
+      }
+    },
+    {
+      "id": "product-1640",
+      "name": "BIOBASE Homogenizer D-160/5 / D-160/10",
+      "source": "https://www.biobase.com/product/homogenizer-d-160",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241511238193.jpg",
+        "file": "public/images/products/product-1640.jpg"
+      }
+    },
+    {
+      "id": "product-1641",
+      "name": "BIOBASE Sterile Homogenizer BFH-01 / BFH-02",
+      "source": "https://www.biobase.com/product/sterile-homogenizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202502061037404858.jpg",
+        "file": "public/images/products/product-1641.jpg"
+      }
+    },
+    {
+      "id": "product-1642",
+      "name": "BIOBASE Rotary Evaporator BK-RE-1A",
+      "source": "https://www.biobase.com/product/rotary-evaporator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309061708545092.jpg",
+        "file": "public/images/products/product-1642.jpg"
+      }
+    },
+    {
+      "id": "product-1643",
+      "name": "BIOBASE Automatic Shoe Cover Dispenser BK-SCD-W / BK-SCD-WH",
+      "source": "https://www.biobase.com/product/shoe-cover-dispenser",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511011435394508.jpg",
+        "file": "public/images/products/product-1643.jpg"
+      }
+    },
+    {
+      "id": "product-1644",
+      "name": "BIOBASE High Speed Disperser BJPX-LFS",
+      "source": "https://www.biobase.com/product/high-speed-disperser",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605160856011800.jpg",
+        "file": "public/images/products/product-1644.jpg"
+      }
+    },
+    {
+      "id": "product-1645",
+      "name": "BIOBASE Vortex Mixer BJPX-VW",
+      "source": "https://www.biobase.com/product/vortex-mixer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509201551302038.jpg",
+        "file": "public/images/products/product-1645.jpg"
+      }
+    },
+    {
+      "id": "product-1646",
+      "name": "BIOBASE Roller Mixer BK-RX6 / BK-RX6F",
+      "source": "https://www.biobase.com/product/roller-mixer-bk-rx6-bk-rx6f",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406141423412017.jpg",
+        "file": "public/images/products/product-1646.jpg"
+      }
+    },
+    {
+      "id": "product-1647",
+      "name": "BIOBASE Vertical Rotating Mixer BK-RL20 / MX-RL-E / MX-RL-Pro",
+      "source": "https://www.biobase.com/product/vertical-rotating-mixer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512221156107586.jpg",
+        "file": "public/images/products/product-1647.jpg"
+      }
+    },
+    {
+      "id": "product-1648",
+      "name": "BIOBASE Rotating Mixer BK-RD20 / MX-RD-E / MX-RD-Pro",
+      "source": "https://www.biobase.com/product/biobase-mx-rd-e-mx-rd-pro-laboratory-rotator-rotating-mixer-laboratory",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512221148511432.jpg",
+        "file": "public/images/products/product-1648.jpg"
+      }
+    },
+    {
+      "id": "product-1649",
+      "name": "BIOBASE Microplate Mixer MX-M",
+      "source": "https://www.biobase.com/product/biobase-mx-m-lab-microplate-mixer-lab-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507291111114070.jpg",
+        "file": "public/images/products/product-1649.jpg"
+      }
+    },
+    {
+      "id": "product-1650",
+      "name": "BIOBASE Laboratory Roller Mixer MX-T6-S / MX-T6-Pro",
+      "source": "https://www.biobase.com/product/biobase-mx-t6-s-mx-t6-pro-laboratory-roller-mixer-mixing-blood-samples-mixers",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507291122582688.jpg",
+        "file": "public/images/products/product-1650.jpg"
+      }
+    },
+    {
+      "id": "product-1651",
+      "name": "BIOBASE Mini Vortex Mixer BK-VX5S",
+      "source": "https://www.biobase.com/product/vortex-mixer-bk-v5s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503311456172619.jpg",
+        "file": "public/images/products/product-1651.jpg"
+      }
+    },
+    {
+      "id": "product-1652",
+      "name": "BIOBASE Multi-Tube Vortex Mixer BHY-2500",
+      "source": "https://www.biobase.com/product/multi-tube-vortex-mixer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210151404385179.jpg",
+        "file": "public/images/products/product-1652.jpg"
+      }
+    },
+    {
+      "id": "product-1653",
+      "name": "BIOBASE Homogenizer D-200",
+      "source": "https://www.biobase.com/product/homogenizer-d-200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509151501160747.jpg",
+        "file": "public/images/products/product-1653.jpg"
+      }
+    },
+    {
+      "id": "product-1654",
+      "name": "BIOBASE High Speed Ultrasonic Homogenizer BH-2000",
+      "source": "https://www.biobase.com/product/high-speed-ultrasonic-homogenizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508161552363093.jpg",
+        "file": "public/images/products/product-1654.jpg"
+      }
+    },
+    {
+      "id": "product-1655",
+      "name": "BIOBASE Rotary Evaporator RE-5000",
+      "source": "https://www.biobase.com/product/rotary-evaporator-re-5000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403091152398475.jpg",
+        "file": "public/images/products/product-1655.jpg"
+      }
+    },
+    {
+      "id": "product-1656",
+      "name": "BIOBASE Stomacher Blender BK-SHG04 / BK-SHG05",
+      "source": "https://www.biobase.com/product/stomacher-blender",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241522089919.jpg",
+        "file": "public/images/products/product-1656.jpg"
+      }
+    }
+  ]
+}

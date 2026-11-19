@@ -1,0 +1,60 @@
+{
+  "source": "https://www.biobase.com/product-list/drying-oven",
+  "scrapedAt": "2026-11-10",
+  "products": [
+    {
+      "id": "product-1159",
+      "name": "BIOBASE Vacuum Drying Oven BJPX-ZK25A / ZK50A / ZK25B / ZK50B",
+      "source": "https://www.biobase.com/product/vacuum-drying-oven-25l-50l-25l-50l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508091540031196.jpg",
+        "file": "public/images/products/product-1159.jpg"
+      }
+    },
+    {
+      "id": "product-1160",
+      "name": "BIOBASE Vacuum Drying Oven BOV-V / BOV-VL Series",
+      "source": "https://www.biobase.com/product/vacuum-drying-oven-bov-25v-bov-53v-bov-91v-bov-210v-bov-414v",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412121536082241.jpg",
+        "file": "public/images/products/product-1160.jpg"
+      }
+    },
+    {
+      "id": "product-1161",
+      "name": "BIOBASE Constant-temperature Drying Oven BJPX-HDO Series",
+      "source": "https://www.biobase.com/product/constant-temperature-drying-oven-bjpx-hdo-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509281608449676.jpg",
+        "file": "public/images/products/product-1161.jpg"
+      }
+    },
+    {
+      "id": "product-1162",
+      "name": "BIOBASE Forced Air Drying Oven BJPX-HG Series (23 – 270 L)",
+      "source": "https://www.biobase.com/product/forced-air-drying-oven-bjpx-hg-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510091333549396.jpg",
+        "file": "public/images/products/product-1162.jpg"
+      }
+    },
+    {
+      "id": "product-1163",
+      "name": "BIOBASE High Temperature Drying Oven BOV-H50 / BOV-H100 / BOV-H226",
+      "source": "https://www.biobase.com/product/benchtop-high-temperature-hot-air-circulation-drying-oven",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412131652538963.jpg",
+        "file": "public/images/products/product-1163.jpg"
+      }
+    },
+    {
+      "id": "product-1164",
+      "name": "BIOBASE Constant-Temperature Drying Oven BOV-T30C / T70C / T140C / T270C",
+      "source": "https://www.biobase.com/product/constant-temperature-drying-ovenbov-tc",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507241450248928.jpg",
+        "file": "public/images/products/product-1164.jpg"
+      }
+    }
+  ]
+}

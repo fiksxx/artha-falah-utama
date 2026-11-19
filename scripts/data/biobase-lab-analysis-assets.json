@@ -1,0 +1,1656 @@
+{
+  "source": "https://www.biobase.com/product-list/laboratory-analysis-equipments",
+  "scrapedAt": "2026-11-10",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/ti-50-automatic-potential-titrator",
+      "models": "Ti-50",
+      "duplicateOf": "product-1341"
+    },
+    {
+      "source": "https://www.biobase.com/product/exhaust-system-scrubber",
+      "models": "ES1B",
+      "duplicateOf": "product-1365"
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1245",
+      "name": "BIOBASE Classic Electronic Balance BE-G / BE-N Series (Economic Series)",
+      "source": "https://www.biobase.com/product/be-gn-classic-electronic-balance-economic-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205121417502161.jpg",
+        "file": "public/images/products/product-1245.jpg"
+      }
+    },
+    {
+      "id": "product-1246",
+      "name": "BIOBASE Electronic Precision Balance BP-B / BP-P Series",
+      "source": "https://www.biobase.com/product/bp-bp-series-electronic-precision-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205121005081143.jpg",
+        "file": "public/images/products/product-1246.jpg"
+      }
+    },
+    {
+      "id": "product-1247",
+      "name": "BIOBASE Electronic Precision Balance BP-PB / BP-PL Series",
+      "source": "https://www.biobase.com/product/bp-pbl-series-electronic-precision-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609281336369844.jpg",
+        "file": "public/images/products/product-1247.jpg"
+      }
+    },
+    {
+      "id": "product-1248",
+      "name": "BIOBASE Electronic Precision Balance BP-N Series",
+      "source": "https://www.biobase.com/product/bp-n-series-electronic-precision-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609281339159546.jpg",
+        "file": "public/images/products/product-1248.jpg"
+      }
+    },
+    {
+      "id": "product-1249",
+      "name": "BIOBASE Electronic Analytical Balance BA-B Series (External Calibration)",
+      "source": "https://www.biobase.com/product/ba-b-series-electronic-analytical-balance-external-calibration",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205120934561394.jpg",
+        "file": "public/images/products/product-1249.jpg"
+      }
+    },
+    {
+      "id": "product-1250",
+      "name": "BIOBASE Electronic Precision Balance BP Series (10 mg / 100 mg)",
+      "source": "https://www.biobase.com/product/bp-series-electronic-precision-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205121335062240.jpg",
+        "file": "public/images/products/product-1250.jpg"
+      }
+    },
+    {
+      "id": "product-1251",
+      "name": "BIOBASE Automatic Electronic Analytical Balance BA-C Series (Internal Calibration)",
+      "source": "https://www.biobase.com/product/ba-c-automatic-electronic-analytical-balance-internal-calibration",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205120910212715.jpg",
+        "file": "public/images/products/product-1251.jpg"
+      }
+    },
+    {
+      "id": "product-1252",
+      "name": "BIOBASE Electronic Balance BE Series",
+      "source": "https://www.biobase.com/product/be-series-electronic-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205121338478766.jpg",
+        "file": "public/images/products/product-1252.jpg"
+      }
+    },
+    {
+      "id": "product-1253",
+      "name": "BIOBASE Automatic Electronic Analytical Balance BA-N Series (Internal Calibration, Economic Series)",
+      "source": "https://www.biobase.com/product/ba-n-automatic-electronic-analytical-balance-internal-calibration-economic-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205120922233877.jpg",
+        "file": "public/images/products/product-1253.jpg"
+      }
+    },
+    {
+      "id": "product-1254",
+      "name": "BIOBASE Automatic Electronic Analytical Balance BA-E (External Calibration) / BA-EN (Internal Calibration)",
+      "source": "https://www.biobase.com/product/automatic-electronic-analytical-balance-ba-e-external-calibration-ba-en-internal-calibration",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412191559459435.jpg",
+        "file": "public/images/products/product-1254.jpg"
+      }
+    },
+    {
+      "id": "product-1255",
+      "name": "BIOBASE Large-scale Electronic Balance BE-L Series",
+      "source": "https://www.biobase.com/product/large-scale-electronic-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209061546166978.jpg",
+        "file": "public/images/products/product-1255.jpg"
+      }
+    },
+    {
+      "id": "product-1256",
+      "name": "BIOBASE Electronic Precision Balance BH-B Series",
+      "source": "https://www.biobase.com/product/bh-b-series-electronic-precision-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503051316351844.jpg",
+        "file": "public/images/products/product-1256.jpg"
+      }
+    },
+    {
+      "id": "product-1257",
+      "name": "BIOBASE Automatic Electronic Analytical Balance BG-B / BG-C",
+      "source": "https://www.biobase.com/product/automatic-electronic-analytical-balance-bg-b-bg-c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503031549131035.jpg",
+        "file": "public/images/products/product-1257.jpg"
+      }
+    },
+    {
+      "id": "product-1258",
+      "name": "BIOBASE Semi-micro Analytical Balance SEM Series",
+      "source": "https://www.biobase.com/product/semi-micro-analytical-balance-sem-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208171559356062.jpg",
+        "file": "public/images/products/product-1258.jpg"
+      }
+    },
+    {
+      "id": "product-1259",
+      "name": "BIOBASE Rapid Moisture Meter BM-110 Series",
+      "source": "https://www.biobase.com/product/bm-50-series-rapid-moisture-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181521373029.jpg",
+        "file": "public/images/products/product-1259.jpg"
+      }
+    },
+    {
+      "id": "product-1260",
+      "name": "BIOBASE Rapid Moisture Meter BM-E50 / BM-E10 / BM-E01",
+      "source": "https://www.biobase.com/product/rapid-moisture-meter-bm-e50-bm-e10-bm-e01",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021105189169.jpg",
+        "file": "public/images/products/product-1260.jpg"
+      }
+    },
+    {
+      "id": "product-1261",
+      "name": "BIOBASE Semi-micro Analytical Balance N-SEM Series",
+      "source": "https://www.biobase.com/product/semi-micro-analytical-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241329572916.jpg",
+        "file": "public/images/products/product-1261.jpg"
+      }
+    },
+    {
+      "id": "product-1262",
+      "name": "BIOBASE Electronic Density (Specific Gravity) Balance BA-100D / BA-200D",
+      "source": "https://www.biobase.com/product/electronic-density-specific-gravity-balance",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311271326233164.jpg",
+        "file": "public/images/products/product-1262.jpg"
+      }
+    },
+    {
+      "id": "product-1263",
+      "name": "BIOBASE Carbon & Sulfur Analyzer BK-CSA5 / BK-CSA6",
+      "source": "https://www.biobase.com/product/carbon-sulfur-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605081359391114.jpg",
+        "file": "public/images/products/product-1263.jpg"
+      }
+    },
+    {
+      "id": "product-1264",
+      "name": "BIOBASE COD Analyzer COD-100 with COD-100R Reactor",
+      "source": "https://www.biobase.com/product/cod-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503141045387250.jpg",
+        "file": "public/images/products/product-1264.jpg"
+      }
+    },
+    {
+      "id": "product-1265",
+      "name": "BIOBASE Water Activity Meter BWA-3A / BWA-6",
+      "source": "https://www.biobase.com/product/water-activity-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209271332563741.jpg",
+        "file": "public/images/products/product-1265.jpg"
+      }
+    },
+    {
+      "id": "product-1266",
+      "name": "BIOBASE Portable Water Analyzer BK-WA1000",
+      "source": "https://www.biobase.com/product/portable-water-analyzer-bk-wa1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408050915415538.jpg",
+        "file": "public/images/products/product-1266.jpg"
+      }
+    },
+    {
+      "id": "product-1267",
+      "name": "BIOBASE Water Activity Meter BWA-4B",
+      "source": "https://www.biobase.com/product/water-activity-meter-bwa-4b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603051424195442.jpg",
+        "file": "public/images/products/product-1267.jpg"
+      }
+    },
+    {
+      "id": "product-1268",
+      "name": "BIOBASE Benchtop Water Analyzer BK-WA2004",
+      "source": "https://www.biobase.com/product/benchtop-water-analyzer-bk-wa2004",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408050922037552.jpg",
+        "file": "public/images/products/product-1268.jpg"
+      }
+    },
+    {
+      "id": "product-1269",
+      "name": "BIOBASE Colorimeter BCM-110 / BCM-200",
+      "source": "https://www.biobase.com/product/colorimeter-bcm-110-bcm-200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231618145327.jpg",
+        "file": "public/images/products/product-1269.jpg"
+      }
+    },
+    {
+      "id": "product-1270",
+      "name": "BIOBASE Spectrophotometric Colorimeter BCM-810",
+      "source": "https://www.biobase.com/product/spectrophotometric-colorimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510181523031190.jpg",
+        "file": "public/images/products/product-1270.jpg"
+      }
+    },
+    {
+      "id": "product-1271",
+      "name": "BIOBASE Cooking Oil Tester COT-280",
+      "source": "https://www.biobase.com/product/cooking-oil-tester-cot-280",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507311414513246.jpg",
+        "file": "public/images/products/product-1271.jpg"
+      }
+    },
+    {
+      "id": "product-1272",
+      "name": "BIOBASE Density Meter BK-DM450A / BK-DM430A / BK-DM350A",
+      "source": "https://www.biobase.com/product/density-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603251114415566.jpg",
+        "file": "public/images/products/product-1272.jpg"
+      }
+    },
+    {
+      "id": "product-1273",
+      "name": "BIOBASE Solid Densimeter BK-DME300SA",
+      "source": "https://www.biobase.com/product/solid-densimeter-bk-dme300sa",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202608151342088170.jpg",
+        "file": "public/images/products/product-1273.jpg"
+      }
+    },
+    {
+      "id": "product-1274",
+      "name": "BIOBASE Solid Densimeter BK-DME300S / BK-DME600S",
+      "source": "https://www.biobase.com/product/solid-densimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231659416811.jpg",
+        "file": "public/images/products/product-1274.jpg"
+      }
+    },
+    {
+      "id": "product-1275",
+      "name": "BIOBASE Precious Metal Tester BK-DMG Series",
+      "source": "https://www.biobase.com/product/biobase-bk-dmg-series-multi-mode-precious-metal-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181357370822.jpg",
+        "file": "public/images/products/product-1275.jpg"
+      }
+    },
+    {
+      "id": "product-1276",
+      "name": "BIOBASE Solid and Liquid Densimeter BK-DME300D / BK-DME600D",
+      "source": "https://www.biobase.com/product/solid-and-liquid-densimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231705192990.jpg",
+        "file": "public/images/products/product-1276.jpg"
+      }
+    },
+    {
+      "id": "product-1277",
+      "name": "BIOBASE Liquid Densimeter BK-DME300L",
+      "source": "https://www.biobase.com/product/liquid-densimeter-bk-dme300l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231702230441.jpg",
+        "file": "public/images/products/product-1277.jpg"
+      }
+    },
+    {
+      "id": "product-1278",
+      "name": "BIOBASE High-precision Solid and Liquid Densimeter BK-DMH120D / BK-DMH300D",
+      "source": "https://www.biobase.com/product/bk-dmh300d-high-precision-solid-and-liquid-densimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181158506007.jpg",
+        "file": "public/images/products/product-1278.jpg"
+      }
+    },
+    {
+      "id": "product-1279",
+      "name": "BIOBASE Fully Automatic Fat Analyzer SFA-606 (Customized)",
+      "source": "https://www.biobase.com/product/fully-automatic-fat-analyzer-customized",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511071548040809.jpg",
+        "file": "public/images/products/product-1279.jpg"
+      }
+    },
+    {
+      "id": "product-1280",
+      "name": "BIOBASE Fat Analyzer SFA-06E",
+      "source": "https://www.biobase.com/product/fat-analyzer-sfa-06e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507161720281446.jpg",
+        "file": "public/images/products/product-1280.jpg"
+      }
+    },
+    {
+      "id": "product-1281",
+      "name": "BIOBASE Fat Analyzer SFA-06",
+      "source": "https://www.biobase.com/product/fat-analyzer-sfa-06",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202305031458564848.jpg",
+        "file": "public/images/products/product-1281.jpg"
+      }
+    },
+    {
+      "id": "product-1282",
+      "name": "BIOBASE Fat Extractor BKXET02C / BKXET04C / BKXET06C",
+      "source": "https://www.biobase.com/product/fat-analyzer-bkxet02cbkxet04cbkxet06c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207041727081096.jpg",
+        "file": "public/images/products/product-1282.jpg"
+      }
+    },
+    {
+      "id": "product-1283",
+      "name": "BIOBASE Fat Analyzer SFA-15",
+      "source": "https://www.biobase.com/product/fat-analyzer-sfa-15",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602251613274667.jpg",
+        "file": "public/images/products/product-1283.jpg"
+      }
+    },
+    {
+      "id": "product-1284",
+      "name": "BIOBASE Fully Automatic Fat Analyzer SFA-606",
+      "source": "https://www.biobase.com/product/fully-automatic-fat-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511071548040809.jpg",
+        "file": "public/images/products/product-1284.jpg"
+      }
+    },
+    {
+      "id": "product-1285",
+      "name": "BIOBASE Fat Analyzer SFA-06S",
+      "source": "https://www.biobase.com/product/fat-analyzer-sfa-06s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507151558599368.jpg",
+        "file": "public/images/products/product-1285.jpg"
+      }
+    },
+    {
+      "id": "product-1286",
+      "name": "BIOBASE Fat Analyzer BFA-2",
+      "source": "https://www.biobase.com/product/fat-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241059054025.jpg",
+        "file": "public/images/products/product-1286.jpg"
+      }
+    },
+    {
+      "id": "product-1287",
+      "name": "BIOBASE Fat Analyzer BFA-1S",
+      "source": "https://www.biobase.com/product/fat-analyzer-bfa-1s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241053250345.jpg",
+        "file": "public/images/products/product-1287.jpg"
+      }
+    },
+    {
+      "id": "product-1288",
+      "name": "BIOBASE Automatic Fiber Analyzer BK-F5800",
+      "source": "https://www.biobase.com/product/automatic-fiber-analyzer-bk-f5800",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602251610106667.jpg",
+        "file": "public/images/products/product-1288.jpg"
+      }
+    },
+    {
+      "id": "product-1289",
+      "name": "BIOBASE Fiber Analyzer BK-F1600",
+      "source": "https://www.biobase.com/product/fiber-analyzer-bk-f1600",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202310271056538016.jpg",
+        "file": "public/images/products/product-1289.jpg"
+      }
+    },
+    {
+      "id": "product-1290",
+      "name": "BIOBASE Fiber Analyzer BK-F800",
+      "source": "https://www.biobase.com/product/fiber-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509161517022872.jpg",
+        "file": "public/images/products/product-1290.jpg"
+      }
+    },
+    {
+      "id": "product-1291",
+      "name": "BIOBASE Closed-Cup Flash Point Tester BK-FP261 / BK-FP261D",
+      "source": "https://www.biobase.com/product/closed-cup-flash-point-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301415083087.jpg",
+        "file": "public/images/products/product-1291.jpg"
+      }
+    },
+    {
+      "id": "product-1292",
+      "name": "BIOBASE Open-Cup Flash Point Tester BK-FP3536 / BK-FP3536D",
+      "source": "https://www.biobase.com/product/open-cup-flash-point-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301416141547.jpg",
+        "file": "public/images/products/product-1292.jpg"
+      }
+    },
+    {
+      "id": "product-1293",
+      "name": "BIOBASE Digital Melting Point Apparatus BMP-2C / BMP-1C",
+      "source": "https://www.biobase.com/product/digital-melting-point-apparatus",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509231641091562.jpg",
+        "file": "public/images/products/product-1293.jpg"
+      }
+    },
+    {
+      "id": "product-1294",
+      "name": "BIOBASE Digital Melting Point Apparatus BMP-1B",
+      "source": "https://www.biobase.com/product/digital-melting-point-apparatus-bmp-1b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509231637069087.jpg",
+        "file": "public/images/products/product-1294.jpg"
+      }
+    },
+    {
+      "id": "product-1295",
+      "name": "BIOBASE Video Melting Point Apparatus BK-P685 / BK-P682",
+      "source": "https://www.biobase.com/product/video-melting-point-apparatus-bk-p685-bk-p682",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311071123028239.jpg",
+        "file": "public/images/products/product-1295.jpg"
+      }
+    },
+    {
+      "id": "product-1296",
+      "name": "BIOBASE Manual Melting Point Apparatus BMP420 (Colorless and Color Sample)",
+      "source": "https://www.biobase.com/product/colorless-and-color-sample-manual-melting-point-apparatus",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261553093993.jpg",
+        "file": "public/images/products/product-1296.jpg"
+      }
+    },
+    {
+      "id": "product-1297",
+      "name": "BIOBASE Grain Moisture Meter TK100G / TK100GF / TK25G / TK100S / MS-G",
+      "source": "https://www.biobase.com/product/grain-moisture-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604171401065435.jpg",
+        "file": "public/images/products/product-1297.jpg"
+      }
+    },
+    {
+      "id": "product-1298",
+      "name": "BIOBASE Portable Multi-Parameter Water Quality Analyzer BK-WQA",
+      "source": "https://www.biobase.com/product/protable-multi-parameter-water-quality-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202611091025536991.jpg",
+        "file": "public/images/products/product-1298.jpg"
+      }
+    },
+    {
+      "id": "product-1299",
+      "name": "BIOBASE Portable Conductivity Meter PH-P702",
+      "source": "https://www.biobase.com/product/portable-conductivity-meter-ph-p702",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081548155034.jpg",
+        "file": "public/images/products/product-1299.jpg"
+      }
+    },
+    {
+      "id": "product-1300",
+      "name": "BIOBASE Portable pH Meter PH-P10",
+      "source": "https://www.biobase.com/product/portable-ph-meter-ph-p10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081538469706.jpg",
+        "file": "public/images/products/product-1300.jpg"
+      }
+    },
+    {
+      "id": "product-1301",
+      "name": "BIOBASE Benchtop Multiparameter Water Quality Meter PH-900",
+      "source": "https://www.biobase.com/product/benchtop-multiparameter-water-quality-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301754543660.jpg",
+        "file": "public/images/products/product-1301.jpg"
+      }
+    },
+    {
+      "id": "product-1302",
+      "name": "BIOBASE Portable Multiparameter Water Quality Meter PH-900P",
+      "source": "https://www.biobase.com/product/portable-multi-parameter-water-quality-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301752100377.jpg",
+        "file": "public/images/products/product-1302.jpg"
+      }
+    },
+    {
+      "id": "product-1303",
+      "name": "BIOBASE Benchtop Water Hardness Meter PH-932",
+      "source": "https://www.biobase.com/product/benchtop-water-hardness-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301747192509.jpg",
+        "file": "public/images/products/product-1303.jpg"
+      }
+    },
+    {
+      "id": "product-1304",
+      "name": "BIOBASE Portable Water Hardness Meter PH-322",
+      "source": "https://www.biobase.com/product/portable-water-hardness-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301743442605.jpg",
+        "file": "public/images/products/product-1304.jpg"
+      }
+    },
+    {
+      "id": "product-1305",
+      "name": "BIOBASE Benchtop Dissolved Oxygen Meter PH-810 / PH-980",
+      "source": "https://www.biobase.com/product/benchtop-dissolved-oxygen-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301740112034.jpg",
+        "file": "public/images/products/product-1305.jpg"
+      }
+    },
+    {
+      "id": "product-1306",
+      "name": "BIOBASE Portable Dissolved Oxygen Meter PH-820 / PH-821",
+      "source": "https://www.biobase.com/product/portable-dissolved-oxygen-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301735565927.jpg",
+        "file": "public/images/products/product-1306.jpg"
+      }
+    },
+    {
+      "id": "product-1307",
+      "name": "BIOBASE Portable Multiparameter Meter PH-PC10 / PH-CD10 / PH-PD10",
+      "source": "https://www.biobase.com/product/portable-multiparameter-meter-ph-pc10-ph-cd10-ph-pd10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081553056113.jpg",
+        "file": "public/images/products/product-1307.jpg"
+      }
+    },
+    {
+      "id": "product-1308",
+      "name": "BIOBASE Pocket Conductivity Tester PH-P310",
+      "source": "https://www.biobase.com/product/pen-type-phconductivity-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509041409408058.jpg",
+        "file": "public/images/products/product-1308.jpg"
+      }
+    },
+    {
+      "id": "product-1309",
+      "name": "BIOBASE Pocket Conductivity Tester PH-DEC1",
+      "source": "https://www.biobase.com/product/pocket-conductivity-tester-ph-dec1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509021613088676.jpg",
+        "file": "public/images/products/product-1309.jpg"
+      }
+    },
+    {
+      "id": "product-1310",
+      "name": "BIOBASE Benchtop pH Meter PH-25 / PH-3CU",
+      "source": "https://www.biobase.com/product/benchtop-ph-meter-ph-25-ph-3cu",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509161000405265.jpg",
+        "file": "public/images/products/product-1310.jpg"
+      }
+    },
+    {
+      "id": "product-1311",
+      "name": "BIOBASE Portable pH Meter PH-P701",
+      "source": "https://www.biobase.com/product/portable-ph-meter-ph-p701",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081542465726.jpg",
+        "file": "public/images/products/product-1311.jpg"
+      }
+    },
+    {
+      "id": "product-1312",
+      "name": "BIOBASE Pocket pH / °C / °F Tester PH-10 / PH-20 / PH-30 / PH-40",
+      "source": "https://www.biobase.com/product/pocket-ph-cf-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208251334192125.jpg",
+        "file": "public/images/products/product-1312.jpg"
+      }
+    },
+    {
+      "id": "product-1313",
+      "name": "BIOBASE Pocket pH Tester PH-P1 / PH-P1+",
+      "source": "https://www.biobase.com/product/pocket-ph-tester-ph-p1-ph-p1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509021606532115.jpg",
+        "file": "public/images/products/product-1313.jpg"
+      }
+    },
+    {
+      "id": "product-1314",
+      "name": "BIOBASE Benchtop Conductivity Meter BK-EC100",
+      "source": "https://www.biobase.com/product/benchtop-conductivity-meter-bk-ec100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221651187329.jpg",
+        "file": "public/images/products/product-1314.jpg"
+      }
+    },
+    {
+      "id": "product-1315",
+      "name": "BIOBASE Benchtop pH Meter PHS-25CW / PHS-3BW / PH-210",
+      "source": "https://www.biobase.com/product/benchtop-ph-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208291612496916.jpg",
+        "file": "public/images/products/product-1315.jpg"
+      }
+    },
+    {
+      "id": "product-1316",
+      "name": "BIOBASE Benchtop Conductivity / TDS / Salinity / Resistivity Meter PH-950",
+      "source": "https://www.biobase.com/product/benchtop-conductivitytdssalinityresistivity-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301729446412.jpg",
+        "file": "public/images/products/product-1316.jpg"
+      }
+    },
+    {
+      "id": "product-1317",
+      "name": "BIOBASE Portable pH/ORP Meter PH-220 / PH-221",
+      "source": "https://www.biobase.com/product/portable-phorp-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208291545220997.jpg",
+        "file": "public/images/products/product-1317.jpg"
+      }
+    },
+    {
+      "id": "product-1318",
+      "name": "BIOBASE Portable pH/Ion Meter PH-320 / PH-321",
+      "source": "https://www.biobase.com/product/portable-phlon-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208291550157143.jpg",
+        "file": "public/images/products/product-1318.jpg"
+      }
+    },
+    {
+      "id": "product-1319",
+      "name": "BIOBASE Laboratory pH Meter BK-PH3A / BK-PH3B",
+      "source": "https://www.biobase.com/product/laboratory-ph-meter-bk-ph3c-bk-ph3e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412031033032011.jpg",
+        "file": "public/images/products/product-1319.jpg"
+      }
+    },
+    {
+      "id": "product-1320",
+      "name": "BIOBASE Benchtop pH/ORP/Ion Meter PH-920 / PH-930",
+      "source": "https://www.biobase.com/product/benchtop-phorplon-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208291712195092.jpg",
+        "file": "public/images/products/product-1320.jpg"
+      }
+    },
+    {
+      "id": "product-1321",
+      "name": "BIOBASE Portable Multiparameter Water Quality Meter M310F",
+      "source": "https://www.biobase.com/product/portable-multiparameter-water-quality-meter-m310f",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509161035227839.jpg",
+        "file": "public/images/products/product-1321.jpg"
+      }
+    },
+    {
+      "id": "product-1322",
+      "name": "BIOBASE Benchtop Multiparameter Water Quality Meter M300F",
+      "source": "https://www.biobase.com/product/benchtop-multiparameter-water-quality-meter-m300f",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221731528165.jpg",
+        "file": "public/images/products/product-1322.jpg"
+      }
+    },
+    {
+      "id": "product-1323",
+      "name": "BIOBASE Benchtop Conductivity Meter BK-EC3A / BK-EC3B",
+      "source": "https://www.biobase.com/product/benchtop-conductivity-meter-bk-ec3a-bk-ec3b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509161030397179.jpg",
+        "file": "public/images/products/product-1323.jpg"
+      }
+    },
+    {
+      "id": "product-1324",
+      "name": "BIOBASE Portable Conductivity / TDS / Salinity Meter PH-520 / PH-530 / PH-531 / PH-540",
+      "source": "https://www.biobase.com/product/portable-conductivitytdssalinity-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301724582368.jpg",
+        "file": "public/images/products/product-1324.jpg"
+      }
+    },
+    {
+      "id": "product-1325",
+      "name": "BIOBASE Benchtop Multiparameter Meter PH-PC100 / PH-CD100 / PH-PD100",
+      "source": "https://www.biobase.com/product/benchtop-multiparameter-meter-ph-pc100-ph-cd100-ph-pd100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221700242939.jpg",
+        "file": "public/images/products/product-1325.jpg"
+      }
+    },
+    {
+      "id": "product-1326",
+      "name": "BIOBASE Benchtop Multiparameter Water Quality Meter PH-PCD100",
+      "source": "https://www.biobase.com/product/benchtop-multiparameter-water-quality-meter-ph-pcd100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221734028381.jpg",
+        "file": "public/images/products/product-1326.jpg"
+      }
+    },
+    {
+      "id": "product-1327",
+      "name": "BIOBASE Benchtop Water Hardness Meter PH-T1000YD",
+      "source": "https://www.biobase.com/product/benchtop-water-hardness-meter-ph-t1000yd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221728092338.jpg",
+        "file": "public/images/products/product-1327.jpg"
+      }
+    },
+    {
+      "id": "product-1328",
+      "name": "BIOBASE Benchtop Dissolved Oxygen Meter DO400F",
+      "source": "https://www.biobase.com/product/benchtop-dissolved-oxygen-meter-do400f",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221703112339.jpg",
+        "file": "public/images/products/product-1328.jpg"
+      }
+    },
+    {
+      "id": "product-1329",
+      "name": "BIOBASE Benchtop Dissolved Oxygen Meter PH-DO100T",
+      "source": "https://www.biobase.com/product/benchtop-dissolved-oxygen-meter-ph-do100t",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221706032676.jpg",
+        "file": "public/images/products/product-1329.jpg"
+      }
+    },
+    {
+      "id": "product-1330",
+      "name": "BIOBASE Benchtop pH Meter PH-P100 / PH-P100T",
+      "source": "https://www.biobase.com/product/benchtop-ph-meter-ph-p100-ph-p100t",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509221654080644.jpg",
+        "file": "public/images/products/product-1330.jpg"
+      }
+    },
+    {
+      "id": "product-1331",
+      "name": "BIOBASE Portable Dissolved Oxygen Meter DO210E",
+      "source": "https://www.biobase.com/product/portable-dissolved-oxygen-meter-do210e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509081556304845.jpg",
+        "file": "public/images/products/product-1331.jpg"
+      }
+    },
+    {
+      "id": "product-1332",
+      "name": "BIOBASE Portable Water Hardness Meter PH-1000YD",
+      "source": "https://www.biobase.com/product/portable-water-hardness-meter-ph-1000yd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509161039380845.jpg",
+        "file": "public/images/products/product-1332.jpg"
+      }
+    },
+    {
+      "id": "product-1333",
+      "name": "BIOBASE Pocket pH Tester PH-P302",
+      "source": "https://www.biobase.com/product/pocket-ph-tester-p302",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509041411381812.jpg",
+        "file": "public/images/products/product-1333.jpg"
+      }
+    },
+    {
+      "id": "product-1334",
+      "name": "BIOBASE Pocket pH Tester PH-P02",
+      "source": "https://www.biobase.com/product/pocket-ph-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509021543113538.jpg",
+        "file": "public/images/products/product-1334.jpg"
+      }
+    },
+    {
+      "id": "product-1335",
+      "name": "BIOBASE Benchtop pH Meter PH200E / PH200EM",
+      "source": "https://www.biobase.com/product/benchtop-ph-meter-ph200-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202410241343569022.jpg",
+        "file": "public/images/products/product-1335.jpg"
+      }
+    },
+    {
+      "id": "product-1336",
+      "name": "BIOBASE Benchtop pH / Conductivity / Dissolved Oxygen / ORP Meter PH-P16",
+      "source": "https://www.biobase.com/product/portable-ph-conductivitydissolved-oxygen-orp-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408241135507287.jpg",
+        "file": "public/images/products/product-1336.jpg"
+      }
+    },
+    {
+      "id": "product-1337",
+      "name": "BIOBASE Benchtop pH/ORP/Ion Meter PH-A120 / PH-A130 / PH-A131",
+      "source": "https://www.biobase.com/product/benchtop-phorpion-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408112036540663.jpg",
+        "file": "public/images/products/product-1337.jpg"
+      }
+    },
+    {
+      "id": "product-1338",
+      "name": "BIOBASE Vacuum Aspiration System SAFEVAC",
+      "source": "https://www.biobase.com/product/vacuum-aspiration-systems",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210091526193988.jpg",
+        "file": "public/images/products/product-1338.jpg"
+      }
+    },
+    {
+      "id": "product-1339",
+      "name": "BIOBASE Automatic Titrator BK-PT10 / BK-PT11",
+      "source": "https://www.biobase.com/product/automatic-titrator-bk-pt10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602251632323949.jpg",
+        "file": "public/images/products/product-1339.jpg"
+      }
+    },
+    {
+      "id": "product-1340",
+      "name": "BIOBASE Karl Fischer Titrator KFT-40VC",
+      "source": "https://www.biobase.com/product/karl-fischer-titrator-kft-40vc",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512311609416539.jpg",
+        "file": "public/images/products/product-1340.jpg"
+      }
+    },
+    {
+      "id": "product-1341",
+      "name": "BIOBASE Potential Titrator Ti-50",
+      "source": "https://www.biobase.com/product/potential-titrator-ti-50",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603111755063549.jpg",
+        "file": "public/images/products/product-1341.jpg"
+      }
+    },
+    {
+      "id": "product-1342",
+      "name": "BIOBASE Potential Titrator Ti-40 / Ti-20",
+      "source": "https://www.biobase.com/product/biobase-bk-pt4b-bk-pt2-auto-potential-titrator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509181503338710.jpg",
+        "file": "public/images/products/product-1342.jpg"
+      }
+    },
+    {
+      "id": "product-1343",
+      "name": "BIOBASE Electronic Titrator dTrite",
+      "source": "https://www.biobase.com/product/electronic-titrator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210091518397459.jpg",
+        "file": "public/images/products/product-1343.jpg"
+      }
+    },
+    {
+      "id": "product-1344",
+      "name": "BIOBASE Karl Fischer Titrator KFT-40C",
+      "source": "https://www.biobase.com/product/karl-fischer-titrator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509181510476951.jpg",
+        "file": "public/images/products/product-1344.jpg"
+      }
+    },
+    {
+      "id": "product-1345",
+      "name": "BIOBASE Automatic Titrator BK-PT960 BASIC / BK-PT960 PRO",
+      "source": "https://www.biobase.com/product/automatic-titrator-bk-pt960",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207071031010152.jpg",
+        "file": "public/images/products/product-1345.jpg"
+      }
+    },
+    {
+      "id": "product-1346",
+      "name": "BIOBASE Portable Handheld Turbidimeter BK-T201 / BK-T202",
+      "source": "https://www.biobase.com/product/bk-y202-bk-t201a-bk-t202a-portable-handheld-turbidimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202504171509048506.jpg",
+        "file": "public/images/products/product-1346.jpg"
+      }
+    },
+    {
+      "id": "product-1347",
+      "name": "BIOBASE Benchtop Turbidimeter BK-LT6A / BK-LT6B",
+      "source": "https://www.biobase.com/product/benchtop-turbidimeter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202308011410173729.jpg",
+        "file": "public/images/products/product-1347.jpg"
+      }
+    },
+    {
+      "id": "product-1348",
+      "name": "BIOBASE Digital Viscometer BKU-1 (Krebs Unit)",
+      "source": "https://www.biobase.com/product/digital-viscometer-bku-1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208181637194855.jpg",
+        "file": "public/images/products/product-1348.jpg"
+      }
+    },
+    {
+      "id": "product-1349",
+      "name": "BIOBASE Digital Viscometer BDV Series (BDV-1 / BDV-2)",
+      "source": "https://www.biobase.com/product/digital-viscometer-bdv-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208181634514616.jpg",
+        "file": "public/images/products/product-1349.jpg"
+      }
+    },
+    {
+      "id": "product-1350",
+      "name": "BIOBASE Digital Viscometer BDV-S / BDV-N Series",
+      "source": "https://www.biobase.com/product/biobase-bdv-s-bdv-n-seires-digital-viscometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208181606206216.jpg",
+        "file": "public/images/products/product-1350.jpg"
+      }
+    },
+    {
+      "id": "product-1351",
+      "name": "BIOBASE Automatic Viscometer BDV-5P",
+      "source": "https://www.biobase.com/product/viscometer-bdv-5p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202404171133227516.jpg",
+        "file": "public/images/products/product-1351.jpg"
+      }
+    },
+    {
+      "id": "product-1352",
+      "name": "BIOBASE High-temperature Viscometer BDV-1H / BDV-1HB / BDV-1L / BDV-2H / BDV-2HB / BDV-2L",
+      "source": "https://www.biobase.com/product/high-temperature-viscometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409231538301814.jpg",
+        "file": "public/images/products/product-1352.jpg"
+      }
+    },
+    {
+      "id": "product-1353",
+      "name": "BIOBASE Saybolt Viscometer BSV-0623",
+      "source": "https://www.biobase.com/product/saybolt-viscometer-bsv-0623",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408161523082700.jpg",
+        "file": "public/images/products/product-1353.jpg"
+      }
+    },
+    {
+      "id": "product-1354",
+      "name": "BIOBASE Touch Screen Digital Display Viscometer BDV-5SC / BDV-8SC / BDV-9SC",
+      "source": "https://www.biobase.com/product/touch-screen-digital-display-viscometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408310855210074.jpg",
+        "file": "public/images/products/product-1354.jpg"
+      }
+    },
+    {
+      "id": "product-1355",
+      "name": "BIOBASE Soil Multi-parameter Tester BK-Y6A / BK-Y6PC / BK-Y7PC",
+      "source": "https://www.biobase.com/product/bk-y6pc-bky7pc-soil-tester-nutrient-content-soil-nutrient-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507211008045891.jpg",
+        "file": "public/images/products/product-1355.jpg"
+      }
+    },
+    {
+      "id": "product-1356",
+      "name": "BIOBASE Portable Soil Tensiometer BST Series",
+      "source": "https://www.biobase.com/product/portable-soil-irromerter-tensiometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021137493094.jpg",
+        "file": "public/images/products/product-1356.jpg"
+      }
+    },
+    {
+      "id": "product-1357",
+      "name": "BIOBASE Portable Chlorophyll Meter PCM-A / PCM-B2",
+      "source": "https://www.biobase.com/product/portable-chlorophyll-meter-pcm-b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309091547344047.jpg",
+        "file": "public/images/products/product-1357.jpg"
+      }
+    },
+    {
+      "id": "product-1358",
+      "name": "BIOBASE Portable Leaf Area Meter LAM-A / LAM-B",
+      "source": "https://www.biobase.com/product/portable-leaf-area-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202308301459243335.jpg",
+        "file": "public/images/products/product-1358.jpg"
+      }
+    },
+    {
+      "id": "product-1359",
+      "name": "BIOBASE Portable Leaf Area Meter LA-B2",
+      "source": "https://www.biobase.com/product/portable-leaf-area-meter-la-b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510181000054537.jpg",
+        "file": "public/images/products/product-1359.jpg"
+      }
+    },
+    {
+      "id": "product-1360",
+      "name": "BIOBASE Exhaust Analyzer BK-EA201 / BK-EA301 / BK-EA401 / BK-EA501",
+      "source": "https://www.biobase.com/product/automobile-exhaust-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241557095868.jpg",
+        "file": "public/images/products/product-1360.jpg"
+      }
+    },
+    {
+      "id": "product-1361",
+      "name": "BIOBASE Automobile Exhaust Analyzer BK-EA500",
+      "source": "https://www.biobase.com/product/automobile-exhaust-analyzer-bk-ea500",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304101658222161.jpg",
+        "file": "public/images/products/product-1361.jpg"
+      }
+    },
+    {
+      "id": "product-1362",
+      "name": "BIOBASE Leakage Tester BK-ST134",
+      "source": "https://www.biobase.com/product/leakage-tester-bk-st134",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603121517126879.jpg",
+        "file": "public/images/products/product-1362.jpg"
+      }
+    },
+    {
+      "id": "product-1363",
+      "name": "BIOBASE Leakage Tester BK-ST130 / BK-ST132",
+      "source": "https://www.biobase.com/product/leakage-tester-bk-st132",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507251732261600.jpg",
+        "file": "public/images/products/product-1363.jpg"
+      }
+    },
+    {
+      "id": "product-1364",
+      "name": "BIOBASE Gas Collection Hood GCH-08 / GCH-10 / GCH-15 / GCH-20",
+      "source": "https://www.biobase.com/product/gas-collection-hood-gch-10-gch-15-gch-20",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406011021495912.jpg",
+        "file": "public/images/products/product-1364.jpg"
+      }
+    },
+    {
+      "id": "product-1365",
+      "name": "BIOBASE Exhaust System Scrubber ES1B",
+      "source": "https://www.biobase.com/product/exhaust-system-scrubber-es1b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508121729579621.jpg",
+        "file": "public/images/products/product-1365.jpg"
+      }
+    },
+    {
+      "id": "product-1366",
+      "name": "BIOBASE Kjeldahl Digestion Furnace BKD-8B",
+      "source": "https://www.biobase.com/product/kjeldahl-digestion-furnace-bkd-8b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202502131456121129.jpg",
+        "file": "public/images/products/product-1366.jpg"
+      }
+    },
+    {
+      "id": "product-1367",
+      "name": "BIOBASE Fully Automatic Kjeldahl Nitrogen Analyzer BKN-987 / BKN-987A",
+      "source": "https://www.biobase.com/product/fully-automatic-kjeldahl-nitrogen-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231357236564.jpg",
+        "file": "public/images/products/product-1367.jpg"
+      }
+    },
+    {
+      "id": "product-1368",
+      "name": "BIOBASE Semi Automatic Kjeldahl Nitrogen Analyzer (Kjeldahl Distiller) BKN-983",
+      "source": "https://www.biobase.com/product/semi-automatic-kjeldahl-nitrogen-analyzer-kjeldahl-distiller",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231347279387.jpg",
+        "file": "public/images/products/product-1368.jpg"
+      }
+    },
+    {
+      "id": "product-1369",
+      "name": "BIOBASE Semi-Automatic Kjeldahl Nitrogen Analyzer (Kjeldahl Distiller) BKN-200",
+      "source": "https://www.biobase.com/product/semi-automatic-kjeldahl-nitrogen-analyzer-kjeldahl-distiller-bkn-200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511201523099630.jpg",
+        "file": "public/images/products/product-1369.jpg"
+      }
+    },
+    {
+      "id": "product-1370",
+      "name": "BIOBASE Fully-automatic Kjeldahl Nitrogen Analyzer AKN-10S",
+      "source": "https://www.biobase.com/product/fully-automatic-kjeldahl-nitrogen-analyzer-akn-10s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406171608489486.jpg",
+        "file": "public/images/products/product-1370.jpg"
+      }
+    },
+    {
+      "id": "product-1371",
+      "name": "BIOBASE Semi Automatic Kjeldahl Nitrogen Analyzer AKN-01 / AKN-01S",
+      "source": "https://www.biobase.com/product/semi-automatic-kjeldahl-nitrogen-analyzer-akn-01-akn-01s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202305031503549108.jpg",
+        "file": "public/images/products/product-1371.jpg"
+      }
+    },
+    {
+      "id": "product-1372",
+      "name": "BIOBASE Exhaust System Scrubber ESS-01",
+      "source": "https://www.biobase.com/product/exhaust-system-scrubber-ess-01",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511101659101485.jpg",
+        "file": "public/images/products/product-1372.jpg"
+      }
+    },
+    {
+      "id": "product-1373",
+      "name": "BIOBASE Fully-automatic Kjeldahl Nitrogen Analyzer AKN-10S (Customized)",
+      "source": "https://www.biobase.com/product/fully-automatic-kjeldahl-nitrogen-analyzer-akn-10scustomized",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406171608489486.jpg",
+        "file": "public/images/products/product-1373.jpg"
+      }
+    },
+    {
+      "id": "product-1374",
+      "name": "BIOBASE Kjeldahl Nitrogen Analyzer BKN-984 / BKN-110F / BKN-986",
+      "source": "https://www.biobase.com/product/bkn-986-kjeldahl-apparatus-kjeldahl-nitrogen-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181141254628.jpg",
+        "file": "public/images/products/product-1374.jpg"
+      }
+    },
+    {
+      "id": "product-1375",
+      "name": "BIOBASE Gas Collection Hood Exhaust System Scrubber ES402 (GCH-03)",
+      "source": "https://www.biobase.com/product/gch-03-gas-collection-hood",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209231343304496.jpg",
+        "file": "public/images/products/product-1375.jpg"
+      }
+    },
+    {
+      "id": "product-1376",
+      "name": "BIOBASE Gas Chromatograph BK-GC908",
+      "source": "https://www.biobase.com/product/gas-chromatograph-bk-gc908",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604061531091808.jpg",
+        "file": "public/images/products/product-1376.jpg"
+      }
+    },
+    {
+      "id": "product-1377",
+      "name": "BIOBASE Gas Chromatograph BK-GC906",
+      "source": "https://www.biobase.com/product/gas-chromatograph-bk-gc906",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604061530306504.jpg",
+        "file": "public/images/products/product-1377.jpg"
+      }
+    },
+    {
+      "id": "product-1378",
+      "name": "BIOBASE Gas Chromatograph BK-GC7820N",
+      "source": "https://www.biobase.com/product/gas-chromatograph-bk-gc7820n",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604061528249410.jpg",
+        "file": "public/images/products/product-1378.jpg"
+      }
+    },
+    {
+      "id": "product-1379",
+      "name": "BIOBASE Gas Chromatograph BK-GC900A",
+      "source": "https://www.biobase.com/product/gas-chromatograph-bk-gc900a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604061527373905.jpg",
+        "file": "public/images/products/product-1379.jpg"
+      }
+    },
+    {
+      "id": "product-1380",
+      "name": "BIOBASE Gas Chromatograph BK-GC112A",
+      "source": "https://www.biobase.com/product/gas-chromatograph-bk-gc112a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241107487057.jpg",
+        "file": "public/images/products/product-1380.jpg"
+      }
+    },
+    {
+      "id": "product-1381",
+      "name": "BIOBASE High Performance Liquid Chromatography System BK-1800HPLC",
+      "source": "https://www.biobase.com/product/bk-1800hplc-high-performance-liquid-chromatography-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506211531087989.jpg",
+        "file": "public/images/products/product-1381.jpg"
+      }
+    },
+    {
+      "id": "product-1382",
+      "name": "BIOBASE High Performance Liquid Chromatography System EClassical 3200",
+      "source": "https://www.biobase.com/product/high-performance-liquid-chromatography-system-bk3200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603261543490795.jpg",
+        "file": "public/images/products/product-1382.jpg"
+      }
+    },
+    {
+      "id": "product-1383",
+      "name": "BIOBASE High Performance Liquid Chromatography System EClassical 3100",
+      "source": "https://www.biobase.com/product/high-performance-liquid-chromatography-system-bk3100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209241123387351.jpg",
+        "file": "public/images/products/product-1383.jpg"
+      }
+    },
+    {
+      "id": "product-1384",
+      "name": "BIOBASE High Performance Liquid Chromatography System Agress1100+",
+      "source": "https://www.biobase.com/product/high-performance-liquid-chromatography-system-agress1100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241459075981.jpg",
+        "file": "public/images/products/product-1384.jpg"
+      }
+    },
+    {
+      "id": "product-1385",
+      "name": "BIOBASE High Performance Liquid Chromatography System BK-100HPLC",
+      "source": "https://www.biobase.com/product/bk-100hplc-high-performance-liquid-chromatography-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506211525105345.jpg",
+        "file": "public/images/products/product-1385.jpg"
+      }
+    },
+    {
+      "id": "product-1386",
+      "name": "BIOBASE High Performance Liquid Chromatography System BK-80HPLC",
+      "source": "https://www.biobase.com/product/bk-80hplc-high-performance-liquid-chromatography-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506301619112823.jpg",
+        "file": "public/images/products/product-1386.jpg"
+      }
+    },
+    {
+      "id": "product-1387",
+      "name": "BIOBASE Plant Transpiration Rate Meter PTRM-3080C",
+      "source": "https://www.biobase.com/product/plant-transpiration-rate-meter-ptrm-3080c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603201455220046.jpg",
+        "file": "public/images/products/product-1387.jpg"
+      }
+    },
+    {
+      "id": "product-1388",
+      "name": "BIOBASE Automatic Seed Counter ASC-C plus",
+      "source": "https://www.biobase.com/product/automatic-seed-counter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205241521135991.jpg",
+        "file": "public/images/products/product-1388.jpg"
+      }
+    },
+    {
+      "id": "product-1389",
+      "name": "BIOBASE Plant Culm-strength Meter PCM-1A / PCM-1B",
+      "source": "https://www.biobase.com/product/plant-culm-strength-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205241458243044.jpg",
+        "file": "public/images/products/product-1389.jpg"
+      }
+    },
+    {
+      "id": "product-1390",
+      "name": "BIOBASE Plant Transpiration Rate Meter PTRM-1000",
+      "source": "https://www.biobase.com/product/plant-transpiration-rate-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507211603367805.jpg",
+        "file": "public/images/products/product-1390.jpg"
+      }
+    },
+    {
+      "id": "product-1391",
+      "name": "BIOBASE Plant Root Analysis System RS-RIAS",
+      "source": "https://www.biobase.com/product/plant-root-analysis-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603201642452397.jpg",
+        "file": "public/images/products/product-1391.jpg"
+      }
+    },
+    {
+      "id": "product-1392",
+      "name": "BIOBASE Plant Photosynthesis Meter PPM-3080D",
+      "source": "https://www.biobase.com/product/plant-photosynthesis-meter-ppm-3080d",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603201425179737.jpg",
+        "file": "public/images/products/product-1392.jpg"
+      }
+    },
+    {
+      "id": "product-1393",
+      "name": "BIOBASE Plant Photosynthesis Meter PPM-C",
+      "source": "https://www.biobase.com/product/plant-photosynthesis-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409121400250422.jpg",
+        "file": "public/images/products/product-1393.jpg"
+      }
+    },
+    {
+      "id": "product-1394",
+      "name": "BIOBASE Plant Stem Strength Meter PSM-1 / PSM-2",
+      "source": "https://www.biobase.com/product/plant-stem-strength-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241418543702.jpg",
+        "file": "public/images/products/product-1394.jpg"
+      }
+    },
+    {
+      "id": "product-1395",
+      "name": "BIOBASE Root Scanner RS-A",
+      "source": "https://www.biobase.com/product/root-scanner-rs-a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301133096193.jpg",
+        "file": "public/images/products/product-1395.jpg"
+      }
+    },
+    {
+      "id": "product-1396",
+      "name": "BIOBASE Leaf Thickness Gauge LTG-1",
+      "source": "https://www.biobase.com/product/leaf-thickness-gauge-ltg-1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301155191898.jpg",
+        "file": "public/images/products/product-1396.jpg"
+      }
+    },
+    {
+      "id": "product-1397",
+      "name": "BIOBASE Leaf Temperature Gap Meter LTG-A",
+      "source": "https://www.biobase.com/product/leaf-temperature-gap-meter-ltg-a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301126116505.jpg",
+        "file": "public/images/products/product-1397.jpg"
+      }
+    },
+    {
+      "id": "product-1398",
+      "name": "BIOBASE Plant Water Potential Analyzer PWP-1",
+      "source": "https://www.biobase.com/product/plant-water-potential-analyzer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241429128388.jpg",
+        "file": "public/images/products/product-1398.jpg"
+      }
+    },
+    {
+      "id": "product-1399",
+      "name": "BIOBASE Plant Lodging Resistance Tester PLR-1 / PLR-2",
+      "source": "https://www.biobase.com/product/plant-lodging-resistance-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603241425078496.jpg",
+        "file": "public/images/products/product-1399.jpg"
+      }
+    },
+    {
+      "id": "product-1400",
+      "name": "BIOBASE Fruit And Vegetable Respirator BK-FVR3051",
+      "source": "https://www.biobase.com/product/fruit-and-vegetable-respirator-bk-fvr3051",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301146560867.jpg",
+        "file": "public/images/products/product-1400.jpg"
+      }
+    },
+    {
+      "id": "product-1401",
+      "name": "BIOBASE Plant Water Potential Analyzer PWP-II",
+      "source": "https://www.biobase.com/product/plant-water-potential-analyzer-pwp-ii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301151475502.jpg",
+        "file": "public/images/products/product-1401.jpg"
+      }
+    },
+    {
+      "id": "product-1402",
+      "name": "BIOBASE Vacuum Seed Counting & Placing Instrument BK-SCP2000",
+      "source": "https://www.biobase.com/product/vacuum-seed-counting-placing-instrument",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507211602295841.jpg",
+        "file": "public/images/products/product-1402.jpg"
+      }
+    },
+    {
+      "id": "product-1403",
+      "name": "BIOBASE Soil Aggregate Structure Meter SAS-100",
+      "source": "https://www.biobase.com/product/soil-aggregate-structure-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212081311443082.jpg",
+        "file": "public/images/products/product-1403.jpg"
+      }
+    },
+    {
+      "id": "product-1404",
+      "name": "BIOBASE Soil Conductivity Meter BK-SCM1",
+      "source": "https://www.biobase.com/product/soil-conductivity-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191412108404.jpg",
+        "file": "public/images/products/product-1404.jpg"
+      }
+    },
+    {
+      "id": "product-1405",
+      "name": "BIOBASE Soil Permeameter BK-SPM55",
+      "source": "https://www.biobase.com/product/soil-permeameter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191407375014.jpg",
+        "file": "public/images/products/product-1405.jpg"
+      }
+    },
+    {
+      "id": "product-1406",
+      "name": "BIOBASE Respiratory Metabolism Measuring Instrument RMM-3080E",
+      "source": "https://www.biobase.com/product/respiratory-metabolism-measuring-instrument",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603111746067568.jpg",
+        "file": "public/images/products/product-1406.jpg"
+      }
+    },
+    {
+      "id": "product-1407",
+      "name": "BIOBASE Portable Soil Heavy Metal Analyzer SHMA-B",
+      "source": "https://www.biobase.com/product/portable-soil-heavy-metal-analyzer-shma-b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021138274650.jpg",
+        "file": "public/images/products/product-1407.jpg"
+      }
+    },
+    {
+      "id": "product-1408",
+      "name": "BIOBASE Soil Auger Kits BK-SAK2",
+      "source": "https://www.biobase.com/product/soil-auger-kits",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207121119467593.jpg",
+        "file": "public/images/products/product-1408.jpg"
+      }
+    },
+    {
+      "id": "product-1409",
+      "name": "BIOBASE Soil Nutrient Tester BK-Y6AG",
+      "source": "https://www.biobase.com/product/soil-nutrient-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202308301429376613.jpg",
+        "file": "public/images/products/product-1409.jpg"
+      }
+    },
+    {
+      "id": "product-1410",
+      "name": "BIOBASE Soil Nutrient Tester BK-Y6AGP",
+      "source": "https://www.biobase.com/product/soil-nutrient-tester-bk-y6agp",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412021325203902.jpg",
+        "file": "public/images/products/product-1410.jpg"
+      }
+    },
+    {
+      "id": "product-1411",
+      "name": "BIOBASE Soil Compaction Tester SCM-3",
+      "source": "https://www.biobase.com/product/soil-compaction-tester-bk-sct3",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301432095828.jpg",
+        "file": "public/images/products/product-1411.jpg"
+      }
+    },
+    {
+      "id": "product-1412",
+      "name": "BIOBASE Soil Relative Density Meter BK-SRM1",
+      "source": "https://www.biobase.com/product/soil-relative-density-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301102548768.jpg",
+        "file": "public/images/products/product-1412.jpg"
+      }
+    },
+    {
+      "id": "product-1413",
+      "name": "BIOBASE Non-nuclear Soil Density Meter BK-NDM4",
+      "source": "https://www.biobase.com/product/non-nuclear-soil-density-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301100199230.jpg",
+        "file": "public/images/products/product-1413.jpg"
+      }
+    },
+    {
+      "id": "product-1414",
+      "name": "BIOBASE Soil Respiration Meter SRM-3051T",
+      "source": "https://www.biobase.com/product/soil-respiration-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208121000066054.jpg",
+        "file": "public/images/products/product-1414.jpg"
+      }
+    },
+    {
+      "id": "product-1415",
+      "name": "BIOBASE Soil Compaction Meter SCM-750-II",
+      "source": "https://www.biobase.com/product/soil-compaction-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202212081315112018.jpg",
+        "file": "public/images/products/product-1415.jpg"
+      }
+    },
+    {
+      "id": "product-1416",
+      "name": "BIOBASE Digital Fruit Sclerometer BK-DFS4",
+      "source": "https://www.biobase.com/product/digital-fruit-sclerometer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209131111317914.jpg",
+        "file": "public/images/products/product-1416.jpg"
+      }
+    },
+    {
+      "id": "product-1417",
+      "name": "BIOBASE Multi-parameter Soil Meter BSM Series",
+      "source": "https://www.biobase.com/product/multi-parameter-soil-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205161352515083.jpg",
+        "file": "public/images/products/product-1417.jpg"
+      }
+    },
+    {
+      "id": "product-1418",
+      "name": "BIOBASE Digital Soil Water Potential Meter BK-SWP2",
+      "source": "https://www.biobase.com/product/digital-soil-water-potential-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209131004445168.jpg",
+        "file": "public/images/products/product-1418.jpg"
+      }
+    },
+    {
+      "id": "product-1419",
+      "name": "BIOBASE Soil Bulk Density Tester BK-SDT4",
+      "source": "https://www.biobase.com/product/soil-bulk-density-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209191410135250.jpg",
+        "file": "public/images/products/product-1419.jpg"
+      }
+    },
+    {
+      "id": "product-1420",
+      "name": "BIOBASE Soil pH-Moisture Meter BSA-60 / BSA-300",
+      "source": "https://www.biobase.com/product/soil-phmoisture-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207121124420290.jpg",
+        "file": "public/images/products/product-1420.jpg"
+      }
+    },
+    {
+      "id": "product-1421",
+      "name": "BIOBASE Soil Moisture, Temperature, And Salinity Recorder SMTS-3P",
+      "source": "https://www.biobase.com/product/soil-moisture-temperature-and-salinity-recorder",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207121126058551.jpg",
+        "file": "public/images/products/product-1421.jpg"
+      }
+    },
+    {
+      "id": "product-1422",
+      "name": "BIOBASE Soil Compaction Tester BK-SCT750",
+      "source": "https://www.biobase.com/product/soil-compaction-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301415142293.jpg",
+        "file": "public/images/products/product-1422.jpg"
+      }
+    },
+    {
+      "id": "product-1423",
+      "name": "BIOBASE Benchtop Thickness Tester BK-THT1 / BK-THT2",
+      "source": "https://www.biobase.com/product/benchtop-thickness-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211301509433295.jpg",
+        "file": "public/images/products/product-1423.jpg"
+      }
+    },
+    {
+      "id": "product-1424",
+      "name": "BIOBASE Whiteness Meter BK-WM Series",
+      "source": "https://www.biobase.com/product/whiteness-meter-bk-wm1-bk-wm2-bk-wm2a-bk-wm3-bk-wm3a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406191407550462.jpg",
+        "file": "public/images/products/product-1424.jpg"
+      }
+    },
+    {
+      "id": "product-1425",
+      "name": "BIOBASE Handheld Thickness Tester BK-THT3 / BK-THT4",
+      "source": "https://www.biobase.com/product/handheld-thickness-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211301512396160.jpg",
+        "file": "public/images/products/product-1425.jpg"
+      }
+    },
+    {
+      "id": "product-1426",
+      "name": "BIOBASE Paper Thickness Meter PTM-4",
+      "source": "https://www.biobase.com/product/paper-thickness-meter",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211081452178491.jpg",
+        "file": "public/images/products/product-1426.jpg"
+      }
+    }
+  ]
+}

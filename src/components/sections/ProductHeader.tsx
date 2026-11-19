@@ -134,6 +134,21 @@ export function ProductHeader({ product }: { product: Product }) {
                   Lihat Katalog
                 </Button>
               )}
+              {/* Dokumen PDF tambahan (opsional), memakai gaya tombol brosur yang sama */}
+              {product.documents?.map((doc) => (
+                <Button
+                  key={doc.url}
+                  href={doc.url}
+                  variant="secondary"
+                  size="lg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  download
+                >
+                  <DownloadIcon aria-hidden="true" width={18} height={18} />
+                  {doc.label}
+                </Button>
+              ))}
             </div>
 
             <dl className="mt-8 grid gap-x-10 border-t border-line sm:grid-cols-2">

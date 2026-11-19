@@ -1,0 +1,1165 @@
+{
+ "brand": "DLAB Scientific (brand-04)",
+ "source": "https://www.dlabsci.com/productList?parentId=f8008cdc071fb9162b2d9fd7a4e57ee0",
+ "scrapedAt": "2026-11-13",
+ "brochures": [
+  {
+   "file": "/brochures/dlab/dlab-dflow-pro-leaflet.pdf",
+   "sha256": "0db02ffcba9453ca2210e5497de8444e4b42bfa26dd3bd1a957916c9549231eb",
+   "bytes": 1129511,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/6d267e04808d4cbdaad9e93edc462c6c.pdf"
+   ],
+   "title": "Products leaflet: dFlow-Pro",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-dispensmate-glass-piston-compatibility-table.pdf",
+   "sha256": "14b1b592bd8f2e36f41620f43506560eb18177f925b994a8d0e9a92d6b25fbe6",
+   "bytes": 453426,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2025-07-25/861bf4f47c0b48759f4951667ff399e3.pdf"
+   ],
+   "title": "FAQ: Compatibility Table for Glass Piston Model",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-dispensmate-hf-leaflet.pdf",
+   "sha256": "22cba50e782ffeb36c606db89b6fc0f812bb50d1d845533732d01c81d782eef6",
+   "bytes": 164348,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/f903d168afe44cd7b19fbd5c16b32848.pdf"
+   ],
+   "title": "Products leaflet: DispensMate-HF",
+   "pages": 1
+  },
+  {
+   "file": "/brochures/dlab/dlab-dispensmate-leaflet.pdf",
+   "sha256": "c478556c80d18dfce1f724a522092a94b08d3e3bb33c79f29d8cc651333dc995",
+   "bytes": 633273,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/439da1bff6f24a5c90d608d0cfdf537c.pdf"
+   ],
+   "title": "Products leaflet: DispensMate",
+   "pages": 1
+  },
+  {
+   "file": "/brochures/dlab/dlab-dispensmate-pro-leaflet.pdf",
+   "sha256": "55927b00733ec9b0278acc63fcde1eff4dc5cb156a7f66f10dce7103560c67cd",
+   "bytes": 278313,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/d0bfad2f40df4bbaa94df3302d36437f.pdf"
+   ],
+   "title": "Products leaflet: DispensMate-Pro",
+   "pages": 1
+  },
+  {
+   "file": "/brochures/dlab/dlab-dispensmate-ptfe-piston-compatibility-table.pdf",
+   "sha256": "c4e9bd5d2ce27cc8061ab6e927b235fc486fbc6aec47b1bca8b74fce3fb8202b",
+   "bytes": 263727,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2025-07-25/480baea5c73b412ea46018fcdd4d9cdd.pdf"
+   ],
+   "title": "FAQ: Compatibility Table for PTFE Piston Model",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-dpette-plus-8-channel-leaflet.pdf",
+   "sha256": "84084382eaa67ad81f910f3754ec18703a60b181078b9d9694f4206a14cd1a90",
+   "bytes": 617880,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2025-12-12/7995bcc3d2f541f58fe3132234554e62.pdf"
+   ],
+   "title": "Products leaflet: dPette+ 8-channel Electronic Pipette",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-dpette-plus-dpette-leaflet.pdf",
+   "sha256": "01ef711c74a8efa8f34197313b6aaeba5c0d99f623c0aa4bb5b5870b4aa77e6b",
+   "bytes": 851480,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/bc6327affedb468bb13e03713ff5fc08.pdf"
+   ],
+   "title": "Products leaflet: dPette+&dPette",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-dtrite-pro-leaflet.pdf",
+   "sha256": "27fff66f1c6580b6f54142d4ad48ca020f23cbf65ec2769ce801a2ce299eafa6",
+   "bytes": 1170412,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/a3cabfb3ab9a435e8e56ca0b35f51f11.pdf"
+   ],
+   "title": "Products leaflet: dTrite-Pro",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-dtrite-s-leaflet.pdf",
+   "sha256": "c9b9297171fd4423a644c9a7f6427606105c65509e8138ffb33822924c587a94",
+   "bytes": 599809,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/96fcc42b625a40e8bc1e9e631b11cfe9.pdf"
+   ],
+   "title": "Products leaflet: dTrite-S",
+   "pages": 3
+  },
+  {
+   "file": "/brochures/dlab/dlab-e-pette-leaflet.pdf",
+   "sha256": "ad9389cad5fe8929decd3efccbf523b6f64575416b1e05088323b6502c9acea3",
+   "bytes": 211498,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/c1f6917e4c604ff6a63dce2fda8fb42b.pdf"
+   ],
+   "title": "Products leaflet: E-Pette",
+   "pages": 2
+  },
+  {
+   "file": "/brochures/dlab/dlab-ecovac-leaflet.pdf",
+   "sha256": "dcd101d8b4f3821b900750b6daf189ae76d2e8b3edbce8a28eee7c48b46fa2d0",
+   "bytes": 416420,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/ec39001f8fc0417ca42543f60b414ab0.pdf"
+   ],
+   "title": "Products leaflet: EcoVac",
+   "pages": 2
+  },
+  {
+   "file": "/brochures/dlab/dlab-hipette-12-16-channel-leaflet.pdf",
+   "sha256": "a0e8fa6aac770386d7724d70c5943c44c81bd88d8ddc93eefaf3093ef8319a2e",
+   "bytes": 336997,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/5ac2615d76ed4330b4366a440ea844c9.pdf"
+   ],
+   "title": "Products leaflet: HiPette12&16",
+   "pages": 2
+  },
+  {
+   "file": "/brochures/dlab/dlab-hipette-8-channel-leaflet.pdf",
+   "sha256": "d234feb9b2a1bcab0d9d0ee3837de1134f1184b2976902f6b9138c17b4c9dcb6",
+   "bytes": 276078,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-04-09/30b0dfb1a4554111b0587c8f3ff42357.pdf"
+   ],
+   "title": "Products leaflet: HiPette 8-Channel",
+   "pages": 2
+  },
+  {
+   "file": "/brochures/dlab/dlab-hipette-colorful-leaflet.pdf",
+   "sha256": "0af07817833bb1081df67463db645aaf5536cacd237f693e0e9baa00a3d72b5c",
+   "bytes": 891649,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/ca0be782ef5546af805bf319952564ce.pdf"
+   ],
+   "title": "Products leaflet: HiPette Colorful",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-hipette-lts-leaflet.pdf",
+   "sha256": "882937c24550e0b8fe984c83b79cd9275244cd025374cd057fc80db73aa627cc",
+   "bytes": 928397,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/8307a39998ae4d98ad1024731435489f.pdf"
+   ],
+   "title": "Products leaflet: HiPette-LTS",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-levo-leaflet.pdf",
+   "sha256": "19fc243384be061ee096adf354711b71cfd28390461ba26d9b257257ff647b02",
+   "bytes": 395199,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/7dc4415914c144a98e2ed8dbfbf80706.pdf"
+   ],
+   "title": "Products leaflet: Levo",
+   "pages": 1
+  },
+  {
+   "file": "/brochures/dlab/dlab-levo-plus-leaflet.pdf",
+   "sha256": "ced388171122bb9e8c3d56341105777c3163df0c71bc00befb82458e921f53cc",
+   "bytes": 453134,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/2d87af8a153342158ab602a5e9091d59.pdf"
+   ],
+   "title": "Products leaflet: LevoPlus",
+   "pages": 2
+  },
+  {
+   "file": "/brochures/dlab/dlab-mi-pette-8-12-channel-leaflet.pdf",
+   "sha256": "24a09b5ec7a4929e5db0218d3552344cd21f2ee365d3e23ac1ba9ba182722362",
+   "bytes": 514251,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/9cbeb41f236349fb9c52300ad314cb41.pdf"
+   ],
+   "title": "Products leaflet: Mi-Pette 8&12",
+   "pages": 3
+  },
+  {
+   "file": "/brochures/dlab/dlab-mi-pette-mi-pette-lts-leaflet.pdf",
+   "sha256": "88ab1bb601dee17cac03bf8da7d203360a806e0e0239c39561633afabd5414f4",
+   "bytes": 17867880,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/7738a21b36164da888518447d6fe08de.pdf",
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/96fbca3f644b42cf96dc2578a25b1dbb.pdf"
+   ],
+   "title": "Products leaflet: Mi-Pette-LTS",
+   "pages": 5
+  },
+  {
+   "file": "/brochures/dlab/dlab-micropette-plus-leaflet.pdf",
+   "sha256": "44a31797a6e61817e8a6f09007576020d59a255ae2da721e4e1ea872a62e8d4a",
+   "bytes": 584325,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/ba68fd006d7448a7aaa1503a6b5f7623.pdf"
+   ],
+   "title": "Products leaflet: MicroPette Plus",
+   "pages": 4
+  },
+  {
+   "file": "/brochures/dlab/dlab-mini-pipette-levo-e-leaflet.pdf",
+   "sha256": "a131131bcf2d9babdf1e3541b60e3fd61900c804af6494fa4b2962c6be5835fb",
+   "bytes": 509064,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/259bfc2e3421423388978382a7665aaf.pdf",
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/1185b4f27fb0476d97e42a53f4e78000.pdf"
+   ],
+   "title": "Products leaflet: LevoE",
+   "pages": 1
+  },
+  {
+   "file": "/brochures/dlab/dlab-safevac-leaflet.pdf",
+   "sha256": "a2b3a725cec324e9e5508c00f3148455ddee119b2001e17191d25fd02cfeb7f9",
+   "bytes": 417798,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/be2f5e56ffd14dfba7ba9262b6a6770e.pdf"
+   ],
+   "title": "Products leaflet: SafeVac",
+   "pages": 2
+  },
+  {
+   "file": "/brochures/dlab/dlab-smartvac-leaflet.pdf",
+   "sha256": "6cd1382a91afe5be0d2eafaf58492135ac4f4544122ea30473c6371206835352",
+   "bytes": 220911,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/45c7e1c41c8349c79f8accaab774eb05.pdf"
+   ],
+   "title": "Products leaflet: Smart Vac",
+   "pages": 1
+  },
+  {
+   "file": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "sha256": "faafa58913a07c0b1ae53557faeddb25e2d4d776e1283f191251061b60e59039",
+   "bytes": 915627,
+   "urls": [
+    "http://main-file-hk.oss-cn-hongkong.aliyuncs.com/2026-08-28/cbf3e46c8d954ed9aa6918597ce77ea2.pdf"
+   ],
+   "title": "Products leaflet: TopPette",
+   "pages": 4
+  }
+ ],
+ "products": [
+  {
+   "id": "product-1910",
+   "name": "DLAB HiPette-LTS 12-Channel Adjustable Pipette",
+   "model": "HiPette-LTS 12-Channel (Cat. No. 7030654004 / 7030654006 / 7030654008 / 7030654009 / 7030654040)",
+   "productType": "Manual Pipette",
+   "availability": "Indent",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=497fa01efde20ee4ecc553a02ebd584c"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-lts-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1910.jpg",
+   "imageSource": "img-00-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1911",
+   "name": "DLAB HiPette-LTS 8-Channel Adjustable Pipette",
+   "model": "HiPette-LTS 8-Channel (Cat. No. 7030653004 / 7030653006 / 7030653008 / 7030653009 / 7030653040)",
+   "productType": "Manual Pipette",
+   "availability": "Indent",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=2fcec6b1e46a161398f0aab647958d14"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-lts-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1911.jpg",
+   "imageSource": "img-01-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1912",
+   "name": "DLAB Mi-Pette 12-Channel Adjustable Pipette",
+   "model": "Mi-Pette 12-Channel (Cat. No. 7090304004 / 7090304006 / 7090304008 / 7090304040)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=5ed4cf1437c5334ded63d179a8d17ef5"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-mi-pette-8-12-channel-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1912.jpg",
+   "imageSource": "img-02-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1913",
+   "name": "DLAB Mi-Pette 8-Channel Adjustable Pipette",
+   "model": "Mi-Pette 8-Channel (Cat. No. 7090303004 / 7090303006 / 7090303008 / 7090303040)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=d8b3fa4c8ce9f6ec13759bc7f9b6b182"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-mi-pette-8-12-channel-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1913.jpg",
+   "imageSource": "img-03-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1914",
+   "name": "DLAB Mi-Pette-LTS Single-Channel Adjustable Pipette",
+   "model": "Mi-Pette-LTS (Cat. No. 7090301001 / 7090301004 / 7090301005 / 7090301006 / 7090301008 / 7090301009 / 7090301014 / 7090301045 / 7090301044)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=9984eecd631cc3cf7d037612f0002458"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-mi-pette-mi-pette-lts-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1914.jpg",
+   "imageSource": "img-04-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1915",
+   "name": "DLAB Mi-Pette Single-Channel Adjustable Pipette",
+   "model": "Mi-Pette (Cat. No. 7090301001 / 7090301004 / 7090301005 / 7090301006 / 7090301008 / 7090301009 / 7090301014 / 7090301045 / 7090301044)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=f1e676545c644995ee7f13365a2955a0"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-mi-pette-mi-pette-lts-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1915.jpg",
+   "imageSource": "img-05-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1916",
+   "name": "DLAB HiPette 16-Channel Adjustable Pipette",
+   "model": "HiPette 16-Channel (Cat. No. 7030605052 / 7030605053)",
+   "productType": "Manual Pipette",
+   "availability": "Indent",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=94f92e6f651ae6413f31719cffb837fd"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-12-16-channel-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1916.jpg",
+   "imageSource": "img-10-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1917",
+   "name": "DLAB HiPette 12-Channel Adjustable Pipette",
+   "model": "HiPette 12-Channel (Cat. No. 7030604004 / 7030604006 / 7030604008 / 7030604009 / 7030604040)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=6b78bb312f351325255b4e3355c488fa"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-12-16-channel-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1917.jpg",
+   "imageSource": "img-11-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1918",
+   "name": "DLAB HiPette 8-Channel Adjustable Pipette",
+   "model": "HiPette 8-Channel (Cat. No. 7030603004 / 7030603006 / 7030603008 / 7030603009 / 7030603040)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=1fe897d27ab0c13b8443148a03095f68"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-8-channel-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1918.jpg",
+   "imageSource": "img-15-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1919",
+   "name": "DLAB HiPette-LTS Light Feel Single-Channel Adjustable Pipette",
+   "model": "HiPette-LTS (Cat. No. 7030651001 / 7030651004 / 7030651005 / 7030651006 / 7030651008 / 7030651009 / 7030651040 / 7030651014)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=ba12522e7b39573480e380e01217d3f7"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-lts-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1919.jpg",
+   "imageSource": "img-14-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1920",
+   "name": "DLAB HiPette Colorful Fully Autoclavable Mechanical Pipette",
+   "model": "HiPette Colorful (Cat. No. 7030601001 / 7030601004 / 7030601005 / 7030601006 / 7030601008 / 7030601009 / 7030601040 / 7030601014 / 7030601045 / 7030601044 / 7030640001 / 7030641004 / 7030641005)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=9e9076304c3c67c198f5c4c9a22903c8"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-hipette-colorful-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1920.jpg",
+   "imageSource": "img-16-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1921",
+   "name": "DLAB HiPette Fully Autoclavable Mechanical Pipette",
+   "model": "HiPette (Cat. No. 7030511001 / 7030511004 / 7030511005 / 7030511006 / 7030511008 / 7030511009 / 7030511040 / 7030511014 / 7030511043 / 7030511045 / 7030511033 / 7030511044)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=30a2739319b876adf2ee0c9b0ee9e92e"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": null,
+   "documents": [],
+   "image": "/images/products/product-1921.jpg",
+   "imageSource": "img-33-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1922",
+   "name": "DLAB MicroPette Plus Fully Autoclavable Adjustable Volume Pipette",
+   "model": "MicroPette Plus (Cat. No. 7030301001 / 7030301004 / 7030301005 / 7030301006 / 7030301008 / 7030301009 / 7030301011 / 7030301014 / 7030301016 / 7030301017 / 7041301245 / 7041301244 / 7030301047 / 7030341005)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=60d30d703cd4c6fd856703c5643380fe"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-micropette-plus-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1922.jpg",
+   "imageSource": "img-38-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1923",
+   "name": "DLAB MicroPette Plus Fully Autoclavable Fixed Volume Pipette",
+   "model": "MicroPette Plus Fixed (Cat. No. 7030302018 / 7030302019 / 7030302020 / 7030302021 / 7030302022 / 7030302023 / 7030302024 / 7030302025 / 7030302026 / 7030302027 / 7030302028 / 7030302029)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=716913c39a030a2fcb9fd71bc6f643c9"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-micropette-plus-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1923.jpg",
+   "imageSource": "img-39-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1924",
+   "name": "DLAB MicroPette Plus 8-Channel Adjustable Volume Pipette (Magnetic Suction Model)",
+   "model": "MicroPette Plus 8-Channel magnetic suction (Cat. No. 7041303004 / 7041303006 / 7041303008 / 7041303009 / 7041303040 / 7041303012 / 7041303014)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=18d197819d7a641d95f2cac2d3b59ca4"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": null,
+   "documents": [],
+   "image": "/images/products/product-1924.jpg",
+   "imageSource": "img-41-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1925",
+   "name": "DLAB MicroPette Plus 12-Channel Adjustable Volume Pipette (Magnetic Suction Model)",
+   "model": "MicroPette Plus 12-Channel magnetic suction (Cat. No. 7041304004 / 7041304006 / 7041304008 / 7041304012)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=bb1e284c1aae25225b9c522400e4228c"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": null,
+   "documents": [],
+   "image": "/images/products/product-1925.jpg",
+   "imageSource": "img-43-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1926",
+   "name": "DLAB MicroPette Plus 8-Channel Adjustable Volume Pipette",
+   "model": "MicroPette Plus 8-Channel (Cat. No. 7030303004 / 7030303006 / 7030303012)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a86a7ce406ed33e829dce7ef6ef48a89"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-micropette-plus-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1926.jpg",
+   "imageSource": "img-45-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1927",
+   "name": "DLAB MicroPette Plus 12-Channel Adjustable Volume Pipette",
+   "model": "MicroPette Plus 12-Channel (Cat. No. 7030304004 / 7030304006 / 7041304008 / 7030304012)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=c77d8bc08435faeafe651d075fc2ecbf"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-micropette-plus-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1927.jpg",
+   "imageSource": "img-46-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1928",
+   "name": "DLAB MicroPette Plus UV Resistance Fully Autoclavable Multichannel Pipette",
+   "model": "MicroPette Plus UV Resistance 8/12-Channel (Cat. No. tidak dicantumkan)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=de895d955d3fb5651c797af2b8b59699"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": null,
+   "documents": [],
+   "image": "/images/products/product-1928.jpg",
+   "imageSource": "img-51-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1929",
+   "name": "DLAB TopPette 8-Channel Adjustable Volume Pipette",
+   "model": "TopPette 8-Channel (Cat. No. 7010103004 / 7010103006 / 7010103012)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=16ff092bba57fa5f48df280bf0950795"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1929.jpg",
+   "imageSource": "img-49-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1930",
+   "name": "DLAB TopPette Mechanical Pipette 200-1000 µL",
+   "model": "TopPette (Cat. No. 7010101016)",
+   "productType": "Mikropipet Manual",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a0075af93de504ee54c3ad79c61ed3ab"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1930.jpg",
+   "imageSource": "img-24-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1931",
+   "name": "DLAB TopPette Mechanical Pipette 500-5000 µL (0.5-5 mL)",
+   "model": "TopPette (Cat. No. 7010101045)",
+   "productType": "Makropipet Manual",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a0075af93de504ee54c3ad79c61ed3ab"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1931.jpg",
+   "imageSource": "img-24-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1932",
+   "name": "DLAB TopPette Mechanical Pipette 1000-10000 µL (1-10 mL)",
+   "model": "TopPette (Cat. No. 7010101044)",
+   "productType": "Makropipet Manual",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a0075af93de504ee54c3ad79c61ed3ab"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1932.jpg",
+   "imageSource": "img-24-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1933",
+   "name": "DLAB TopPette Mechanical Pipette 2000-10000 µL (2-10 mL)",
+   "model": "TopPette (Cat. No. 7010101033)",
+   "productType": "Makropipet Manual",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a0075af93de504ee54c3ad79c61ed3ab"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1933.jpg",
+   "imageSource": "img-24-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1934",
+   "name": "DLAB TopPette Mechanical Pipette 2000-20000 µL (2-20 mL)",
+   "model": "TopPette (Cat. No. 7010101047)",
+   "productType": "Makropipet Manual",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a0075af93de504ee54c3ad79c61ed3ab"
+   ],
+   "sourceSubcategory": [
+    "Mechanical Pipettes"
+   ],
+   "brochure": "/brochures/dlab/dlab-toppette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1934.jpg",
+   "imageSource": "img-24-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1935",
+   "name": "DLAB E-Pette Electronic Pipette",
+   "model": "E-Pette (9 rentang volume, 0,5–10 µL s.d. 1000–20000 µL)",
+   "productType": "Electronic Pipette",
+   "availability": "Indent",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=b1ecae2e14a01b6122fe063934551fcd"
+   ],
+   "sourceSubcategory": [
+    "Electronic Pipette"
+   ],
+   "brochure": "/brochures/dlab/dlab-e-pette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1935.jpg",
+   "imageSource": "img-06-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1936",
+   "name": "DLAB dPette+ 8-Channel Multi-Functional Electronic Pipette",
+   "model": "dPette+ 8-Channel (Cat. No. 7036202001 / 7036202002 / 7036202005 / 7036202003)",
+   "productType": "Electronic Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=e58d3979b51a9d9e989ecd8003e88bf7"
+   ],
+   "sourceSubcategory": [
+    "Electronic Pipette"
+   ],
+   "brochure": "/brochures/dlab/dlab-dpette-plus-8-channel-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1936.jpg",
+   "imageSource": "img-30-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1937",
+   "name": "DLAB dPette Simple Electronic Pipette",
+   "model": "dPette (Cat. No. 7016301001 / 7016301002 / 7016301003 / 7016301004)",
+   "productType": "Electronic Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=f273330165216644bbc8cf92e6d994d7"
+   ],
+   "sourceSubcategory": [
+    "Electronic Pipette"
+   ],
+   "brochure": "/brochures/dlab/dlab-dpette-plus-dpette-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1937.jpg",
+   "imageSource": "img-40-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1938",
+   "name": "DLAB Levo Plus Pipette Filler",
+   "model": "Levo Plus (Cat. No. 7061100102)",
+   "productType": "Pipette Controller",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=c5e64ff09016d354dcf1b770c0243a1a"
+   ],
+   "sourceSubcategory": [
+    "Pipette Fillers"
+   ],
+   "brochure": "/brochures/dlab/dlab-levo-plus-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1938.jpg",
+   "imageSource": "img-31-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1939",
+   "name": "DLAB Levo Pipette Controller",
+   "model": "Levo (Cat. No. 7033201000)",
+   "productType": "Pipette Controller",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=e27d62bc18a36918ebed2c2d908c38d2"
+   ],
+   "sourceSubcategory": [
+    "Pipette Controllers & Pumps"
+   ],
+   "brochure": "/brochures/dlab/dlab-levo-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1939.jpg",
+   "imageSource": "img-37-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1940",
+   "name": "DLAB Levo E Pipette Pump",
+   "model": "Levo E (2 / 5 / 10 / 25 mL; nomor katalog tidak dicantumkan)",
+   "productType": "Pipette Controller",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=f319d0f39255d830c901dcc551d149c6"
+   ],
+   "sourceSubcategory": [
+    "Pipette Controllers & Pumps"
+   ],
+   "brochure": "/brochures/dlab/dlab-mini-pipette-levo-e-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1940.jpg",
+   "imageSource": "img-32-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1941",
+   "name": "DLAB Mini TopPette Fixed Volume Pipette",
+   "model": "Mini TopPette (Cat. No. 7050102018 / 7050102019 / 7050102022 / 7050102023 / 7050102024 / 7050102030)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=35f479819d5ca7b96034c79298c44c27"
+   ],
+   "sourceSubcategory": [
+    "Pipette Controllers & Pumps"
+   ],
+   "brochure": null,
+   "documents": [],
+   "image": "/images/products/product-1941.jpg",
+   "imageSource": "img-12-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1942",
+   "name": "DLAB Mini Pipette (Premium Model)",
+   "model": "Mini Pipette Premium Model (Cat. No. 7050912021 / 7050912022 / 7050912031 / 7050912037 / 7050912023 / 7050912024 / 7050912030)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=0aedb83a9736e67a0d66ae6bd59b640e"
+   ],
+   "sourceSubcategory": [
+    "Pipette Controllers & Pumps"
+   ],
+   "brochure": "/brochures/dlab/dlab-mini-pipette-levo-e-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1942.jpg",
+   "imageSource": "img-42-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1943",
+   "name": "DLAB Mini Pipette (Standard Model)",
+   "model": "Mini Pipette Standard Model (Cat. No. 7050902019 / 7050902020 / 7050902021 / 7050902035 / 7050902022 / 7050902039 / 7050902031 / 7050902023 / 7050902024)",
+   "productType": "Manual Pipette",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=da79a9646383bb870dd2818517c86abf"
+   ],
+   "sourceSubcategory": [
+    "Pipette Controllers & Pumps"
+   ],
+   "brochure": "/brochures/dlab/dlab-mini-pipette-levo-e-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1943.jpg",
+   "imageSource": "img-52-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1944",
+   "name": "DLAB dTrite-Pro Electronic Titrator",
+   "model": "dTrite-Pro (Cat. No. 7037110051 / 7037110002 / 7037110003)",
+   "productType": "Electronic Titrator",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=3ec20ed77323c94de9c303258bb7528b"
+   ],
+   "sourceSubcategory": [
+    "Electronic Titrator"
+   ],
+   "brochure": "/brochures/dlab/dlab-dtrite-pro-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1944.jpg",
+   "imageSource": "img-13-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1945",
+   "name": "DLAB dTrite-S Electronic Titrator",
+   "model": "dTrite-S (Cat. No. 7037100251 / 7037100202 / 7037100203)",
+   "productType": "Electronic Titrator",
+   "availability": "Indent",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=5778f70afe88066ed93d76e513fa2b7c"
+   ],
+   "sourceSubcategory": [
+    "Electronic Titrator"
+   ],
+   "brochure": "/brochures/dlab/dlab-dtrite-s-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1945.jpg",
+   "imageSource": "img-07-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1946",
+   "name": "DLAB dFlow-Pro Electronic Bottle-Top Dispenser",
+   "model": "dFlow-Pro (Cat. No. 7021100051 / 7021100002 / 7021100003)",
+   "productType": "Bottle Top Dispenser",
+   "availability": "Indent",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=edea87f9f07565d4d430d6303e08492f"
+   ],
+   "sourceSubcategory": [
+    "Electronic Bottle-Top Dispenser"
+   ],
+   "brochure": "/brochures/dlab/dlab-dflow-pro-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1946.jpg",
+   "imageSource": "img-08-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1947",
+   "name": "DLAB DispensMate Bottle-Top Dispenser",
+   "model": "DispensMate (Cat. No. 7032100101 / 7032100102 / 7032100103 / 7032200104 / 7032100106 / 7032100107)",
+   "productType": "Bottle Top Dispenser",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=5f83de44572c54e21975cd0234455ffd"
+   ],
+   "sourceSubcategory": [
+    "Bottle-Top Dispenser"
+   ],
+   "brochure": "/brochures/dlab/dlab-dispensmate-leaflet.pdf",
+   "documents": [
+    "/brochures/dlab/dlab-dispensmate-ptfe-piston-compatibility-table.pdf",
+    "/brochures/dlab/dlab-dispensmate-glass-piston-compatibility-table.pdf"
+   ],
+   "image": "/images/products/product-1947.jpg",
+   "imageSource": "img-35-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1948",
+   "name": "DLAB DispensMate-Pro Premium Bottle-Top Dispenser",
+   "model": "DispensMate-Pro (Cat. No. 7032111001 / 7032111002 / 7032111003 / 7032111004 / 7032111005 / 7032111006)",
+   "productType": "Bottle Top Dispenser",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=dc1e2c5a4232eac5a1a6733ea04c21ad"
+   ],
+   "sourceSubcategory": [
+    "Bottle-Top Dispenser"
+   ],
+   "brochure": "/brochures/dlab/dlab-dispensmate-pro-leaflet.pdf",
+   "documents": [
+    "/brochures/dlab/dlab-dispensmate-ptfe-piston-compatibility-table.pdf",
+    "/brochures/dlab/dlab-dispensmate-glass-piston-compatibility-table.pdf"
+   ],
+   "image": "/images/products/product-1948.jpg",
+   "imageSource": "img-25-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1949",
+   "name": "DLAB DispensMate-HF Hydrofluoric Acid Bottle-Top Dispenser",
+   "model": "DispensMate-HF (Cat. No. 7032111302)",
+   "productType": "Bottle Top Dispenser",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=f4ed1b87d48fbf3d60d10aab88e3f7b4"
+   ],
+   "sourceSubcategory": [
+    "Bottle-Top Dispenser"
+   ],
+   "brochure": "/brochures/dlab/dlab-dispensmate-hf-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1949.jpg",
+   "imageSource": "img-09-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1950",
+   "name": "DLAB SafeVac Vacuum-Controlled Aspiration System 4L",
+   "model": "SafeVac (Cat. No. 7035100000)",
+   "productType": "Vacuum Aspiration System",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=60da1334c9e65713193696a092c6170e"
+   ],
+   "sourceSubcategory": [
+    "Vacuum Aspiration System"
+   ],
+   "brochure": "/brochures/dlab/dlab-safevac-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1950.jpg",
+   "imageSource": "img-28-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1951",
+   "name": "DLAB EcoVac Economical Vacuum Aspirator 2L",
+   "model": "EcoVac (Cat. No. 7035200001)",
+   "productType": "Vacuum Aspiration System",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=33f13993dd88d3b38cfa8012b895c6f2"
+   ],
+   "sourceSubcategory": [
+    "Vacuum Aspiration System"
+   ],
+   "brochure": "/brochures/dlab/dlab-ecovac-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1951.jpg",
+   "imageSource": "img-34-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1952",
+   "name": "DLAB SmartVac Benchtop Compact Vacuum Aspirator 1L",
+   "model": "SmartVac (Cat. No. 7035300002 brushless / 7035301002 brushed)",
+   "productType": "Vacuum Aspiration System",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=04c57f9f5c9d39321d1cc2362336399a"
+   ],
+   "sourceSubcategory": [
+    "Vacuum Aspiration System"
+   ],
+   "brochure": "/brochures/dlab/dlab-smartvac-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1952.jpg",
+   "imageSource": "img-44-0",
+   "warranty": true
+  },
+  {
+   "id": "product-1953",
+   "name": "DLAB dTrite-Pro Titrator Accessories",
+   "model": "Aksesori dTrite-Pro (Cat. No. 17900541 / 17900518 / 17900616 / 17900433 / 17001680 / 17001681 / 17001682)",
+   "productType": "Electronic Titrator Accessory",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=a44e18bcfa8e3bb22e061a773817e06b",
+    "https://www.dlabsci.com/productDetail?id=a5af60184d77b57470e8316812dc479a",
+    "https://www.dlabsci.com/productDetail?id=34d35c2bcff5b7e9dd27860c258c351f",
+    "https://www.dlabsci.com/productDetail?id=65e89250d176ab47cd3d001fbf115200",
+    "https://www.dlabsci.com/productDetail?id=2a35136641caf0e6a7d84690f15db644",
+    "https://www.dlabsci.com/productDetail?id=ab9f24bafda6f8510189379e83af9bb7",
+    "https://www.dlabsci.com/productDetail?id=59cbbf2a8dd111b6cc0411fecb6108cc"
+   ],
+   "sourceSubcategory": [
+    "Accessories"
+   ],
+   "brochure": "/brochures/dlab/dlab-dtrite-pro-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1953.jpg",
+   "imageSource": [
+    "img-18-0",
+    "img-19-0",
+    "img-17-0",
+    "img-20-0",
+    "img-21-0",
+    "img-22-0",
+    "img-23-0"
+   ],
+   "warranty": false
+  },
+  {
+   "id": "product-1954",
+   "name": "DLAB SafeVac Aspiration Adapters, Needles & Handle Bracket",
+   "model": "Aksesori SafeVac (Cat. No. 17600105 / 17100360 / 17100602 / 17100603 / 17100556 / 17100557 / 17100578 / 17900150 / 17900127)",
+   "productType": "Vacuum Aspiration Accessory",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=ed15b686ab32b40f13543a5c586a673a",
+    "https://www.dlabsci.com/productDetail?id=566c18b72c02c6b4bec1032461d21354",
+    "https://www.dlabsci.com/productDetail?id=aeb9569c6a4dfbb9a91d19a858e6eca3",
+    "https://www.dlabsci.com/productDetail?id=fb11fd4f34999bc4e13b963cdd74b2d8",
+    "https://www.dlabsci.com/productDetail?id=010894ff93e5e7eeb44cb579fba2c917",
+    "https://www.dlabsci.com/productDetail?id=0b0df5a319a8df27d43e66f9617dd4af",
+    "https://www.dlabsci.com/productDetail?id=8226016f5e3c61e49e3dcf37e4c01db7",
+    "https://www.dlabsci.com/productDetail?id=d7a780d61ee101893797249b0c2bdb7f",
+    "https://www.dlabsci.com/productDetail?id=a42c93edc12f8aeda84815ce27e98ff0"
+   ],
+   "sourceSubcategory": [
+    "Accessories"
+   ],
+   "brochure": "/brochures/dlab/dlab-safevac-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1954.jpg",
+   "imageSource": [
+    "img-55-0",
+    "img-56-0",
+    "img-57-0",
+    "img-59-0",
+    "img-61-0",
+    "img-62-0",
+    "img-63-0"
+   ],
+   "warranty": false
+  },
+  {
+   "id": "product-1955",
+   "name": "DLAB Bottle-Top Dispenser Bottle Adapters (S40 / GL25–GL45)",
+   "model": "Adaptor botol (Cat. No. 17400135 / 17100553 / 17400131 / 17400132 / 17400133 / 17400134)",
+   "productType": "Bottle Top Dispenser Accessory",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=b365972c952e4e643966d10b69d51f3d",
+    "https://www.dlabsci.com/productDetail?id=618694eda07e26e60a23fdfbadc5fb63",
+    "https://www.dlabsci.com/productDetail?id=70f06b8c65ca33b235d9bd3ad2eb5eae",
+    "https://www.dlabsci.com/productDetail?id=e1133599cd2464f472a17844e5e76cf1",
+    "https://www.dlabsci.com/productDetail?id=921e39d1786dd25372e047ef1dd6c8fe",
+    "https://www.dlabsci.com/productDetail?id=19f4760d4fc95e2ec914d3240cf83006"
+   ],
+   "sourceSubcategory": [
+    "Accessories"
+   ],
+   "brochure": "/brochures/dlab/dlab-dispensmate-leaflet.pdf",
+   "documents": [],
+   "image": "/images/products/product-1955.jpg",
+   "imageSource": [
+    "img-64-0",
+    "img-65-0",
+    "img-66-0",
+    "img-67-0",
+    "img-68-0",
+    "img-69-0"
+   ],
+   "warranty": false
+  },
+  {
+   "id": "product-1956",
+   "name": "DLAB Levo Pipette Controller Filters & Silicone Adapters",
+   "model": "Aksesori Levo (Cat. No. 17000762 / 17000760; silicone adapter Levo Plus / Levo)",
+   "productType": "Pipette Controller Accessory",
+   "availability": "Tersedia",
+   "source": [
+    "https://www.dlabsci.com/productDetail?id=68f04703ac61daf9b835e18ddb54de26",
+    "https://www.dlabsci.com/productDetail?id=0491f7c66a84e782fa4b5c7b714829d0",
+    "https://www.dlabsci.com/productDetail?id=5fd5555c13043b13aee2917aaa4809d9",
+    "https://www.dlabsci.com/productDetail?id=56a1779586b9f48bc84b86d3cd4cd4b2"
+   ],
+   "sourceSubcategory": [
+    "Accessories"
+   ],
+   "brochure": "/brochures/dlab/dlab-levo-plus-leaflet.pdf",
+   "documents": [
+    "/brochures/dlab/dlab-levo-leaflet.pdf"
+   ],
+   "image": "/images/products/product-1956.jpg",
+   "imageSource": [
+    "img-70-0",
+    "img-73-0",
+    "img-71-0",
+    "img-72-0"
+   ],
+   "warranty": false
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+  "source": "https://www.biobase.com/product-list/pre-processing-of-bio-samples",
+  "scrapedAt": "2026-11-11",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/microplates-shaker",
+      "models": [
+        "BK-TS100"
+      ],
+      "duplicateOf": "product-1002"
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1578",
+      "name": "BIOBASE Sample Concentrator (Visible) BK-SC400",
+      "source": "https://www.biobase.com/product/sample-concentratorvisible",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261753126843.jpg",
+        "file": "public/images/products/product-1578.jpg"
+      }
+    },
+    {
+      "id": "product-1579",
+      "name": "BIOBASE Sample Concentrator BK-SC100",
+      "source": "https://www.biobase.com/product/sample-concentrator-bk-sc100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261747061442.jpg",
+        "file": "public/images/products/product-1579.jpg"
+      }
+    },
+    {
+      "id": "product-1580",
+      "name": "BIOBASE Mini Dry Bath Incubator DBI-M",
+      "source": "https://www.biobase.com/product/dry-bath-incubator-dbi-m",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261725227791.jpg",
+        "file": "public/images/products/product-1580.jpg"
+      }
+    },
+    {
+      "id": "product-1581",
+      "name": "BIOBASE Dry Bath Incubator DBI-1001 / DBI-1002",
+      "source": "https://www.biobase.com/product/dry-bath-incubator-dbi-1001-dbi-1002",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261720307418.jpg",
+        "file": "public/images/products/product-1581.jpg"
+      }
+    },
+    {
+      "id": "product-1582",
+      "name": "BIOBASE Heating & Cooling Dry Bath Incubator DBI-10C",
+      "source": "https://www.biobase.com/product/dry-bath-incubator-dbi-10c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261718220433.jpg",
+        "file": "public/images/products/product-1582.jpg"
+      }
+    },
+    {
+      "id": "product-1583",
+      "name": "BIOBASE Dry Bath Incubator BJPX-DB1 / BJPX-DB2 / BJPX-DB4",
+      "source": "https://www.biobase.com/product/dry-bath-incubator-bjpx-db-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261633123799.jpg",
+        "file": "public/images/products/product-1583.jpg"
+      }
+    },
+    {
+      "id": "product-1584",
+      "name": "BIOBASE Thermo Shaker BK-MSP1000",
+      "source": "https://www.biobase.com/product/thermo-shaker-bk-msp1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507121546047882.jpg",
+        "file": "public/images/products/product-1584.jpg"
+      }
+    },
+    {
+      "id": "product-1585",
+      "name": "BIOBASE Thermo Shaker for Microplates BK-MST400",
+      "source": "https://www.biobase.com/product/thermo-shaker-for-microplates-bk-mst400",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507191556452430.jpg",
+        "file": "public/images/products/product-1585.jpg"
+      }
+    },
+    {
+      "id": "product-1586",
+      "name": "BIOBASE Microplate Thermo Shaker BK-MDT2",
+      "source": "https://www.biobase.com/product/thermo-shaker",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506131643189274.jpg",
+        "file": "public/images/products/product-1586.jpg"
+      }
+    },
+    {
+      "id": "product-1587",
+      "name": "BIOBASE Dry Bath Incubator BK-HW100D / BK-HW100 / BK-HW100G",
+      "source": "https://www.biobase.com/product/dry-bath-incubator-bk-hw-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210151129531509.jpg",
+        "file": "public/images/products/product-1587.jpg"
+      }
+    },
+    {
+      "id": "product-1588",
+      "name": "BIOBASE Continuous Flow Ultrasonic Cell Disruptor UCD-4000W-II",
+      "source": "https://www.biobase.com/product/continuous-flow-ultrasonic-cell-disruptor",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208111133480652.jpg",
+        "file": "public/images/products/product-1588.jpg"
+      }
+    },
+    {
+      "id": "product-1589",
+      "name": "BIOBASE Denaturation & Hybridization System BK-DH2000",
+      "source": "https://www.biobase.com/product/denaturation-hybridization-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261623219661.jpg",
+        "file": "public/images/products/product-1589.jpg"
+      }
+    },
+    {
+      "id": "product-1590",
+      "name": "BIOBASE Dry Bath Incubator DBI-3",
+      "source": "https://www.biobase.com/product/dry-bath-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511181545423791.jpg",
+        "file": "public/images/products/product-1590.jpg"
+      }
+    },
+    {
+      "id": "product-1591",
+      "name": "BIOBASE Semi Automated Plate Sealer BK-PS1000",
+      "source": "https://www.biobase.com/product/semi-automated-plate-sealer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261615581105.jpg",
+        "file": "public/images/products/product-1591.jpg"
+      }
+    },
+    {
+      "id": "product-1592",
+      "name": "BIOBASE Microplate Incubator BJPX-DH2 / BJPX-DH4",
+      "source": "https://www.biobase.com/product/microplate-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209261619597761.jpg",
+        "file": "public/images/products/product-1592.jpg"
+      }
+    },
+    {
+      "id": "product-1593",
+      "name": "BIOBASE Thermo Shaker Incubator BK-TSI10",
+      "source": "https://www.biobase.com/product/thermo-shaker-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408112128544894.jpg",
+        "file": "public/images/products/product-1593.jpg"
+      }
+    },
+    {
+      "id": "product-1594",
+      "name": "BIOBASE Thermo Shaker Incubator BJPX-DBP1",
+      "source": "https://www.biobase.com/product/thermo-shaker-incubator-bjpx-dbp1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408071131228564.jpg",
+        "file": "public/images/products/product-1594.jpg"
+      }
+    },
+    {
+      "id": "product-1595",
+      "name": "BIOBASE Ultrasonic Cell Disruptor UCD Series (UCD-150 – UCD-2000)",
+      "source": "https://www.biobase.com/product/ultrasonic-cell-disruptor-ucd-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208111111232177.jpg",
+        "file": "public/images/products/product-1595.jpg"
+      }
+    },
+    {
+      "id": "product-1596",
+      "name": "BIOBASE Portable Ultrasonic Cell Disruptor UCD-P01",
+      "source": "https://www.biobase.com/product/portable-ultrasonic-cell-disruptor",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208111134585824.jpg",
+        "file": "public/images/products/product-1596.jpg"
+      }
+    },
+    {
+      "id": "product-1597",
+      "name": "BIOBASE Water Bath Sample Concentrator BK-SC12 / BK-SC24 / BK-SC36 / BK-SC48",
+      "source": "https://www.biobase.com/product/sample-concentrator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408281734169648.jpg",
+        "file": "public/images/products/product-1597.jpg"
+      }
+    }
+  ]
+}

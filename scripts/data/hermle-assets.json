@@ -1,0 +1,430 @@
+{
+  "brand": "HERMLE Labortechnik (brand-11)",
+  "source": "https://www.hermle-labortechnik.de/en/produkte/",
+  "downloads": "https://www.hermle-labortechnik.de/en/downloads/",
+  "scrapedAt": "2026-11-12",
+  "brochures": [
+    {
+      "file": "public/brochures/hermle/hermle-z206a-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z206A_en_V291024.pdf",
+      "bytes": 480807,
+      "sha256": "160766758410e131a14836217f7b8a47a322a3c19377d82e86ff48c31cbde8ac",
+      "pages": 4
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z207a-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z207A_1-pager_en_V291024-1.pdf",
+      "bytes": 627077,
+      "sha256": "531a81f0b16b41047933e962cfae848cf988ca11dafe047bb987dd790ad3cce2",
+      "pages": 4
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z207a-cell-culture-package.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z207A_package_en_V291024-1.pdf",
+      "bytes": 7087443,
+      "sha256": "7ba8d0224d52dc23ea78bc99bc4ceffad482ce5efe7af1043be7fadd167df567",
+      "pages": 2
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z207h-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z207H_en_V291024.pdf",
+      "bytes": 653862,
+      "sha256": "eac1bca4a1167394a8855f3ab8ed0bfcd9c1792939a1a24b1df7eeb70f014887",
+      "pages": 4
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z130m-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2023/12/Z130M-englisch.pdf",
+      "bytes": 253744,
+      "sha256": "49fbb875f67e9285ecaf0809ce21518aa7d227cd3a8e37724715d0ac18a281bc",
+      "pages": 2
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z167m-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z167M-Eng.pdf",
+      "bytes": 2905128,
+      "sha256": "e2c992d2cae84c891aa1bc2184146c522e661ab05c0a80fb035ff07cf21ffff0",
+      "pages": 2
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z207m-z207mk-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z207M-K_en_V291024.pdf",
+      "bytes": 34209614,
+      "sha256": "101e7cba8faaa1173c842c1f07413cf46c491aef6f5ef3eee9693059eb0ed5aa",
+      "pages": 4
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z216m-z216mk-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z216M-K_en_V291024.pdf",
+      "bytes": 11237198,
+      "sha256": "7ffe4a8945294d13bd0983e99fd234f3b2273143466fa87c58c6c9268080ad69",
+      "pages": 4
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z287a-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z287A_en_V291024.pdf",
+      "bytes": 37323912,
+      "sha256": "64a7fdb39c9f56e6a146e9926c79f631661942e98dd7891f77fd96fa4bd20183",
+      "pages": 6
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z307-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z307_en_V291024.pdf",
+      "bytes": 20141896,
+      "sha256": "63843f0feaed368ba90a5d720faddd4defe0e5f4c49ce23e1d96012f7d989469",
+      "pages": 4
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z327-z327k-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z327-K_en_V291024.pdf",
+      "bytes": 2245526,
+      "sha256": "9550a1ae299f07a39c5710636d338e60e91b52ae22a769eafc94ac3ec4dce1b1",
+      "pages": 8
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z366-z366k-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z366-K_package_en_V291024.pdf",
+      "bytes": 1154943,
+      "sha256": "de4542589e3403e29bcfaf494d80924b720d7ef056ba4cdc1a0194bda3d51f46",
+      "pages": 6
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z446-z446k-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z446-K_1-pager_en_V291024.pdf",
+      "bytes": 911461,
+      "sha256": "1776ab3a26b3afb2534f8a79f519777325e0744cbcec69f6461922f245331b0a",
+      "pages": 6
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z32hk-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z32HK_en_V291024.pdf",
+      "bytes": 8010702,
+      "sha256": "f7b4cd0e2c2552aba7280c108f2db77daec0c6b161a0246d24ece3df6ca565af",
+      "pages": 6
+    },
+    {
+      "file": "public/brochures/hermle/hermle-z36hk-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Z36HK_en_V291024.pdf",
+      "bytes": 867671,
+      "sha256": "017ebc3d9415d880f7fb3f5f7e5c6985d05321ff6ed0fcf918adf439f53aa0da",
+      "pages": 6
+    },
+    {
+      "file": "public/brochures/hermle/hermle-zk496-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/ZK496_1-pager_en_V291024.pdf",
+      "bytes": 843909,
+      "sha256": "f4374072286f823b3f625d66f8fa8348469e9aaa0a152d1839ff29e52c86daf8",
+      "pages": 6
+    },
+    {
+      "file": "public/brochures/hermle/hermle-sieva3-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2023/12/P_Sieva-3_e-New.pdf",
+      "bytes": 2422042,
+      "sha256": "25eb1df09386bc372be8d173b6988db685cb986215509bd031a3428bf57cb29b",
+      "pages": 2
+    },
+    {
+      "file": "public/brochures/hermle/hermle-oleum-brochure.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2023/12/Oleum-Eng.pdf",
+      "bytes": 2002766,
+      "sha256": "78047b62072df46bdb3dc91ed94ba8b24f59db28ac841f71b4d42b9b8efbd3cf",
+      "pages": 2
+    },
+    {
+      "file": "public/brochures/hermle/hermle-complete-catalogue-en.pdf",
+      "url": "https://hermle-labortechnik.de/wp-content/uploads/2025/11/Hermle_Gesamtkatalog_A4_EN_11.pdf",
+      "bytes": 30224969,
+      "sha256": "d15cc48076fff4534119a77f26270971176eb173c7179f828605ee84d8d81cbb",
+      "pages": 27
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1888",
+      "name": "HERMLE Compact Centrifuge Z 206 A",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/kleinzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z206a-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z206A_freistller.png",
+        "file": "public/images/products/product-1888.jpg"
+      }
+    },
+    {
+      "id": "product-1889",
+      "name": "HERMLE Compact Centrifuge Z 207 A",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/kleinzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z207a-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-z207a-cell-culture-package.pdf",
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_centrifuge_a_207_a_hermle_06_0609e9c4e4.jpg",
+        "file": "public/images/products/product-1889.jpg"
+      }
+    },
+    {
+      "id": "product-1890",
+      "name": "HERMLE Hematocrit Centrifuge Z 207 H",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/kleinzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z207h-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_centrifuge_a_207_h.jpg",
+        "file": "public/images/products/product-1890.jpg"
+      }
+    },
+    {
+      "id": "product-1891",
+      "name": "HERMLE Microlitre Centrifuge Z 130 M",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/mikroliterzentrifugenn/",
+      "brochure": "/brochures/hermle/hermle-z130m-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_Z130M_01_040228d774.jpg",
+        "file": "public/images/products/product-1891.jpg"
+      }
+    },
+    {
+      "id": "product-1892",
+      "name": "HERMLE Microlitre Centrifuge Z 167 M",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/mikroliterzentrifugenn/",
+      "brochure": "/brochures/hermle/hermle-z167m-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_Microlitre_Centrifuge_Z167M_905e94ad88.jpg",
+        "file": "public/images/products/product-1892.jpg"
+      }
+    },
+    {
+      "id": "product-1893",
+      "name": "HERMLE Microlitre Centrifuge Z 207 M",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/mikroliterzentrifugenn/",
+      "brochure": "/brochures/hermle/hermle-z207m-z207mk-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z-207-M_01_neu.png",
+        "file": "public/images/products/product-1893.jpg"
+      }
+    },
+    {
+      "id": "product-1894",
+      "name": "HERMLE Refrigerated Microlitre Centrifuge Z 207 MK",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/mikroliterzentrifugenn/",
+      "brochure": "/brochures/hermle/hermle-z207m-z207mk-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_2020-12-16_20098_Kuehlzentrifuge_Z207MK_02_d9796b0c5f.png",
+        "file": "public/images/products/product-1894.jpg"
+      }
+    },
+    {
+      "id": "product-1895",
+      "name": "HERMLE Microlitre Centrifuge Z 216 M",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/mikroliterzentrifugenn/",
+      "brochure": "/brochures/hermle/hermle-z216m-z216mk-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_21080_Z216M_Ansicht2_d26d768c39.png",
+        "file": "public/images/products/product-1895.jpg"
+      }
+    },
+    {
+      "id": "product-1896",
+      "name": "HERMLE Refrigerated Microlitre Centrifuge Z 216 MK",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/mikroliterzentrifugenn/",
+      "brochure": "/brochures/hermle/hermle-z216m-z216mk-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_21080_Z216MK_Ansicht23_3bba5bcc9f.png",
+        "file": "public/images/products/product-1896.jpg"
+      }
+    },
+    {
+      "id": "product-1897",
+      "name": "HERMLE Universal Centrifuge Z 287 A",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z287a-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/csm_centrifuge_a_287_a_neu.png",
+        "file": "public/images/products/product-1897.jpg"
+      }
+    },
+    {
+      "id": "product-1898",
+      "name": "HERMLE Universal Centrifuge Z 307",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z307-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_21126_Hermle_Z307_Ansicht2_44651057b6.jpg",
+        "file": "public/images/products/product-1898.jpg"
+      }
+    },
+    {
+      "id": "product-1899",
+      "name": "HERMLE Universal Centrifuge Z 327",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z327-z327k-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_21126_Hermle_Z327_Ansicht2_88603d02de.jpg",
+        "file": "public/images/products/product-1899.jpg"
+      }
+    },
+    {
+      "id": "product-1900",
+      "name": "HERMLE Refrigerated Universal Centrifuge Z 327 K",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z327-z327k-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_21126_Hermle_Z_327K_2_4321a6464b.jpg",
+        "file": "public/images/products/product-1900.jpg"
+      }
+    },
+    {
+      "id": "product-1901",
+      "name": "HERMLE Universal Centrifuge Z 366",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z366-z366k-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z366_freistller.png",
+        "file": "public/images/products/product-1901.jpg"
+      }
+    },
+    {
+      "id": "product-1902",
+      "name": "HERMLE Refrigerated Universal Centrifuge Z 366 K",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z366-z366k-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z366K_freistller.png",
+        "file": "public/images/products/product-1902.jpg"
+      }
+    },
+    {
+      "id": "product-1903",
+      "name": "HERMLE Universal Centrifuge Z 446",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z446-z446k-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z446_freistller-1.png",
+        "file": "public/images/products/product-1903.jpg"
+      }
+    },
+    {
+      "id": "product-1904",
+      "name": "HERMLE Refrigerated Universal Centrifuge Z 446 K",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/universalzentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z446-z446k-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z446K_freisteller.png",
+        "file": "public/images/products/product-1904.jpg"
+      }
+    },
+    {
+      "id": "product-1905",
+      "name": "HERMLE Refrigerated High Speed Centrifuge Z 32 HK",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/high-speed-zentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z32hk-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z32HK_freisteller.png",
+        "file": "public/images/products/product-1905.jpg"
+      }
+    },
+    {
+      "id": "product-1906",
+      "name": "HERMLE High Speed Table Top Centrifuge Z 36 HK",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/high-speed-zentrifugen/",
+      "brochure": "/brochures/hermle/hermle-z36hk-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/Z36MK_freisteller-1.png",
+        "file": "public/images/products/product-1906.jpg"
+      }
+    },
+    {
+      "id": "product-1907",
+      "name": "HERMLE Large Volume Refrigerated Centrifuge ZK 496",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/grossvolumige-zentrifugen/",
+      "brochure": "/brochures/hermle/hermle-zk496-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_ZK496_Standgeraet_01_6d010bc3bc.jpg",
+        "file": "public/images/products/product-1907.jpg"
+      }
+    },
+    {
+      "id": "product-1908",
+      "name": "HERMLE Filtration Centrifuge SIEVA-3",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/durchflussfiltration/",
+      "brochure": "/brochures/hermle/hermle-sieva3-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/10/csm_Sieva-3l_3412f9b801.jpg",
+        "file": "public/images/products/product-1908.jpg"
+      }
+    },
+    {
+      "id": "product-1909",
+      "name": "HERMLE Oil Test Centrifuge OLEUM",
+      "source": "https://www.hermle-labortechnik.de/en/produkte/erdoelpruefverfahren/",
+      "brochure": "/brochures/hermle/hermle-oleum-brochure.pdf",
+      "documents": [
+        "/brochures/hermle/hermle-complete-catalogue-en.pdf"
+      ],
+      "image": {
+        "url": "https://www.hermle-labortechnik.de/wp-content/uploads/2023/12/oleum_freistller-1.png",
+        "file": "public/images/products/product-1909.jpg"
+      }
+    }
+  ]
+}

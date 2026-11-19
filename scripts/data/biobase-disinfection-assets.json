@@ -1,0 +1,519 @@
+{
+  "source": "https://www.biobase.com/product-list/disinfection-and-sterilization-equipments",
+  "scrapedAt": "2026-11-10",
+  "products": [
+    {
+      "id": "product-1028",
+      "name": "BIOBASE Portable Autoclave BKM-P18 / BKM-P24 Series",
+      "source": "https://www.biobase.com/product/18l-24l-portable-autoclave-biobase-18l-18-lt-portable",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509231650344468.jpg",
+        "file": "public/images/products/product-1028.jpg"
+      }
+    },
+    {
+      "id": "product-1029",
+      "name": "BIOBASE Vertical Autoclave BKQ-L Series",
+      "source": "https://www.biobase.com/product/vertical-autoclave",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231354505363.jpg",
+        "file": "public/images/products/product-1029.jpg"
+      }
+    },
+    {
+      "id": "product-1030",
+      "name": "BIOBASE Horizontal Pulse Vacuum Autoclave BKQ-Z150H / Z200H / Z300H / Z360H",
+      "source": "https://www.biobase.com/product/biobase-100l-150l-200l-300l-high-temperature-class-b-medical-instrument-sterilizer-sterilization-devices",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509041333313181.jpg",
+        "file": "public/images/products/product-1030.jpg"
+      }
+    },
+    {
+      "id": "product-1031",
+      "name": "BIOBASE Vertical Autoclave 50L BKQ-Z50E / BKQ-B50E",
+      "source": "https://www.biobase.com/product/vertical-autoclave-50l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505161646536312.jpg",
+        "file": "public/images/products/product-1031.jpg"
+      }
+    },
+    {
+      "id": "product-1032",
+      "name": "BIOBASE Table Top Class B Autoclave BKM-Z45B / BKM-Z60B / BKM-Z80B",
+      "source": "https://www.biobase.com/product/45l-60l-80l-autoclaves-dental-class-b-autoclave-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181116573662.jpg",
+        "file": "public/images/products/product-1032.jpg"
+      }
+    },
+    {
+      "id": "product-1033",
+      "name": "BIOBASE UV Disinfection Trolley ZY-II-ZW65D17W / ZY-II-ZW120D17W / MF-II-ZW30S19W",
+      "source": "https://www.biobase.com/product/uv-disinfection-trolley-zy-ii-zw65d17w",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202307061415071893.jpg",
+        "file": "public/images/products/product-1033.jpg"
+      }
+    },
+    {
+      "id": "product-1034",
+      "name": "BIOBASE Vertical Autoclave BKQ-B II Series",
+      "source": "https://www.biobase.com/product/pressure-steriliser-autoclave-steam-sterilization-medical",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231532134994.jpg",
+        "file": "public/images/products/product-1034.jpg"
+      }
+    },
+    {
+      "id": "product-1035",
+      "name": "BIOBASE Vertical Sterilization Autoclave BKQ-Z I Series",
+      "source": "https://www.biobase.com/product/biobase-30l-50l-75l-100l-steam-sterilizer-sterilizers-autoclaves-sterilization-machine-sterile-equipment-for-hospital",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231447240482.jpg",
+        "file": "public/images/products/product-1035.jpg"
+      }
+    },
+    {
+      "id": "product-1036",
+      "name": "BIOBASE Biosafety Autoclave BKQ-B BL Series",
+      "source": "https://www.biobase.com/product/biosafety-autoclave",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301121503633.jpg",
+        "file": "public/images/products/product-1036.jpg"
+      }
+    },
+    {
+      "id": "product-1037",
+      "name": "BIOBASE Vertical Pressure Autoclave BKQ-B50L / BKQ-B75L",
+      "source": "https://www.biobase.com/product/bkq-b50l-bkq-b75l-vertical-pressure-autoclave-50l-75l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512051654221096.jpg",
+        "file": "public/images/products/product-1037.jpg"
+      }
+    },
+    {
+      "id": "product-1038",
+      "name": "BIOBASE Vertical Autoclave BKQ-B I Series",
+      "source": "https://www.biobase.com/product/vertical-autoclave-bkq-b50i-bkq-b75i-bkq-b100i-bkq-b120i",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231453019238.jpg",
+        "file": "public/images/products/product-1038.jpg"
+      }
+    },
+    {
+      "id": "product-1039",
+      "name": "BIOBASE Horizontal Cylindrical Pressure Autoclave BKQ-H Series",
+      "source": "https://www.biobase.com/product/horizontal-cylindrical-pressure-autoclave",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403081410269521.jpg",
+        "file": "public/images/products/product-1039.jpg"
+      }
+    },
+    {
+      "id": "product-1040",
+      "name": "BIOBASE Washer Disinfector (Lab Automatic Glassware Washer) BKX-CQ Series",
+      "source": "https://www.biobase.com/product/washer-disinfector-lab-automatic-glassware-washer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512051646347865.jpg",
+        "file": "public/images/products/product-1040.jpg"
+      }
+    },
+    {
+      "id": "product-1041",
+      "name": "BIOBASE Lab Automatic Glassware Washer BK-LW P Series",
+      "source": "https://www.biobase.com/product/washer-disinfectorlab-automatic-glassware-washer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406241149355152.jpg",
+        "file": "public/images/products/product-1041.jpg"
+      }
+    },
+    {
+      "id": "product-1042",
+      "name": "BIOBASE Vertical Pulse Vacuum Autoclave BKQ-B50V / BKQ-B75V / BKQ-B100V",
+      "source": "https://www.biobase.com/product/50l-75l-verticals-sterilzer-machine-autoclave-machine-50lt",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231528568565.jpg",
+        "file": "public/images/products/product-1042.jpg"
+      }
+    },
+    {
+      "id": "product-1043",
+      "name": "BIOBASE Hot Air Sterilizer BJPX-SH Series",
+      "source": "https://www.biobase.com/product/hot-air-sterilizer-bjpx-sh23-bjpx-sh55-bjpx-sh88-bjpx-sh105-bjpx-sh140-bjpx-sh200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509181346458147.jpg",
+        "file": "public/images/products/product-1043.jpg"
+      }
+    },
+    {
+      "id": "product-1044",
+      "name": "BIOBASE Atomizing Disinfection Robot BKS-Y-800",
+      "source": "https://www.biobase.com/product/atomizing-disinfection-robot",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511211702193113.jpg",
+        "file": "public/images/products/product-1044.jpg"
+      }
+    },
+    {
+      "id": "product-1045",
+      "name": "BIOBASE Ozone UV Sterilization Cabinet BJPX-SVO60 / BJPX-SVO80",
+      "source": "https://www.biobase.com/product/ozone-uv-sterilization-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604130934100621.jpg",
+        "file": "public/images/products/product-1045.jpg"
+      }
+    },
+    {
+      "id": "product-1046",
+      "name": "BIOBASE UV Sterilization Cabinet BJPX-SVO200 / BJPX-SV200",
+      "source": "https://www.biobase.com/product/uv-sterilization-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202601071647052385.jpg",
+        "file": "public/images/products/product-1046.jpg"
+      }
+    },
+    {
+      "id": "product-1047",
+      "name": "BIOBASE H₂O₂ Nebulizer Sterilizer BKX-G100",
+      "source": "https://www.biobase.com/product/ho-nebulizer-sterilizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304141132571693.jpg",
+        "file": "public/images/products/product-1047.jpg"
+      }
+    },
+    {
+      "id": "product-1048",
+      "name": "BIOBASE UV Air Sterilizer (Mobile) BK-Y / BKB-Y-800 Series",
+      "source": "https://www.biobase.com/product/uv-air-sterilizermobile",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403041329177671.jpg",
+        "file": "public/images/products/product-1048.jpg"
+      }
+    },
+    {
+      "id": "product-1049",
+      "name": "BIOBASE Large Horizontal Autoclave BKQ-Z450H / BKQ-Z650H",
+      "source": "https://www.biobase.com/product/large-horizontal-autoclave",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304190925525620.jpg",
+        "file": "public/images/products/product-1049.jpg"
+      }
+    },
+    {
+      "id": "product-1050",
+      "name": "BIOBASE Vertical Autoclave BKQ-B J Series",
+      "source": "https://www.biobase.com/product/vertical-autoclave-bkq-b50j-bkq-b75j-bkq-b100j-bkq-b120j",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231408437187.jpg",
+        "file": "public/images/products/product-1050.jpg"
+      }
+    },
+    {
+      "id": "product-1051",
+      "name": "BIOBASE Bed Unit Ozone Sterilizer ZY-Y-CY5G",
+      "source": "https://www.biobase.com/product/bed-unit-ozone-sterilizer-zy-y-cy5g",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311101433201945.jpg",
+        "file": "public/images/products/product-1051.jpg"
+      }
+    },
+    {
+      "id": "product-1052",
+      "name": "BIOBASE Table Top Autoclave Class N BKM-K18N / BKM-K23N",
+      "source": "https://www.biobase.com/product/table-top-autoclave-class-n-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211181708332153.jpg",
+        "file": "public/images/products/product-1052.jpg"
+      }
+    },
+    {
+      "id": "product-1053",
+      "name": "BIOBASE UV Air Sterilizer (Mobile) BKB-G-1600 / ZY-Y-800",
+      "source": "https://www.biobase.com/product/uv-air-sterilizer-floor-standing",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403041319583818.jpg",
+        "file": "public/images/products/product-1053.jpg"
+      }
+    },
+    {
+      "id": "product-1054",
+      "name": "BIOBASE Hydrogen Peroxide Sterilizer ZY-G-GY15",
+      "source": "https://www.biobase.com/product/ho-nebulizer-sterilizer-zy-g-gy15",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202312021119434453.jpg",
+        "file": "public/images/products/product-1054.jpg"
+      }
+    },
+    {
+      "id": "product-1055",
+      "name": "BIOBASE Table Top Autoclave Class B BKMZA / BKMZB",
+      "source": "https://www.biobase.com/product/biobase-16l-18l-23l-dental-medical-autoclave-sterilizer-class-b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301357165461.jpg",
+        "file": "public/images/products/product-1055.jpg"
+      }
+    },
+    {
+      "id": "product-1056",
+      "name": "BIOBASE Table Top Full-automatic Glassware Washer BK-LW60",
+      "source": "https://www.biobase.com/product/table-top-full-automatic-glassware-washer-bk-lw60",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604231607083850.jpg",
+        "file": "public/images/products/product-1056.jpg"
+      }
+    },
+    {
+      "id": "product-1057",
+      "name": "BIOBASE Automatic Animal Cage Washer BKCW-1500 / BKCW-1500Z",
+      "source": "https://www.biobase.com/product/automatic-animal-cage-washer-bkcw-1500-bkcw-1500z",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604130953188804.jpg",
+        "file": "public/images/products/product-1057.jpg"
+      }
+    },
+    {
+      "id": "product-1058",
+      "name": "BIOBASE Automatic Drinking Bottle Washer BK-CW330 / BK-CW330Z",
+      "source": "https://www.biobase.com/product/automatic-drinking-bottle-washer-bk-cw330-bk-cw330z",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604231642297724.jpg",
+        "file": "public/images/products/product-1058.jpg"
+      }
+    },
+    {
+      "id": "product-1059",
+      "name": "BIOBASE Washer Disinfector (Double Door) BK-LW220D / BK-LW320D / BK-LW420D",
+      "source": "https://www.biobase.com/product/medical-automatic-glassware-washerwasher-disinfector",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604231636312059.jpg",
+        "file": "public/images/products/product-1059.jpg"
+      }
+    },
+    {
+      "id": "product-1060",
+      "name": "BIOBASE Washer Disinfector BK-LW120 / BK-LW220 / BK-LW320",
+      "source": "https://www.biobase.com/product/automated-dental-washer-disinfector-dental-medical-glassware-washer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604231626298680.jpg",
+        "file": "public/images/products/product-1060.jpg"
+      }
+    },
+    {
+      "id": "product-1061",
+      "name": "BIOBASE Full-automatic Glassware Washer BK-LW200A",
+      "source": "https://www.biobase.com/product/full-automatic-glassware-washer-bk-lw200a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604231623104355.jpg",
+        "file": "public/images/products/product-1061.jpg"
+      }
+    },
+    {
+      "id": "product-1062",
+      "name": "BIOBASE Table Top Autoclave Class N BKX-T18E / BKX-T23E",
+      "source": "https://www.biobase.com/product/table-top-steam-sterilizer-bkx-t18e-bkx-t23e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604130838536005.jpg",
+        "file": "public/images/products/product-1062.jpg"
+      }
+    },
+    {
+      "id": "product-1063",
+      "name": "BIOBASE Glass Bead Sterilizer GBS300-L / GBS300-H",
+      "source": "https://www.biobase.com/product/biobase-dentist-glass-bead-mini-autoclave-small-sterilizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181149019900.jpg",
+        "file": "public/images/products/product-1063.jpg"
+      }
+    },
+    {
+      "id": "product-1064",
+      "name": "BIOBASE Bed Unit Ozone Sterilizer BKCDW-Y-3G",
+      "source": "https://www.biobase.com/product/bed-unit-ozone-sterilizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202308051135028900.jpg",
+        "file": "public/images/products/product-1064.jpg"
+      }
+    },
+    {
+      "id": "product-1065",
+      "name": "BIOBASE Table Top Class B Autoclave BKM-K18B / BKM-Z18B / BKM-K23B / BKM-Z23B",
+      "source": "https://www.biobase.com/product/18l-24l-45l-60l-80l-table-top-class-b-autoclave-dental",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512031348053758.jpg",
+        "file": "public/images/products/product-1065.jpg"
+      }
+    },
+    {
+      "id": "product-1066",
+      "name": "BIOBASE Intelligent Induction Sterilizer U6",
+      "source": "https://www.biobase.com/product/intelligent-induction-spray-sterilizer-bz-autos1",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202301141537348095.jpg",
+        "file": "public/images/products/product-1066.jpg"
+      }
+    },
+    {
+      "id": "product-1067",
+      "name": "BIOBASE Hand-held UV Disinfection Stick BK-UVC-01Z",
+      "source": "https://www.biobase.com/product/hand-held-uv-disinfection-stick",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205071129509791.jpg",
+        "file": "public/images/products/product-1067.jpg"
+      }
+    },
+    {
+      "id": "product-1068",
+      "name": "BIOBASE Household UV Air Sterilizer BK-Y-300",
+      "source": "https://www.biobase.com/product/household-uv-air-sterilizer-bk-y-300",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511251731160732.jpg",
+        "file": "public/images/products/product-1068.jpg"
+      }
+    },
+    {
+      "id": "product-1069",
+      "name": "BIOBASE Mobile Plasma Air Sterilizer BKB-Y-800-D / BK-Y-1000-D / BKB-G-1600-D",
+      "source": "https://www.biobase.com/product/mobile-plasma-air-sterilizer-bk-y-800-d-bk-y-1000-d",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402261639526809.jpg",
+        "file": "public/images/products/product-1069.jpg"
+      }
+    },
+    {
+      "id": "product-1070",
+      "name": "BIOBASE Plasma Air Sterilizer (Wall Mounted) BKZII-B-800-D / 1000-D / 1300-D",
+      "source": "https://www.biobase.com/product/uv-air-sterilizer-wall-mounted-bkzii-b-1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408201135288038.jpg",
+        "file": "public/images/products/product-1070.jpg"
+      }
+    },
+    {
+      "id": "product-1071",
+      "name": "BIOBASE Ozone Air Sterilizer BKCY-Y-20G / BKCY-B-20G",
+      "source": "https://www.biobase.com/product/ozone-air-sterilizer-bkcy-y-20g-bkcy-b-20g",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304141153577799.jpg",
+        "file": "public/images/products/product-1071.jpg"
+      }
+    },
+    {
+      "id": "product-1072",
+      "name": "BIOBASE UV Air Sterilizer (Wall Mounted) BKZII-B-800 / 1000 / 1200 / BKS-B-600",
+      "source": "https://www.biobase.com/product/uv-air-sterilizer-wall-mounted",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403041123018160.jpg",
+        "file": "public/images/products/product-1072.jpg"
+      }
+    },
+    {
+      "id": "product-1073",
+      "name": "BIOBASE Integrated Autoclave with Shredder BK-PS50",
+      "source": "https://www.biobase.com/product/integrated-autoclave-with-shredder",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503241527475852.jpg",
+        "file": "public/images/products/product-1073.jpg"
+      }
+    },
+    {
+      "id": "product-1074",
+      "name": "BIOBASE Class B Series Autoclave BKM-K18BE / BKM-K23BE",
+      "source": "https://www.biobase.com/product/class-b-small-steam-sterilizers",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503031506333921.jpg",
+        "file": "public/images/products/product-1074.jpg"
+      }
+    },
+    {
+      "id": "product-1075",
+      "name": "BIOBASE Infrared Sterilizer BK-HM35 / BK-HM15",
+      "source": "https://www.biobase.com/product/infrared-sterilizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202410141632593589.jpg",
+        "file": "public/images/products/product-1075.jpg"
+      }
+    },
+    {
+      "id": "product-1076",
+      "name": "BIOBASE Hot Air Sterilizer HAS-T30II / HAS-T70II / HAS-T140II / HAS-T240II",
+      "source": "https://www.biobase.com/product/hot-air-sterilizer-has-t30ii-has-t70ii-has-t140ii-has-t240ii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210101126121915.jpg",
+        "file": "public/images/products/product-1076.jpg"
+      }
+    },
+    {
+      "id": "product-1077",
+      "name": "BIOBASE Hot Air Sterilizer HAS Series HAS-T50I / HAS-T70I / HAS-T105I / HAS-T200I",
+      "source": "https://www.biobase.com/product/hot-air-sterilizer-has-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202206281328416767.jpg",
+        "file": "public/images/products/product-1077.jpg"
+      }
+    },
+    {
+      "id": "product-1078",
+      "name": "BIOBASE Plasma Air Sterilizer (Wall Mounted) BK-B-1000-D",
+      "source": "https://www.biobase.com/product/plasma-air-sterilizerwall-mounted",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205071046030060.jpg",
+        "file": "public/images/products/product-1078.jpg"
+      }
+    },
+    {
+      "id": "product-1079",
+      "name": "BIOBASE UV Air Sterilizer (Floor Standing) BK-G-1200",
+      "source": "https://www.biobase.com/product/uv-air-sterilizerfloor-standing",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205062120350447.jpg",
+        "file": "public/images/products/product-1079.jpg"
+      }
+    },
+    {
+      "id": "product-1080",
+      "name": "BIOBASE Air Sterilizer (Wall Mounted) BK-B-600 / BK-B-800 / BK-B-1000",
+      "source": "https://www.biobase.com/product/air-sterilizerwall-mounted",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205061935000875.jpg",
+        "file": "public/images/products/product-1080.jpg"
+      }
+    },
+    {
+      "id": "product-1081",
+      "name": "BIOBASE Large Steam Autoclave Medical Sterilizing Machine BKQ-D/S Series",
+      "source": "https://www.biobase.com/product/large-steam-autoclave-medical-sterilizing-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181141307910.jpg",
+        "file": "public/images/products/product-1081.jpg"
+      }
+    },
+    {
+      "id": "product-1082",
+      "name": "BIOBASE Portable LED UV Sterilization Bag BK-UVC-01N",
+      "source": "https://www.biobase.com/product/portable-led-uv-sterilization-bag",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205071053517045.jpg",
+        "file": "public/images/products/product-1082.jpg"
+      }
+    },
+    {
+      "id": "product-1083",
+      "name": "BIOBASE Ethylene Oxide (EO) Sterilizer BKEO2C-135 / BKEO2C-225",
+      "source": "https://www.biobase.com/product/135l-225l-eo-sterile-sterilizing-autoclave-sterilizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181147504928.jpg",
+        "file": "public/images/products/product-1083.jpg"
+      }
+    },
+    {
+      "id": "product-1084",
+      "name": "BIOBASE Table Top Dental Sterilizer BKM-Z8BII / BKM-Z12BII",
+      "source": "https://www.biobase.com/product/table-top-dental-sterilizer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204301453315689.jpg",
+        "file": "public/images/products/product-1084.jpg"
+      }
+    }
+  ]
+}

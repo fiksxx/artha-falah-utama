@@ -1,0 +1,1014 @@
+{
+  "source": "https://www.biobase.com/product-list/clinical-analytical-instruments",
+  "scrapedAt": "2026-11-10",
+  "products": [
+    {
+      "id": "product-899",
+      "name": "BIOBASE Clinical Chemistry Reagent Kits",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202112161336011171.jpg",
+        "file": "public/images/products/product-899.jpg"
+      }
+    },
+    {
+      "id": "product-900",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510201601035309.jpg",
+        "file": "public/images/products/product-900.jpg"
+      }
+    },
+    {
+      "id": "product-901",
+      "name": "BIOBASE 5-Part Hematology Analyzer BK-6500",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409091336588730.jpg",
+        "file": "public/images/products/product-901.jpg"
+      }
+    },
+    {
+      "id": "product-902",
+      "name": "BIOBASE 5-Part Hematology Analyzer BK-6310",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510291646311584.jpg",
+        "file": "public/images/products/product-902.jpg"
+      }
+    },
+    {
+      "id": "product-903",
+      "name": "BIOBASE 5-Part Hematology Analyzer BH-HA610",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603281004223272.jpg",
+        "file": "public/images/products/product-903.jpg"
+      }
+    },
+    {
+      "id": "product-904",
+      "name": "BIOBASE Nucleic Acid Extractor BK-HS32",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511061028512704.jpg",
+        "file": "public/images/products/product-904.jpg"
+      }
+    },
+    {
+      "id": "product-905",
+      "name": "BIOBASE Nucleic Acid Extractor System BNP32 / BNP48",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511071639268759.jpg",
+        "file": "public/images/products/product-905.jpg"
+      }
+    },
+    {
+      "id": "product-906",
+      "name": "BIOBASE Semi-auto Chemistry Analyzer BIOBASE-Silver",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610190945225904.jpg",
+        "file": "public/images/products/product-906.jpg"
+      }
+    },
+    {
+      "id": "product-907",
+      "name": "BIOBASE 5-Part Auto Hematology Analyzer BH-HA680",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202611091657133561.jpg",
+        "file": "public/images/products/product-907.jpg"
+      }
+    },
+    {
+      "id": "product-908",
+      "name": "BIOBASE 5-Part Auto Veterinary Hematology Analyzer BH-HA680VET",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202611091703458316.jpg",
+        "file": "public/images/products/product-908.jpg"
+      }
+    },
+    {
+      "id": "product-909",
+      "name": "BIOBASE Automatic Chemiluminescence Immunoassay System BKI2200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202305061738440227.jpg",
+        "file": "public/images/products/product-909.jpg"
+      }
+    },
+    {
+      "id": "product-910",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-280",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510201714420613.jpg",
+        "file": "public/images/products/product-910.jpg"
+      }
+    },
+    {
+      "id": "product-911",
+      "name": "BIOBASE Tissue Fixative",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131041192312.jpg",
+        "file": "public/images/products/product-911.jpg"
+      }
+    },
+    {
+      "id": "product-912",
+      "name": "BIOBASE Flow Cytometer BioCyte Series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602241555064764.jpg",
+        "file": "public/images/products/product-912.jpg"
+      }
+    },
+    {
+      "id": "product-913",
+      "name": "BIOBASE 5-Part Hematology Analyzer Reagent",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605191038299479.jpg",
+        "file": "public/images/products/product-913.jpg"
+      }
+    },
+    {
+      "id": "product-914",
+      "name": "BIOBASE 5-Part Veterinary Hematology Analyzer BK-6310VET",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403271004391915.jpg",
+        "file": "public/images/products/product-914.jpg"
+      }
+    },
+    {
+      "id": "product-915",
+      "name": "BIOBASE Wright-Giemsa Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131343507829.jpg",
+        "file": "public/images/products/product-915.jpg"
+      }
+    },
+    {
+      "id": "product-917",
+      "name": "BIOBASE Crystal Violet Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131341023210.jpg",
+        "file": "public/images/products/product-917.jpg"
+      }
+    },
+    {
+      "id": "product-918",
+      "name": "BIOBASE Alcian Blue-Periodic Acid Schiff (AB-PAS) Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131339586671.jpg",
+        "file": "public/images/products/product-918.jpg"
+      }
+    },
+    {
+      "id": "product-919",
+      "name": "BIOBASE Papanicolaou Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131338371625.jpg",
+        "file": "public/images/products/product-919.jpg"
+      }
+    },
+    {
+      "id": "product-920",
+      "name": "BIOBASE Elastic Fiber Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131336570711.jpg",
+        "file": "public/images/products/product-920.jpg"
+      }
+    },
+    {
+      "id": "product-921",
+      "name": "BIOBASE Masson's Trichrome Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131331317416.jpg",
+        "file": "public/images/products/product-921.jpg"
+      }
+    },
+    {
+      "id": "product-922",
+      "name": "BIOBASE Hematoxylin-Eosin (HE) Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131330196030.jpg",
+        "file": "public/images/products/product-922.jpg"
+      }
+    },
+    {
+      "id": "product-923",
+      "name": "BIOBASE Sirius Red Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131329089685.jpg",
+        "file": "public/images/products/product-923.jpg"
+      }
+    },
+    {
+      "id": "product-924",
+      "name": "BIOBASE Bluing Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131327384471.jpg",
+        "file": "public/images/products/product-924.jpg"
+      }
+    },
+    {
+      "id": "product-925",
+      "name": "BIOBASE Differentiation Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131326008602.jpg",
+        "file": "public/images/products/product-925.jpg"
+      }
+    },
+    {
+      "id": "product-926",
+      "name": "BIOBASE Hematoxylin Staining Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131324193748.jpg",
+        "file": "public/images/products/product-926.jpg"
+      }
+    },
+    {
+      "id": "product-927",
+      "name": "BIOBASE Cryo-Embedding Medium",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131321314162.jpg",
+        "file": "public/images/products/product-927.jpg"
+      }
+    },
+    {
+      "id": "product-928",
+      "name": "BIOBASE Dewaxing Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131319578115.jpg",
+        "file": "public/images/products/product-928.jpg"
+      }
+    },
+    {
+      "id": "product-929",
+      "name": "BIOBASE Decalcifying Solution",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610131317032120.jpg",
+        "file": "public/images/products/product-929.jpg"
+      }
+    },
+    {
+      "id": "product-930",
+      "name": "BIOBASE 3-Part Hematology Analyzer BH-HA310",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609011634345198.jpg",
+        "file": "public/images/products/product-930.jpg"
+      }
+    },
+    {
+      "id": "product-931",
+      "name": "BIOBASE 5-Part Veterinary Hematology Analyzer BH-HA610VET",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605191116220319.jpg",
+        "file": "public/images/products/product-931.jpg"
+      }
+    },
+    {
+      "id": "product-932",
+      "name": "BIOBASE Veterinary Hematology Analyzer BH-HA310VET",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609011636325480.jpg",
+        "file": "public/images/products/product-932.jpg"
+      }
+    },
+    {
+      "id": "product-933",
+      "name": "BIOBASE PCR Master Mix (Fluorescent Probe Method)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609201409253820.jpg",
+        "file": "public/images/products/product-933.jpg"
+      }
+    },
+    {
+      "id": "product-934",
+      "name": "BIOBASE ELISA Microplate Reader BK-EL10 Series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510281728008201.jpg",
+        "file": "public/images/products/product-934.jpg"
+      }
+    },
+    {
+      "id": "product-935",
+      "name": "BIOBASE Auto ESR Analyzer BK-ESR20E",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609071354258456.jpg",
+        "file": "public/images/products/product-935.jpg"
+      }
+    },
+    {
+      "id": "product-936",
+      "name": "BIOBASE Microplate Shaker BK-VX1800",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311030951174691.jpg",
+        "file": "public/images/products/product-936.jpg"
+      }
+    },
+    {
+      "id": "product-937",
+      "name": "BIOBASE Auto ELISA Processor BIOBASE8001",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412061435381446.jpg",
+        "file": "public/images/products/product-937.jpg"
+      }
+    },
+    {
+      "id": "product-938",
+      "name": "BIOBASE Fluorescence Immunoassay Analyzer BKP2000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510251556324954.jpg",
+        "file": "public/images/products/product-938.jpg"
+      }
+    },
+    {
+      "id": "product-939",
+      "name": "BIOBASE Urine Analyzer BH-NY01",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511201517358084.jpg",
+        "file": "public/images/products/product-939.jpg"
+      }
+    },
+    {
+      "id": "product-940",
+      "name": "BIOBASE Automatic Nucleic Acid Extractor BK-AutoHS96",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202404221024586740.jpg",
+        "file": "public/images/products/product-940.jpg"
+      }
+    },
+    {
+      "id": "product-941",
+      "name": "BIOBASE Nucleic Acid Extractor BK-HS96",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511071646389369.jpg",
+        "file": "public/images/products/product-941.jpg"
+      }
+    },
+    {
+      "id": "product-942",
+      "name": "BIOBASE Electrolyte Analyzer BKE Series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405201158391150.jpg",
+        "file": "public/images/products/product-942.jpg"
+      }
+    },
+    {
+      "id": "product-943",
+      "name": "BIOBASE Reagent for Electrolyte Analyzer (ISE)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208121028567592.jpg",
+        "file": "public/images/products/product-943.jpg"
+      }
+    },
+    {
+      "id": "product-944",
+      "name": "BIOBASE 3-Part Hematology Analyzer Reagent",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507161115238107.jpg",
+        "file": "public/images/products/product-944.jpg"
+      }
+    },
+    {
+      "id": "product-945",
+      "name": "BIOBASE Veterinary Fluorescence Immunoassay Analyzer BKP1000VET / BKP2000VET",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411111532412958.jpg",
+        "file": "public/images/products/product-945.jpg"
+      }
+    },
+    {
+      "id": "product-946",
+      "name": "BIOBASE Real-time PCR System LEIA-X4 / LEIA-X6",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605050914010515.jpg",
+        "file": "public/images/products/product-946.jpg"
+      }
+    },
+    {
+      "id": "product-947",
+      "name": "BIOBASE Automated Blood Culture System BK-BC Series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202601091645333042.jpg",
+        "file": "public/images/products/product-947.jpg"
+      }
+    },
+    {
+      "id": "product-948",
+      "name": "BIOBASE Automatic Urine Analyzer BH-QNY01 / BH-QNY02",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507261323585685.jpg",
+        "file": "public/images/products/product-948.jpg"
+      }
+    },
+    {
+      "id": "product-949",
+      "name": "BIOBASE Blood Gas and Chemistry Analyzer PT2000 Pro / PT2000 X5 Pro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061506579717.jpg",
+        "file": "public/images/products/product-949.jpg"
+      }
+    },
+    {
+      "id": "product-950",
+      "name": "BIOBASE Portable Blood Gas and Chemistry Analyzer GA1200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061453432286.jpg",
+        "file": "public/images/products/product-950.jpg"
+      }
+    },
+    {
+      "id": "product-951",
+      "name": "BIOBASE Blood Gas Analyzer PT1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061501202623.jpg",
+        "file": "public/images/products/product-951.jpg"
+      }
+    },
+    {
+      "id": "product-952",
+      "name": "BIOBASE CoaguVet System CL1000Vet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061445280303.jpg",
+        "file": "public/images/products/product-952.jpg"
+      }
+    },
+    {
+      "id": "product-953",
+      "name": "BIOBASE Automated Glycohemoglobin Analyzer AH-600",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061317038173.jpg",
+        "file": "public/images/products/product-953.jpg"
+      }
+    },
+    {
+      "id": "product-954",
+      "name": "BIOBASE Automated Glycohemoglobin Analyzer AH-600Pro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606061347520900.jpg",
+        "file": "public/images/products/product-954.jpg"
+      }
+    },
+    {
+      "id": "product-955",
+      "name": "BIOBASE Auto ELISA Processor BIOBASE2000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408211401191564.jpg",
+        "file": "public/images/products/product-955.jpg"
+      }
+    },
+    {
+      "id": "product-956",
+      "name": "BIOBASE Auto ELISA Processor BIOBASE1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408211443457613.jpg",
+        "file": "public/images/products/product-956.jpg"
+      }
+    },
+    {
+      "id": "product-957",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-600",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510201741160358.jpg",
+        "file": "public/images/products/product-957.jpg"
+      }
+    },
+    {
+      "id": "product-958",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-400",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510181519403671.jpg",
+        "file": "public/images/products/product-958.jpg"
+      }
+    },
+    {
+      "id": "product-959",
+      "name": "BIOBASE Auto Nucleic Acid Extraction System BNP96",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202203171627081962.jpg",
+        "file": "public/images/products/product-959.jpg"
+      }
+    },
+    {
+      "id": "product-960",
+      "name": "BIOBASE Automated Sample Processing System BK-PR32 / BK-PR48",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202409031730062286.jpg",
+        "file": "public/images/products/product-960.jpg"
+      }
+    },
+    {
+      "id": "product-961",
+      "name": "BIOBASE Auto ELISA Processor BIOBASE2001",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202307061618550464.jpg",
+        "file": "public/images/products/product-961.jpg"
+      }
+    },
+    {
+      "id": "product-962",
+      "name": "BIOBASE Auto ELISA Processor BIOBASE4001",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209061556249482.jpg",
+        "file": "public/images/products/product-962.jpg"
+      }
+    },
+    {
+      "id": "product-963",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Spin Column Method)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605191314530541.jpg",
+        "file": "public/images/products/product-963.jpg"
+      }
+    },
+    {
+      "id": "product-964",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Plasma Free Nucleic Acids",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605191154581274.jpg",
+        "file": "public/images/products/product-964.jpg"
+      }
+    },
+    {
+      "id": "product-965",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) FFPE DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605191147031294.jpg",
+        "file": "public/images/products/product-965.jpg"
+      }
+    },
+    {
+      "id": "product-966",
+      "name": "BIOBASE Automatic Chemiluminescence Immunoassay System BKI5800",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605191058291023.jpg",
+        "file": "public/images/products/product-966.jpg"
+      }
+    },
+    {
+      "id": "product-967",
+      "name": "BIOBASE Flow Cytometer FlowCyte B7H / FlowCyte B7",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512101721475622.jpg",
+        "file": "public/images/products/product-967.jpg"
+      }
+    },
+    {
+      "id": "product-968",
+      "name": "BIOBASE ELISA Microplate Washer BK-9622 / BK-9613",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510271438155855.jpg",
+        "file": "public/images/products/product-968.jpg"
+      }
+    },
+    {
+      "id": "product-969",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-310",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405211653007814.jpg",
+        "file": "public/images/products/product-969.jpg"
+      }
+    },
+    {
+      "id": "product-970",
+      "name": "BIOBASE Blood Coagulation Analyzer BK-CA02 / BK-CA04",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604181518405430.jpg",
+        "file": "public/images/products/product-970.jpg"
+      }
+    },
+    {
+      "id": "product-971",
+      "name": "BIOBASE Fluorescence Immunoassay Analyzer BKP1000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510251549312685.jpg",
+        "file": "public/images/products/product-971.jpg"
+      }
+    },
+    {
+      "id": "product-972",
+      "name": "BIOBASE Semi-auto Chemistry Analyzer BIOBASE-Claire",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405111131188131.jpg",
+        "file": "public/images/products/product-972.jpg"
+      }
+    },
+    {
+      "id": "product-973",
+      "name": "BIOBASE Urine Analyzer BH-NY01S",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406221000187035.jpg",
+        "file": "public/images/products/product-973.jpg"
+      }
+    },
+    {
+      "id": "product-974",
+      "name": "BIOBASE Auto ELISA Processor BIOBASE1001",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403270827163405.jpg",
+        "file": "public/images/products/product-974.jpg"
+      }
+    },
+    {
+      "id": "product-975",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-410",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405211657478033.jpg",
+        "file": "public/images/products/product-975.jpg"
+      }
+    },
+    {
+      "id": "product-976",
+      "name": "BIOBASE Monkeypox Virus (MPV) Nucleic Acid Detection Kit",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207121401577004.jpg",
+        "file": "public/images/products/product-976.jpg"
+      }
+    },
+    {
+      "id": "product-977",
+      "name": "BIOBASE Auto ESR Analyzer BK-ESR20pro / BK-ESR40pro",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605050907188517.jpg",
+        "file": "public/images/products/product-977.jpg"
+      }
+    },
+    {
+      "id": "product-978",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Animal Tissue DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211212130084876.jpg",
+        "file": "public/images/products/product-978.jpg"
+      }
+    },
+    {
+      "id": "product-979",
+      "name": "BIOBASE Automated Sample Processing System BK-PR96",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506241740197256.jpg",
+        "file": "public/images/products/product-979.jpg"
+      }
+    },
+    {
+      "id": "product-980",
+      "name": "BIOBASE Fluorescence Immunoassay (FIA) Reagent",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506211342134923.jpg",
+        "file": "public/images/products/product-980.jpg"
+      }
+    },
+    {
+      "id": "product-981",
+      "name": "BIOBASE Automatic Chemiluminescence Immunoassay System BKI1100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301338507006.jpg",
+        "file": "public/images/products/product-981.jpg"
+      }
+    },
+    {
+      "id": "product-982",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-2000",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403191351279097.jpg",
+        "file": "public/images/products/product-982.jpg"
+      }
+    },
+    {
+      "id": "product-983",
+      "name": "BIOBASE Automatic Chemistry Analyzer BK-1200",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510201743516843.jpg",
+        "file": "public/images/products/product-983.jpg"
+      }
+    },
+    {
+      "id": "product-984",
+      "name": "BIOBASE Blood Culture Bottle",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604101656511202.jpg",
+        "file": "public/images/products/product-984.jpg"
+      }
+    },
+    {
+      "id": "product-985",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Bacterial Genomic DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211212135024074.jpg",
+        "file": "public/images/products/product-985.jpg"
+      }
+    },
+    {
+      "id": "product-986",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Fungal Genomic DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211212133374417.jpg",
+        "file": "public/images/products/product-986.jpg"
+      }
+    },
+    {
+      "id": "product-987",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Plant Genomic DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211212131417563.jpg",
+        "file": "public/images/products/product-987.jpg"
+      }
+    },
+    {
+      "id": "product-988",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads Method)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511101655466648.jpg",
+        "file": "public/images/products/product-988.jpg"
+      }
+    },
+    {
+      "id": "product-989",
+      "name": "BIOBASE Automatic Chemistry & Immunoassay Analyzer MT8600",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202601050849140783.jpg",
+        "file": "public/images/products/product-989.jpg"
+      }
+    },
+    {
+      "id": "product-990",
+      "name": "BIOBASE Portable Veterinary Fluorescence Immunoassay Analyzer BKP500VET",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512221141100482.jpg",
+        "file": "public/images/products/product-990.jpg"
+      }
+    },
+    {
+      "id": "product-991",
+      "name": "BIOBASE Portable Fluorescence Immunoassay Analyzer BKP500",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202512221134328471.jpg",
+        "file": "public/images/products/product-991.jpg"
+      }
+    },
+    {
+      "id": "product-992",
+      "name": "BIOBASE Automatic Capping Machine BK-AC10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506271626463523.jpg",
+        "file": "public/images/products/product-992.jpg"
+      }
+    },
+    {
+      "id": "product-993",
+      "name": "BIOBASE Rapid Test Kit (Colloidal Gold) Series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506301700551505.jpg",
+        "file": "public/images/products/product-993.jpg"
+      }
+    },
+    {
+      "id": "product-994",
+      "name": "BIOBASE Novel Coronavirus (2019-nCoV) Nucleic Acid Detection Kit",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208301652199639.jpg",
+        "file": "public/images/products/product-994.jpg"
+      }
+    },
+    {
+      "id": "product-995",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Plasmid DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211212136317212.jpg",
+        "file": "public/images/products/product-995.jpg"
+      }
+    },
+    {
+      "id": "product-996",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Blood Spot Sample",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211211720185438.jpg",
+        "file": "public/images/products/product-996.jpg"
+      }
+    },
+    {
+      "id": "product-997",
+      "name": "BIOBASE Nucleic Acid Extraction Kit (Magnetic Beads) Blood Genomic DNA",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211211718525309.jpg",
+        "file": "public/images/products/product-997.jpg"
+      }
+    },
+    {
+      "id": "product-998",
+      "name": "BIOBASE Fibrinogen (FIB) Assay Kit",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208121043013360.jpg",
+        "file": "public/images/products/product-998.jpg"
+      }
+    },
+    {
+      "id": "product-999",
+      "name": "BIOBASE Activated Partial Thromboplastin Time (APTT) Assay Kit",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208121035350026.jpg",
+        "file": "public/images/products/product-999.jpg"
+      }
+    },
+    {
+      "id": "product-1000",
+      "name": "BIOBASE Thrombin Time (TT) Assay Kit",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208121040578391.jpg",
+        "file": "public/images/products/product-1000.jpg"
+      }
+    },
+    {
+      "id": "product-1001",
+      "name": "BIOBASE Prothrombin Time (PT) Assay Kit",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202208121038596194.jpg",
+        "file": "public/images/products/product-1001.jpg"
+      }
+    },
+    {
+      "id": "product-1002",
+      "name": "BIOBASE Microplate Shaker BK-TS100",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202501101636227551.jpg",
+        "file": "public/images/products/product-1002.jpg"
+      }
+    },
+    {
+      "id": "product-1003",
+      "name": "BIOBASE Thermo Microplate Shaker BK-MS200 / BK-MS300",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510251541283723.jpg",
+        "file": "public/images/products/product-1003.jpg"
+      }
+    },
+    {
+      "id": "product-1004",
+      "name": "BIOBASE ELISA Microplate Reader BK-EL10E",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202503311417277707.jpg",
+        "file": "public/images/products/product-1004.jpg"
+      }
+    },
+    {
+      "id": "product-1005",
+      "name": "BIOBASE High-throughput Nucleic Acid Detection Workstation",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202306061453176836.jpg",
+        "file": "public/images/products/product-1005.jpg"
+      }
+    },
+    {
+      "id": "product-1006",
+      "name": "BIOBASE Tetrahydrocannabinolic Acid (THC) Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251543239675.jpg",
+        "file": "public/images/products/product-1006.jpg"
+      }
+    },
+    {
+      "id": "product-1007",
+      "name": "BIOBASE Morphine Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251542228788.jpg",
+        "file": "public/images/products/product-1007.jpg"
+      }
+    },
+    {
+      "id": "product-1008",
+      "name": "BIOBASE Ketamine Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251540474382.jpg",
+        "file": "public/images/products/product-1008.jpg"
+      }
+    },
+    {
+      "id": "product-1009",
+      "name": "BIOBASE Cocaine Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251537574953.jpg",
+        "file": "public/images/products/product-1009.jpg"
+      }
+    },
+    {
+      "id": "product-1010",
+      "name": "BIOBASE MDMA Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251535515385.jpg",
+        "file": "public/images/products/product-1010.jpg"
+      }
+    },
+    {
+      "id": "product-1011",
+      "name": "BIOBASE Buprenorphine Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251535294320.jpg",
+        "file": "public/images/products/product-1011.jpg"
+      }
+    },
+    {
+      "id": "product-1012",
+      "name": "BIOBASE Benzodiazepine Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251110488525.jpg",
+        "file": "public/images/products/product-1012.jpg"
+      }
+    },
+    {
+      "id": "product-1013",
+      "name": "BIOBASE Amphetamine Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251109056971.jpg",
+        "file": "public/images/products/product-1013.jpg"
+      }
+    },
+    {
+      "id": "product-1014",
+      "name": "BIOBASE 6-Monoacetylmorphine (6-MAM) Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304251107141373.jpg",
+        "file": "public/images/products/product-1014.jpg"
+      }
+    },
+    {
+      "id": "product-1015",
+      "name": "BIOBASE Beta-HCG Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231439323537.jpg",
+        "file": "public/images/products/product-1015.jpg"
+      }
+    },
+    {
+      "id": "product-1016",
+      "name": "BIOBASE Follicle-Stimulating Hormone (FSH) Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231433404832.jpg",
+        "file": "public/images/products/product-1016.jpg"
+      }
+    },
+    {
+      "id": "product-1017",
+      "name": "BIOBASE Luteinizing Hormone (LH) Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231429064089.jpg",
+        "file": "public/images/products/product-1017.jpg"
+      }
+    },
+    {
+      "id": "product-1018",
+      "name": "BIOBASE Typhoid Rapid Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231417486039.jpg",
+        "file": "public/images/products/product-1018.jpg"
+      }
+    },
+    {
+      "id": "product-1019",
+      "name": "BIOBASE Malaria P.f/P.v Rapid Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231417026981.jpg",
+        "file": "public/images/products/product-1019.jpg"
+      }
+    },
+    {
+      "id": "product-1020",
+      "name": "BIOBASE Helicobacter Pylori Antibody Rapid Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231414330465.jpg",
+        "file": "public/images/products/product-1020.jpg"
+      }
+    },
+    {
+      "id": "product-1021",
+      "name": "BIOBASE Dengue Rapid Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231413369215.jpg",
+        "file": "public/images/products/product-1021.jpg"
+      }
+    },
+    {
+      "id": "product-1022",
+      "name": "BIOBASE Influenza A/B Combined Detection Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231412350203.jpg",
+        "file": "public/images/products/product-1022.jpg"
+      }
+    },
+    {
+      "id": "product-1023",
+      "name": "BIOBASE Chikungunya IgG/IgM Combo Rapid Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202304231410086033.jpg",
+        "file": "public/images/products/product-1023.jpg"
+      }
+    },
+    {
+      "id": "product-1026",
+      "name": "BIOBASE Viral Nucleic Acid Extraction Kit I–V",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110251728166358.jpg",
+        "file": "public/images/products/product-1026.jpg"
+      }
+    },
+    {
+      "id": "product-1027",
+      "name": "BIOBASE SARS-CoV-2 Antigen Test Kit (Colloidal Gold)",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202203111011366667.jpg",
+        "file": "public/images/products/product-1027.jpg"
+      }
+    }
+  ]
+}

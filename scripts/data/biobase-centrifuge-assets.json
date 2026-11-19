@@ -1,0 +1,733 @@
+{
+  "source": "https://www.biobase.com/product-list/centrifuge",
+  "scrapedAt": "2026-11-10",
+  "skippedDuplicates": [
+    {
+      "source": "https://www.biobase.com/product/laboratory-table-top-18500rpm-21000rpm-high-speed-centrifuge",
+      "models": "BKC-TH18II / BKC-TH21",
+      "duplicateOf": "product-1220"
+    }
+  ],
+  "products": [
+    {
+      "id": "product-1165",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH16RD",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th16rhd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082048084997.jpg",
+        "file": "public/images/products/product-1165.jpg"
+      }
+    },
+    {
+      "id": "product-1166",
+      "name": "BIOBASE Table Top Low Speed Large Capacity Centrifuge BKC-TL5C",
+      "source": "https://www.biobase.com/product/table-top-low-speed-large-capacity-centrifuge-bkc-tl5c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231435530935.jpg",
+        "file": "public/images/products/product-1166.jpg"
+      }
+    },
+    {
+      "id": "product-1167",
+      "name": "BIOBASE Blood Bag Centrifuge BKC-VL8RD-I",
+      "source": "https://www.biobase.com/product/blood-bag-centrifuge-bkc-vl8rd-i",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231522148123.jpg",
+        "file": "public/images/products/product-1167.jpg"
+      }
+    },
+    {
+      "id": "product-1168",
+      "name": "BIOBASE Cytology Centrifuge BKC-TL4Cyto-I",
+      "source": "https://www.biobase.com/product/cytology-centrifuge-bkc-tl4cyto-i",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202302031729283675.jpg",
+        "file": "public/images/products/product-1168.jpg"
+      }
+    },
+    {
+      "id": "product-1169",
+      "name": "BIOBASE Single Speed Mini Centrifuge Mini-5 / Mini-7 / Mini-12",
+      "source": "https://www.biobase.com/product/mini-12-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202509150910149836.jpg",
+        "file": "public/images/products/product-1169.jpg"
+      }
+    },
+    {
+      "id": "product-1170",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4CII (CGF/PRF)",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl4cii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202302141632436820.jpg",
+        "file": "public/images/products/product-1170.jpg"
+      }
+    },
+    {
+      "id": "product-1171",
+      "name": "BIOBASE Immune Blood Centrifuge BKC-TB4G",
+      "source": "https://www.biobase.com/product/immune-blood-centrifuge-bkc-tb4g",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209061548539507.jpg",
+        "file": "public/images/products/product-1171.jpg"
+      }
+    },
+    {
+      "id": "product-1172",
+      "name": "BIOBASE Gel Card Centrifuge BKC-TLCT4Y",
+      "source": "https://www.biobase.com/product/gel-card-centrifuge-bkc-tlct4y",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402271438284123.jpg",
+        "file": "public/images/products/product-1172.jpg"
+      }
+    },
+    {
+      "id": "product-1173",
+      "name": "BIOBASE Automatic Uncovering Centrifuge BKC-AU5MT / BKC-AU5BT / BKC-AU5KT",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-au5mtbkc-au5btbkc-au5kt",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508131730116375.jpg",
+        "file": "public/images/products/product-1173.jpg"
+      }
+    },
+    {
+      "id": "product-1174",
+      "name": "BIOBASE Capillary Centrifuge BKC-MH12-B",
+      "source": "https://www.biobase.com/product/capillary-centrifuge-bkc-mh12-b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205242236586215.jpg",
+        "file": "public/images/products/product-1174.jpg"
+      }
+    },
+    {
+      "id": "product-1175",
+      "name": "BIOBASE Multi-rotor Table Top High Speed Refrigerated Centrifuge BKC-TH21RM",
+      "source": "https://www.biobase.com/product/multi-rotor-table-top-high-speed-refrigerated-centrifuge-bkc-th21rm",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205251611254223.jpg",
+        "file": "public/images/products/product-1175.jpg"
+      }
+    },
+    {
+      "id": "product-1176",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH16RE / BKC-TH16RM",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th16re",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508051636548783.jpg",
+        "file": "public/images/products/product-1176.jpg"
+      }
+    },
+    {
+      "id": "product-1177",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-MH20-B",
+      "source": "https://www.biobase.com/product/micro-high-speed-centrifuge-bkc-mh20-b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021550470324.jpg",
+        "file": "public/images/products/product-1177.jpg"
+      }
+    },
+    {
+      "id": "product-1178",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH18I",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th18i",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021540404503.jpg",
+        "file": "public/images/products/product-1178.jpg"
+      }
+    },
+    {
+      "id": "product-1179",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16E",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th16e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021537193859.jpg",
+        "file": "public/images/products/product-1179.jpg"
+      }
+    },
+    {
+      "id": "product-1180",
+      "name": "BIOBASE Low Speed Large Capacity Refrigerated Centrifuge BKC-VL5RML",
+      "source": "https://www.biobase.com/product/low-speed-large-capacity-refrigerated-centrifuge-bkc-vl5rml",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021433121885.jpg",
+        "file": "public/images/products/product-1180.jpg"
+      }
+    },
+    {
+      "id": "product-1181",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL6M",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl6m",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021428304200.jpg",
+        "file": "public/images/products/product-1181.jpg"
+      }
+    },
+    {
+      "id": "product-1182",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL5M",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl5m",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508021415509409.jpg",
+        "file": "public/images/products/product-1182.jpg"
+      }
+    },
+    {
+      "id": "product-1183",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL5E",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl5e",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508011657564328.jpg",
+        "file": "public/images/products/product-1183.jpg"
+      }
+    },
+    {
+      "id": "product-1184",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4MII",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl4mii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508011648356689.jpg",
+        "file": "public/images/products/product-1184.jpg"
+      }
+    },
+    {
+      "id": "product-1185",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4X",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl4x",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508011641483875.jpg",
+        "file": "public/images/products/product-1185.jpg"
+      }
+    },
+    {
+      "id": "product-1186",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4C",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl4c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508011633449708.jpg",
+        "file": "public/images/products/product-1186.jpg"
+      }
+    },
+    {
+      "id": "product-1187",
+      "name": "BIOBASE Mini Centrifuge with Display Mini-5 / Mini-7 / Mini-10 / Mini-12",
+      "source": "https://www.biobase.com/product/mini-centrifuge-mini-5710with-display",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210121432377937.jpg",
+        "file": "public/images/products/product-1187.jpg"
+      }
+    },
+    {
+      "id": "product-1188",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH21RS",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th21rs",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231506076136.jpg",
+        "file": "public/images/products/product-1188.jpg"
+      }
+    },
+    {
+      "id": "product-1189",
+      "name": "BIOBASE High Speed Refrigerated Centrifuge BKC-TH23RII / BKC-TH24R / BKC-TH24RII",
+      "source": "https://www.biobase.com/product/of-high-speed-23000rpm-24000rpm-centrifuge-lab",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508121333461659.jpg",
+        "file": "public/images/products/product-1189.jpg"
+      }
+    },
+    {
+      "id": "product-1190",
+      "name": "BIOBASE Table Top Low Speed Large Capacity Centrifuge BKC-TL6C",
+      "source": "https://www.biobase.com/product/table-top-low-speed-large-capacity-centrifuge-bkc-tl6c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231442100493.jpg",
+        "file": "public/images/products/product-1190.jpg"
+      }
+    },
+    {
+      "id": "product-1191",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH18RC / BKC-TH18RB",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th18rc-bkc-th18rb",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202602251648031763.jpg",
+        "file": "public/images/products/product-1191.jpg"
+      }
+    },
+    {
+      "id": "product-1192",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH16RC-I / BKC-TH16RB",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th16rc-i-bkc-th16rb",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231503190958.jpg",
+        "file": "public/images/products/product-1192.jpg"
+      }
+    },
+    {
+      "id": "product-1193",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL5VI / BKC-TL6III / BKC-TL6IV",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrif-ugebkc-tl5v-bkc-tl5vi-bkc-tl61ii-bkc-tl6lv",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507300837188383.jpg",
+        "file": "public/images/products/product-1193.jpg"
+      }
+    },
+    {
+      "id": "product-1194",
+      "name": "BIOBASE Table Top Dairy Centrifuge BKC-MF5B / BKC-MF5C",
+      "source": "https://www.biobase.com/product/table-top-dairy-centrifugal-centrifuge-machine-for-dairy",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181424004733.jpg",
+        "file": "public/images/products/product-1194.jpg"
+      }
+    },
+    {
+      "id": "product-1195",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4B",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231426104854.jpg",
+        "file": "public/images/products/product-1195.jpg"
+      }
+    },
+    {
+      "id": "product-1196",
+      "name": "BIOBASE Mini Centrifuge Mini-5S / Mini-7S / Mini-10S / Mini-12S",
+      "source": "https://www.biobase.com/product/mini-centrifuge-mini-5s-mini-7s-mini-10s-mini-12s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202309071604085376.jpg",
+        "file": "public/images/products/product-1196.jpg"
+      }
+    },
+    {
+      "id": "product-1197",
+      "name": "BIOBASE Gel Card Centrifuge BKC-TL4G",
+      "source": "https://www.biobase.com/product/gel-card-centrifuge-bkc-tl4g",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231514389144.jpg",
+        "file": "public/images/products/product-1197.jpg"
+      }
+    },
+    {
+      "id": "product-1198",
+      "name": "BIOBASE Blood Bag Centrifuge BKC-VL8RD",
+      "source": "https://www.biobase.com/product/blood-bag-centrifuge-bkc-vl8rd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231520349854.jpg",
+        "file": "public/images/products/product-1198.jpg"
+      }
+    },
+    {
+      "id": "product-1199",
+      "name": "BIOBASE PRP Centrifuge BKC-TL5BI",
+      "source": "https://www.biobase.com/product/prp-centrifuge-bkc-tl5bi",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231518569687.jpg",
+        "file": "public/images/products/product-1199.jpg"
+      }
+    },
+    {
+      "id": "product-1200",
+      "name": "BIOBASE Table Top Low Speed Centrifuge (CGF) BKC-TL4V",
+      "source": "https://www.biobase.com/product/cgf-dental-centrifuge-bkc-tl4v",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231517316432.jpg",
+        "file": "public/images/products/product-1200.jpg"
+      }
+    },
+    {
+      "id": "product-1201",
+      "name": "BIOBASE Immune Blood Centrifuge BKC-TL4Ce",
+      "source": "https://www.biobase.com/product/immune-blood-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231516187911.jpg",
+        "file": "public/images/products/product-1201.jpg"
+      }
+    },
+    {
+      "id": "product-1202",
+      "name": "BIOBASE Automatic Uncovering Centrifuge BKC-AU4A",
+      "source": "https://www.biobase.com/product/automatic-uncovering-centrifuge-bkc-au4a",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231513108709.jpg",
+        "file": "public/images/products/product-1202.jpg"
+      }
+    },
+    {
+      "id": "product-1203",
+      "name": "BIOBASE Hematocrit Centrifuge BKC-TH12Ca",
+      "source": "https://www.biobase.com/product/cytology-centrifuge-bkc-th12ca",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231511531905.jpg",
+        "file": "public/images/products/product-1203.jpg"
+      }
+    },
+    {
+      "id": "product-1204",
+      "name": "BIOBASE Microplate Centrifuge BKC-TL4MP",
+      "source": "https://www.biobase.com/product/microplate-centrifuge-bkc-tl4mp",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231510346562.jpg",
+        "file": "public/images/products/product-1204.jpg"
+      }
+    },
+    {
+      "id": "product-1205",
+      "name": "BIOBASE Microplate Centrifuge BKC-TL3MP",
+      "source": "https://www.biobase.com/product/microplate-centrifuge-bkc-tl3mp",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231509021868.jpg",
+        "file": "public/images/products/product-1205.jpg"
+      }
+    },
+    {
+      "id": "product-1206",
+      "name": "BIOBASE Cytology Centrifuge BKC-TL4Cyto",
+      "source": "https://www.biobase.com/product/cytology-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231507373379.jpg",
+        "file": "public/images/products/product-1206.jpg"
+      }
+    },
+    {
+      "id": "product-1207",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16C",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th16c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231501350191.jpg",
+        "file": "public/images/products/product-1207.jpg"
+      }
+    },
+    {
+      "id": "product-1208",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16MB",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th16mb",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231500046553.jpg",
+        "file": "public/images/products/product-1208.jpg"
+      }
+    },
+    {
+      "id": "product-1209",
+      "name": "BIOBASE Floor Type Low Speed Centrifuge BKC-DL6C",
+      "source": "https://www.biobase.com/product/floor-type-low-speed-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231456478901.jpg",
+        "file": "public/images/products/product-1209.jpg"
+      }
+    },
+    {
+      "id": "product-1210",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16B",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th16b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231457537644.jpg",
+        "file": "public/images/products/product-1210.jpg"
+      }
+    },
+    {
+      "id": "product-1211",
+      "name": "BIOBASE Table Top Low Speed Refrigerated Centrifuge BKC-TL6CR",
+      "source": "https://www.biobase.com/product/table-top-low-speed-refrigerated-centrifuge-bkc-tl6cr",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231454523954.jpg",
+        "file": "public/images/products/product-1211.jpg"
+      }
+    },
+    {
+      "id": "product-1212",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL6B",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl6b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231439242549.jpg",
+        "file": "public/images/products/product-1212.jpg"
+      }
+    },
+    {
+      "id": "product-1213",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL5B",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl5b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605231431296165.jpg",
+        "file": "public/images/products/product-1213.jpg"
+      }
+    },
+    {
+      "id": "product-1214",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4P",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl4p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231406374874.jpg",
+        "file": "public/images/products/product-1214.jpg"
+      }
+    },
+    {
+      "id": "product-1215",
+      "name": "BIOBASE Medical Floor Centrifuge with Refrigeration BKC-BB6 (Customized)",
+      "source": "https://www.biobase.com/product/medical-floor-centrifuge-with-refrigeration-customized",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508141606426188.jpg",
+        "file": "public/images/products/product-1215.jpg"
+      }
+    },
+    {
+      "id": "product-1216",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH18R",
+      "source": "https://www.biobase.com/product/table-top-high-speed-18500rpm-refrigerated-horizontal-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508111735176413.jpg",
+        "file": "public/images/products/product-1216.jpg"
+      }
+    },
+    {
+      "id": "product-1217",
+      "name": "BIOBASE Table Top Low Speed Large Capacity Centrifuge BKC-TL5LII",
+      "source": "https://www.biobase.com/product/table-top-low-speed-large-capacity-centrifuge-bkc-tl5lii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082026453355.jpg",
+        "file": "public/images/products/product-1217.jpg"
+      }
+    },
+    {
+      "id": "product-1218",
+      "name": "BIOBASE Low Speed Large Capacity Refrigerated Centrifuge BKC-TL5RL / BKC-VL6RLII",
+      "source": "https://www.biobase.com/product/low-speed-large-capacity-refrigerated-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604110931469480.jpg",
+        "file": "public/images/products/product-1218.jpg"
+      }
+    },
+    {
+      "id": "product-1219",
+      "name": "BIOBASE High Speed Refrigerated Centrifuge BKC-VH21RL",
+      "source": "https://www.biobase.com/product/biobase-bkc-vh21rl-lab-medical-refrigerated-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508111742412060.jpg",
+        "file": "public/images/products/product-1219.jpg"
+      }
+    },
+    {
+      "id": "product-1220",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH18II / BKC-TH21",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th18ii-bkc-th21",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508091425036006.jpg",
+        "file": "public/images/products/product-1220.jpg"
+      }
+    },
+    {
+      "id": "product-1221",
+      "name": "BIOBASE Low Speed Refrigerated Centrifuge BKC-TL5RIII",
+      "source": "https://www.biobase.com/product/low-speed-refrigerated-centrifugebkc-tl5riii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508091122239109.jpg",
+        "file": "public/images/products/product-1221.jpg"
+      }
+    },
+    {
+      "id": "product-1222",
+      "name": "BIOBASE Table Top Low Speed Refrigerated Centrifuge BKC-TL5RII",
+      "source": "https://www.biobase.com/product/table-top-low-speed-refrig-erated-centrifuge-bkc-tl5rii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508091105585878.jpg",
+        "file": "public/images/products/product-1222.jpg"
+      }
+    },
+    {
+      "id": "product-1223",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH21RHD",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th21rhd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082124588414.jpg",
+        "file": "public/images/products/product-1223.jpg"
+      }
+    },
+    {
+      "id": "product-1224",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH20RHD",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th20rhd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082113045941.jpg",
+        "file": "public/images/products/product-1224.jpg"
+      }
+    },
+    {
+      "id": "product-1225",
+      "name": "BIOBASE Table Top High Speed Refrigerated Centrifuge BKC-TH18RHD",
+      "source": "https://www.biobase.com/product/table-top-high-speed-refrigerated-centrifuge-bkc-th18rhd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082101132591.jpg",
+        "file": "public/images/products/product-1225.jpg"
+      }
+    },
+    {
+      "id": "product-1226",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16D",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge-bkc-th16d",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082043373678.jpg",
+        "file": "public/images/products/product-1226.jpg"
+      }
+    },
+    {
+      "id": "product-1227",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16II",
+      "source": "https://www.biobase.com/product/table-top-high-speed-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508082039286234.jpg",
+        "file": "public/images/products/product-1227.jpg"
+      }
+    },
+    {
+      "id": "product-1228",
+      "name": "BIOBASE Table Top Low Speed Refrigerated Centrifuge BKC-TL6RD",
+      "source": "https://www.biobase.com/product/table-top-low-speed-refrigerated-centrifuge-bkc-tl6rd",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508081636571694.jpg",
+        "file": "public/images/products/product-1228.jpg"
+      }
+    },
+    {
+      "id": "product-1229",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL4IV / BKC-TL5VII",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifi-uge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204201458028943.jpg",
+        "file": "public/images/products/product-1229.jpg"
+      }
+    },
+    {
+      "id": "product-1230",
+      "name": "BIOBASE Low Speed Centrifuge Economical Type (Seri LC)",
+      "source": "https://www.biobase.com/product/economical-type-4000rpm-5000rpm-low-speed-centrifuge-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181504114288.jpg",
+        "file": "public/images/products/product-1230.jpg"
+      }
+    },
+    {
+      "id": "product-1231",
+      "name": "BIOBASE Small Crude Oil Centrifuge BKC-OIL5B",
+      "source": "https://www.biobase.com/product/biobase-bkc-oil5b-small-crude-oil-centrifuge-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511141704180782.png",
+        "file": "public/images/products/product-1231.jpg"
+      }
+    },
+    {
+      "id": "product-1232",
+      "name": "BIOBASE Table Top Low Speed Centrifuge BKC-TL5P",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-bkc-tl5p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231400330364.jpg",
+        "file": "public/images/products/product-1232.jpg"
+      }
+    },
+    {
+      "id": "product-1233",
+      "name": "BIOBASE Table Top Low Speed Centrifuge JW-2002",
+      "source": "https://www.biobase.com/product/table-top-low-speed-centrifuge-jw-2002",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507300837188383.jpg",
+        "file": "public/images/products/product-1233.jpg"
+      }
+    },
+    {
+      "id": "product-1234",
+      "name": "BIOBASE Vacuum Concentrator BKC-SD25",
+      "source": "https://www.biobase.com/product/vacuum-concentrator-sd-25",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407111708381505.jpg",
+        "file": "public/images/products/product-1234.jpg"
+      }
+    },
+    {
+      "id": "product-1235",
+      "name": "BIOBASE PRP Centrifuge BKC-PRP6",
+      "source": "https://www.biobase.com/product/prp-centrifuge-bkc-prp6",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405221652107028.jpg",
+        "file": "public/images/products/product-1235.jpg"
+      }
+    },
+    {
+      "id": "product-1236",
+      "name": "BIOBASE Blood Bag Bank Centrifuge BKC-BB6 / BKC-BB6A / BKC-BB7",
+      "source": "https://www.biobase.com/product/bkc-bb7-blood-bag-bank-table-type-centrifuge-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202312141000040155.jpg",
+        "file": "public/images/products/product-1236.jpg"
+      }
+    },
+    {
+      "id": "product-1237",
+      "name": "BIOBASE Blood Bag Bank Centrifuge BKC-BB8",
+      "source": "https://www.biobase.com/product/blood-bag-bank-table-type-centrifuge-machinebkc-bb8",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202402171033500531.jpg",
+        "file": "public/images/products/product-1237.jpg"
+      }
+    },
+    {
+      "id": "product-1238",
+      "name": "BIOBASE Gel Card Centrifuge BKC-GC12 / BKC-GC24",
+      "source": "https://www.biobase.com/product/gel-card-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204241650219633.jpg",
+        "file": "public/images/products/product-1238.jpg"
+      }
+    },
+    {
+      "id": "product-1239",
+      "name": "BIOBASE High Speed Refrigerated Centrifuge BKC-VH20RII",
+      "source": "https://www.biobase.com/product/high-speed-refrigerated-centrifuge-bkc-vh20rii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204221505318536.jpg",
+        "file": "public/images/products/product-1239.jpg"
+      }
+    },
+    {
+      "id": "product-1240",
+      "name": "BIOBASE Mini High Speed Centrifuge D2012 plus",
+      "source": "https://www.biobase.com/product/mini-high-speed-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204121503523401.jpg",
+        "file": "public/images/products/product-1240.jpg"
+      }
+    },
+    {
+      "id": "product-1241",
+      "name": "BIOBASE PRP Centrifuge DM0412P",
+      "source": "https://www.biobase.com/product/prp-centrifuge-dm0412p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209131701152950.jpg",
+        "file": "public/images/products/product-1241.jpg"
+      }
+    },
+    {
+      "id": "product-1242",
+      "name": "BIOBASE Blood Centrifuge BKC-TL4BII",
+      "source": "https://www.biobase.com/product/blood-centrifuge-bkc-tl4bii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202206161637245577.jpg",
+        "file": "public/images/products/product-1242.jpg"
+      }
+    },
+    {
+      "id": "product-1243",
+      "name": "BIOBASE Table Top High Speed Centrifuge BKC-TH16 / BKC-TH18",
+      "source": "https://www.biobase.com/product/biobase-bkc-th16-bkc-th18-table-top-high-speed-centrfuge-machine",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204211657387059.jpg",
+        "file": "public/images/products/product-1243.jpg"
+      }
+    },
+    {
+      "id": "product-1244",
+      "name": "BIOBASE Microplate Centrifuge BKC-MPC2800",
+      "source": "https://www.biobase.com/product/microplate-centrifuge",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202203301350067744.jpg",
+        "file": "public/images/products/product-1244.jpg"
+      }
+    }
+  ]
+}

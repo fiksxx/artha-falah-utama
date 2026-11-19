@@ -1,0 +1,169 @@
+{
+  "source": "https://www.biobase.com/product-list/pharmacy-instruments",
+  "scrapedAt": "2026-11-11",
+  "skippedDuplicates": [],
+  "products": [
+    {
+      "id": "product-1560",
+      "name": "BIOBASE Melting Point Tester MPTD-1",
+      "source": "https://www.biobase.com/product/melting-point-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221744252492.jpg",
+        "file": "public/images/products/product-1560.jpg"
+      }
+    },
+    {
+      "id": "product-1561",
+      "name": "BIOBASE Laboratory Test Sieve Shaker BK-TS200 / BK-TS200X / BK-TS300",
+      "source": "https://www.biobase.com/product/laboratory-test-sieve-bk-ts200x",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202607021631402498.jpg",
+        "file": "public/images/products/product-1561.jpg"
+      }
+    },
+    {
+      "id": "product-1562",
+      "name": "BIOBASE Gel Strength Test System GGST-2 / GGST-3",
+      "source": "https://www.biobase.com/product/gel-strength-test-system",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221809260137.jpg",
+        "file": "public/images/products/product-1562.jpg"
+      }
+    },
+    {
+      "id": "product-1563",
+      "name": "BIOBASE Clarity Tester CT-1 / CT-2",
+      "source": "https://www.biobase.com/product/clarity-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221803019242.jpg",
+        "file": "public/images/products/product-1563.jpg"
+      }
+    },
+    {
+      "id": "product-1564",
+      "name": "BIOBASE Tablet Four-usage Tester TFUT-3",
+      "source": "https://www.biobase.com/product/tablet-four-usage-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221803553722.jpg",
+        "file": "public/images/products/product-1564.jpg"
+      }
+    },
+    {
+      "id": "product-1565",
+      "name": "BIOBASE Thaw Tester BTT-1 / BTT-4B",
+      "source": "https://www.biobase.com/product/thaw-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221740558484.jpg",
+        "file": "public/images/products/product-1565.jpg"
+      }
+    },
+    {
+      "id": "product-1566",
+      "name": "BIOBASE Tablet Hardness Tester THT-1 / THT-2 / THT-3",
+      "source": "https://www.biobase.com/product/tablet-hardness-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221738486421.jpg",
+        "file": "public/images/products/product-1566.jpg"
+      }
+    },
+    {
+      "id": "product-1567",
+      "name": "BIOBASE Tablet Friability Tester TFT-1 / TFT-2 / TFT-3 / TFT-4",
+      "source": "https://www.biobase.com/product/tablet-friability-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209221735584023.jpg",
+        "file": "public/images/products/product-1567.jpg"
+      }
+    },
+    {
+      "id": "product-1568",
+      "name": "BIOBASE Dissolution Tester BK-RC Series",
+      "source": "https://www.biobase.com/product/dissolution-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207011124447045.jpg",
+        "file": "public/images/products/product-1568.jpg"
+      }
+    },
+    {
+      "id": "product-1569",
+      "name": "BIOBASE Disintegration Tester BK-BJ Series",
+      "source": "https://www.biobase.com/product/disintegration-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207011122116102.jpg",
+        "file": "public/images/products/product-1569.jpg"
+      }
+    },
+    {
+      "id": "product-1570",
+      "name": "BIOBASE Benchtop Thickness Tester BHD-2",
+      "source": "https://www.biobase.com/product/benchtop-thickness-tester-bhd-2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506041519426316.jpg",
+        "file": "public/images/products/product-1570.jpg"
+      }
+    },
+    {
+      "id": "product-1571",
+      "name": "BIOBASE Transparency Tester BTM-1",
+      "source": "https://www.biobase.com/product/transparency-tester",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506041139495913.jpg",
+        "file": "public/images/products/product-1571.jpg"
+      }
+    },
+    {
+      "id": "product-1572",
+      "name": "BIOBASE Clarity Tester BCM-2",
+      "source": "https://www.biobase.com/product/clarity-tester-bcm-2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506041120125515.jpg",
+        "file": "public/images/products/product-1572.jpg"
+      }
+    },
+    {
+      "id": "product-1573",
+      "name": "BIOBASE Tablet Hardness Tester BYD-2",
+      "source": "https://www.biobase.com/product/tablet-hardness-tester-byd-2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506041045264093.jpg",
+        "file": "public/images/products/product-1573.jpg"
+      }
+    },
+    {
+      "id": "product-1574",
+      "name": "BIOBASE Tablet Friability Tester BCS-2",
+      "source": "https://www.biobase.com/product/tablet-friability-tester-bcs-2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506040959457080.jpg",
+        "file": "public/images/products/product-1574.jpg"
+      }
+    },
+    {
+      "id": "product-1575",
+      "name": "BIOBASE Dissolution Tester BRC-3",
+      "source": "https://www.biobase.com/product/dissolution-tester-brc-3",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506040902224862.jpg",
+        "file": "public/images/products/product-1575.jpg"
+      }
+    },
+    {
+      "id": "product-1576",
+      "name": "BIOBASE Disintegration Tester BBJ-2",
+      "source": "https://www.biobase.com/product/disintegration-tester-bbj-2",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506040844292787.jpg",
+        "file": "public/images/products/product-1576.jpg"
+      }
+    },
+    {
+      "id": "product-1577",
+      "name": "BIOBASE Integrated Automatic Gel Imaging System BK-AGX3",
+      "source": "https://www.biobase.com/product/integrated-automatic-gel-imaging-system-bk-agx3",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202302271114143755.jpg",
+        "file": "public/images/products/product-1577.jpg"
+      }
+    }
+  ]
+}

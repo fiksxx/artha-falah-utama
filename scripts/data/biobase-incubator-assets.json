@@ -1,0 +1,672 @@
+{
+  "source": "https://www.biobase.com/product-list/laboratory-incubator",
+  "scrapedAt": "2026-11-10",
+  "products": [
+    {
+      "id": "product-1085",
+      "name": "BIOBASE CO2 Incubator Dry Heat BJPX-C50D / C80D / C160D / C180D / C220D / C300D",
+      "source": "https://www.biobase.com/product/co2-incubator-50l-80l-160l-180l-220l-300l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511131707388925.jpg",
+        "file": "public/images/products/product-1085.jpg"
+      }
+    },
+    {
+      "id": "product-1086",
+      "name": "BIOBASE CO2 Incubator Air Jacket BJPX-C50II / BJPX-C80II / BJPX-C160II",
+      "source": "https://www.biobase.com/product/50l-80l-air-jacketed-co2-laboratory-incubator-liter-for-ivf",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411281814093900.jpg",
+        "file": "public/images/products/product-1086.jpg"
+      }
+    },
+    {
+      "id": "product-1087",
+      "name": "BIOBASE Constant Temperature and Humidity Incubator BJPX-HTB Series",
+      "source": "https://www.biobase.com/product/constant-temperature-and-humidity-incubatorbjpx-htb",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507241542474177.jpg",
+        "file": "public/images/products/product-1087.jpg"
+      }
+    },
+    {
+      "id": "product-1088",
+      "name": "BIOBASE Low Temperature Biochemistry Incubator BJPX-B LI / LII Series",
+      "source": "https://www.biobase.com/product/low-temperature-biochemistry-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202610150911230745.jpg",
+        "file": "public/images/products/product-1088.jpg"
+      }
+    },
+    {
+      "id": "product-1089",
+      "name": "BIOBASE Stacked Large Capacity Shaking Incubator BJPX-2012N / BJPX-2012RN",
+      "source": "https://www.biobase.com/product/stacked-large-capacity-shaking-incubatorbjpx-nrn",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609180938467476.jpg",
+        "file": "public/images/products/product-1089.jpg"
+      }
+    },
+    {
+      "id": "product-1090",
+      "name": "BIOBASE Stacked Large Capacity Shaking Incubator BJPX-SDW Series",
+      "source": "https://www.biobase.com/product/stacked-large-capacity-shaking-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609180936356354.jpg",
+        "file": "public/images/products/product-1090.jpg"
+      }
+    },
+    {
+      "id": "product-1091",
+      "name": "BIOBASE Stacked Large Capacity Shaking Incubator BJPX-SDL10 / BJPX-SDL20",
+      "source": "https://www.biobase.com/product/stacked-large-capacity-shaking-incubatorbjpx-sdl",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609180934346357.jpg",
+        "file": "public/images/products/product-1091.jpg"
+      }
+    },
+    {
+      "id": "product-1092",
+      "name": "BIOBASE Stacked Large Capacity Shaking Incubator BJPX-SDT10 / BJPX-SDT20",
+      "source": "https://www.biobase.com/product/stacked-large-capacity-shaking-incubatorbjpx-sdt",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202609180933140973.jpg",
+        "file": "public/images/products/product-1092.jpg"
+      }
+    },
+    {
+      "id": "product-1093",
+      "name": "BIOBASE Climate Incubator BJPX-A / AII / AIII Series (248 – 402 L)",
+      "source": "https://www.biobase.com/product/298l-350l-403l-laboratory-climate-incubator-microbiology-biobase",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202205100917340792.jpg",
+        "file": "public/images/products/product-1093.jpg"
+      }
+    },
+    {
+      "id": "product-1094",
+      "name": "BIOBASE Tri-Gas CO2 Incubator BJPX-C80T / BJPX-C160T",
+      "source": "https://www.biobase.com/product/tri-gas-co2-incubator-bjpx-c160t",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411301438534167.jpg",
+        "file": "public/images/products/product-1094.jpg"
+      }
+    },
+    {
+      "id": "product-1095",
+      "name": "BIOBASE Low Temperature CO2 Incubator BJPX-C80III / BJPX-C160III",
+      "source": "https://www.biobase.com/product/low-temperature-co2-incubator-bjpx-c160iii",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411301443159948.jpg",
+        "file": "public/images/products/product-1095.jpg"
+      }
+    },
+    {
+      "id": "product-1096",
+      "name": "BIOBASE CO2 Incubator Air & Water Jacket BJPX-C50 / C80 / C160 / C80S / C160S",
+      "source": "https://www.biobase.com/product/biobase-50l-80l-160l-air-water-jacketed-scientific-co2-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411281811329391.jpg",
+        "file": "public/images/products/product-1096.jpg"
+      }
+    },
+    {
+      "id": "product-1097",
+      "name": "BIOBASE CO2 Incubator Medical Series BJPX-C100M / C160M / C200M / C300M",
+      "source": "https://www.biobase.com/product/co2-incubator-bjpx-c100m-c160m-c200m-c260m-c300m",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202511201521424827.jpg",
+        "file": "public/images/products/product-1097.jpg"
+      }
+    },
+    {
+      "id": "product-1098",
+      "name": "BIOBASE Medicine Stability Test Chamber BJPX-MS120A / MS288A / MS500A",
+      "source": "https://www.biobase.com/product/medicine-stability-test-chamberbjpx-msa",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412111616575385.jpg",
+        "file": "public/images/products/product-1098.jpg"
+      }
+    },
+    {
+      "id": "product-1099",
+      "name": "BIOBASE Small Capacity Thermostatic Shaking Incubator BJPX-ST Series",
+      "source": "https://www.biobase.com/product/small-capacity-thermostatic-shaking-incubator-bjpx-st",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412071523194745.jpg",
+        "file": "public/images/products/product-1099.jpg"
+      }
+    },
+    {
+      "id": "product-1100",
+      "name": "BIOBASE Vertical Type Shaking Incubator BJPX-SL10 / SL10-L / SL20 / SL20-L",
+      "source": "https://www.biobase.com/product/vertical-type-shaking-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412051108422663.jpg",
+        "file": "public/images/products/product-1100.jpg"
+      }
+    },
+    {
+      "id": "product-1101",
+      "name": "BIOBASE Medicine Stability Test Chamber BJPX-MT250",
+      "source": "https://www.biobase.com/product/medicine-stability-test-chamberbjpx-mt",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604101124548947.jpg",
+        "file": "public/images/products/product-1101.jpg"
+      }
+    },
+    {
+      "id": "product-1102",
+      "name": "BIOBASE Biochemistry Incubator BJPX-I Series (80 – 400 L)",
+      "source": "https://www.biobase.com/product/biochemistry-incubatorbjpx-i",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507251613584938.jpg",
+        "file": "public/images/products/product-1102.jpg"
+      }
+    },
+    {
+      "id": "product-1103",
+      "name": "BIOBASE Biochemistry Incubator BJPX-B100 / B150 / B200 / B250",
+      "source": "https://www.biobase.com/product/100l-150l-200l-250l-lab-biochemistry-biomedical-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412041415553295.jpg",
+        "file": "public/images/products/product-1103.jpg"
+      }
+    },
+    {
+      "id": "product-1104",
+      "name": "BIOBASE Climate Incubator BJPX-E280 / BJPX-E380 / BJPX-E460",
+      "source": "https://www.biobase.com/product/climate-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605291337215335.jpg",
+        "file": "public/images/products/product-1104.jpg"
+      }
+    },
+    {
+      "id": "product-1105",
+      "name": "BIOBASE Mould Incubator BJPX-MB100 / MB150 / MB200 / MB250",
+      "source": "https://www.biobase.com/product/mould-incubator-100l-150l-200l-250l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507251425213222.jpg",
+        "file": "public/images/products/product-1105.jpg"
+      }
+    },
+    {
+      "id": "product-1106",
+      "name": "BIOBASE Mould Incubator BJPX-M100P / M150P / M200P / M250P",
+      "source": "https://www.biobase.com/product/mould-incubatorbjpx-mp",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507251356432176.jpg",
+        "file": "public/images/products/product-1106.jpg"
+      }
+    },
+    {
+      "id": "product-1107",
+      "name": "BIOBASE Mould Incubator BJPX-M100B / M150B / M200B / M250B",
+      "source": "https://www.biobase.com/product/mould-incubatorbjpx-mb",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412061723457122.jpg",
+        "file": "public/images/products/product-1107.jpg"
+      }
+    },
+    {
+      "id": "product-1108",
+      "name": "BIOBASE Mould Incubator BJPX-MN Series (80 – 400 L)",
+      "source": "https://www.biobase.com/product/mould-incubatorbjpx-mn",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412071428096803.jpg",
+        "file": "public/images/products/product-1108.jpg"
+      }
+    },
+    {
+      "id": "product-1109",
+      "name": "BIOBASE Constant Temperature and Humidity Incubator BJPX-HTBII Series",
+      "source": "https://www.biobase.com/product/constant-temperature-and-humidity-plant-microbiology-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411301556399381.jpg",
+        "file": "public/images/products/product-1109.jpg"
+      }
+    },
+    {
+      "id": "product-1110",
+      "name": "BIOBASE Constant Temperature and Humidity Incubator BJPX-HT1000(PC)",
+      "source": "https://www.biobase.com/product/constant-temperature-and-humidity-incubator-bjpx-ht1000pc",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202411301602061570.jpg",
+        "file": "public/images/products/product-1110.jpg"
+      }
+    },
+    {
+      "id": "product-1111",
+      "name": "BIOBASE Lighting Incubator BJPX-L200BK / BJPX-L200BKII",
+      "source": "https://www.biobase.com/product/lighting-incubatorbjpx-lbk",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412061652094363.jpg",
+        "file": "public/images/products/product-1111.jpg"
+      }
+    },
+    {
+      "id": "product-1112",
+      "name": "BIOBASE Multifunctional Incubator BJPX-Y100 / Y150 / Y200 / Y300",
+      "source": "https://www.biobase.com/product/biobase-bjpx-200-bjpx-300-multifunctional-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412021339224222.jpg",
+        "file": "public/images/products/product-1112.jpg"
+      }
+    },
+    {
+      "id": "product-1113",
+      "name": "BIOBASE Cooling Incubator BJPX-I-80L / 200L / 250L / 300L / 400L",
+      "source": "https://www.biobase.com/product/cooling-incubator-bjpx-i-200l-bjpx-i-250l-bjpx-i-300l-bjpx-i-400l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202403201732029107.jpg",
+        "file": "public/images/products/product-1113.jpg"
+      }
+    },
+    {
+      "id": "product-1114",
+      "name": "BIOBASE Large Capacity Vertical Type Shaking Incubator BJPX-SL220-LI",
+      "source": "https://www.biobase.com/product/large-capacity-vertical-type-shaking-incubator-bjpx-sl220-li",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508251158499935.jpg",
+        "file": "public/images/products/product-1114.jpg"
+      }
+    },
+    {
+      "id": "product-1115",
+      "name": "BIOBASE Gel Card Incubator BJPX-SK24",
+      "source": "https://www.biobase.com/product/gel-card-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505161705104024.jpg",
+        "file": "public/images/products/product-1115.jpg"
+      }
+    },
+    {
+      "id": "product-1116",
+      "name": "BIOBASE Gel Card Incubator BK-RC24",
+      "source": "https://www.biobase.com/product/gel-card-incubator-bk-rc24",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505161704210773.jpg",
+        "file": "public/images/products/product-1116.jpg"
+      }
+    },
+    {
+      "id": "product-1117",
+      "name": "BIOBASE Large Capacity Vertical Type Shaking Incubator Double Door & Double Layer BJPX-SL220-LII",
+      "source": "https://www.biobase.com/product/large-capacity-vertical-type-shaking-incubator-double-door-double-layer",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508181110424618.jpg",
+        "file": "public/images/products/product-1117.jpg"
+      }
+    },
+    {
+      "id": "product-1118",
+      "name": "BIOBASE Large Capacity Vertical Type Shaking Incubator Double Door Double Layer BJPX-1102X / BJPX-2102X",
+      "source": "https://www.biobase.com/product/large-capacity-vertical-type-shaking-incubator-double-door-double-layerbjpx-x",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508081532396004.jpg",
+        "file": "public/images/products/product-1118.jpg"
+      }
+    },
+    {
+      "id": "product-1119",
+      "name": "BIOBASE Vertical Type Shaking Incubator Single Door Double Door BJPX-1102D / BJPX-2102D",
+      "source": "https://www.biobase.com/product/vertical-type-shaking-incubator-single-door-double-doorbjpx-d",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507281131075485.jpg",
+        "file": "public/images/products/product-1119.jpg"
+      }
+    },
+    {
+      "id": "product-1120",
+      "name": "BIOBASE Small Capacity Thermostatic Shaking Incubator BJPX-100N / BJPX-200N",
+      "source": "https://www.biobase.com/product/small-capacity-thermostatic-shaking-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406141739111118.jpg",
+        "file": "public/images/products/product-1120.jpg"
+      }
+    },
+    {
+      "id": "product-1121",
+      "name": "BIOBASE Portable Constant-Temperature Incubator BJPX-H10",
+      "source": "https://www.biobase.com/product/portable-constant-temperature-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508011445190092.jpg",
+        "file": "public/images/products/product-1121.jpg"
+      }
+    },
+    {
+      "id": "product-1122",
+      "name": "BIOBASE Clean Gas Type Medicine Storage Cabinet BK-C800",
+      "source": "https://www.biobase.com/product/clean-gas-type-medicine-storage-cabinet",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202606091417370821.jpg",
+        "file": "public/images/products/product-1122.jpg"
+      }
+    },
+    {
+      "id": "product-1123",
+      "name": "BIOBASE Medicine Stability Test Chamber BJPX-MS250 / MS300 / MS400",
+      "source": "https://www.biobase.com/product/medicine-stability-test-chamberbjpx-ms",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202510301355328662.jpg",
+        "file": "public/images/products/product-1123.jpg"
+      }
+    },
+    {
+      "id": "product-1124",
+      "name": "BIOBASE Small Capacity Thermostatic Shaking Incubator BJPX-ST68B / BJPX-ST80B",
+      "source": "https://www.biobase.com/product/small-capacity-thermostatic-shaking-incubator-bjpx-st68b",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408261051115373.jpg",
+        "file": "public/images/products/product-1124.jpg"
+      }
+    },
+    {
+      "id": "product-1125",
+      "name": "BIOBASE Constant-Temperature Incubator BJPX-H35 / H50II / H80II / H160II / H270II",
+      "source": "https://www.biobase.com/product/constant-temperature-incubator-bjpx-hii-vertical",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605201455010904.jpg",
+        "file": "public/images/products/product-1125.jpg"
+      }
+    },
+    {
+      "id": "product-1126",
+      "name": "BIOBASE Constant-Temperature Incubator BJPX-H30L",
+      "source": "https://www.biobase.com/product/constant-temperature-incubator-bjpx-h30l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202507251414136744.jpg",
+        "file": "public/images/products/product-1126.jpg"
+      }
+    },
+    {
+      "id": "product-1127",
+      "name": "BIOBASE Touch Screen Constant-Temperature Incubator BJPX-H BK Series",
+      "source": "https://www.biobase.com/product/touch-screen-constant-temperature-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202412031519200426.jpg",
+        "file": "public/images/products/product-1127.jpg"
+      }
+    },
+    {
+      "id": "product-1128",
+      "name": "BIOBASE Platelet Incubator BJPX-SP03",
+      "source": "https://www.biobase.com/product/platelet-incubator-bjpx-sp03",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202405271545295425.jpg",
+        "file": "public/images/products/product-1128.jpg"
+      }
+    },
+    {
+      "id": "product-1129",
+      "name": "BIOBASE Mould Incubator BJPX-M70PF / BJPX-M150PF / BJPX-M250PF",
+      "source": "https://www.biobase.com/product/mould-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407081047543939.jpg",
+        "file": "public/images/products/product-1129.jpg"
+      }
+    },
+    {
+      "id": "product-1130",
+      "name": "BIOBASE CO₂ Climate Incubator BJPX-CA500 / CA1000 / CA1500 Series",
+      "source": "https://www.biobase.com/product/co2-climate-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407031731231376.jpg",
+        "file": "public/images/products/product-1130.jpg"
+      }
+    },
+    {
+      "id": "product-1131",
+      "name": "BIOBASE Multi-chamber Constant Temperature Incubator BJPX-H150-2C / BJPX-H100-4C",
+      "source": "https://www.biobase.com/product/multi-chamber-constant-temperature-incubator-bjpx-h150-2c-bjpx-h100-4c",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508231417120381.jpg",
+        "file": "public/images/products/product-1131.jpg"
+      }
+    },
+    {
+      "id": "product-1132",
+      "name": "BIOBASE Constant-Temperature Incubator BJPX-H50N / BJPX-H105N / BJPX-H155N",
+      "source": "https://www.biobase.com/product/constant-temperature-incubator-bjpx-h50n-bjpx-h105n-bjpx-h155n",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407091600032937.jpg",
+        "file": "public/images/products/product-1132.jpg"
+      }
+    },
+    {
+      "id": "product-1133",
+      "name": "BIOBASE Biochemistry Incubator BJPX-B150S / B250S / B400S / B560S",
+      "source": "https://www.biobase.com/product/biochemistry-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605071655295832.jpg",
+        "file": "public/images/products/product-1133.jpg"
+      }
+    },
+    {
+      "id": "product-1134",
+      "name": "BIOBASE Constant-Temperature Incubator BJPX-H SN / SF Series",
+      "source": "https://www.biobase.com/product/constant-temperature-incubatorbjpx-h50sn-bjpx-h105sn-bjpx-h155sn-bjpx-h50sf-bjpx-h105sf-bjpx-h155sf",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202605071645238981.jpg",
+        "file": "public/images/products/product-1134.jpg"
+      }
+    },
+    {
+      "id": "product-1135",
+      "name": "BIOBASE Climate Incubator BJPX-A1000CI / BJPX-A1500CI",
+      "source": "https://www.biobase.com/product/climate-incubatorbjpx-aci",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202506121348564271.jpg",
+        "file": "public/images/products/product-1135.jpg"
+      }
+    },
+    {
+      "id": "product-1136",
+      "name": "BIOBASE Constant-Temperature Incubator BJPX-H50IV / H80IV / H160IV / H270IV",
+      "source": "https://www.biobase.com/product/50l-80l-160l-270lconstant-temperature-incubatorbjpx-hiv",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202604101128482632.jpg",
+        "file": "public/images/products/product-1136.jpg"
+      }
+    },
+    {
+      "id": "product-1137",
+      "name": "BIOBASE High and Low Temperature Test Chamber BJPX-HL Series",
+      "source": "https://www.biobase.com/product/high-and-low-temperature-test-chamber",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603091559014085.jpg",
+        "file": "public/images/products/product-1137.jpg"
+      }
+    },
+    {
+      "id": "product-1138",
+      "name": "BIOBASE Platelet Incubator BJPX-SP05 / SP08 / SP10 / SP18 / SP36",
+      "source": "https://www.biobase.com/product/platelet-incubator-bjpx-sp10",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202508051632361543.jpg",
+        "file": "public/images/products/product-1138.jpg"
+      }
+    },
+    {
+      "id": "product-1139",
+      "name": "BIOBASE Lighting Incubator BJPX-L / LII Series (159 – 402 L)",
+      "source": "https://www.biobase.com/product/255l-298l-403l-450l-lighting-incubator-laboratory-suppliers",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181618509487.jpg",
+        "file": "public/images/products/product-1139.jpg"
+      }
+    },
+    {
+      "id": "product-1140",
+      "name": "BIOBASE Constant Temperature Incubator BJPX-H BE Series (RT+5 – 120 °C)",
+      "source": "https://www.biobase.com/product/constant-temperature-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407201408537529.jpg",
+        "file": "public/images/products/product-1140.jpg"
+      }
+    },
+    {
+      "id": "product-1141",
+      "name": "BIOBASE Laboratory Constant Temperature Incubator BJPX-H30II / H48II / H64II / H123II / H230II",
+      "source": "https://www.biobase.com/product/30l-48l-64l-laboratory-constant-temperature-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408061008279623.jpg",
+        "file": "public/images/products/product-1141.jpg"
+      }
+    },
+    {
+      "id": "product-1142",
+      "name": "BIOBASE Artificial Climate Incubator BJPX-C BEII Series (80 – 600 L)",
+      "source": "https://www.biobase.com/product/artificial-climate-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202505261619586551.jpg",
+        "file": "public/images/products/product-1142.jpg"
+      }
+    },
+    {
+      "id": "product-1143",
+      "name": "BIOBASE Climate Incubator BJPX-AB/E Series (160 – 400 L)",
+      "source": "https://www.biobase.com/product/climate-incubator-bjpx-abe-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202206211317078413.jpg",
+        "file": "public/images/products/product-1143.jpg"
+      }
+    },
+    {
+      "id": "product-1144",
+      "name": "BIOBASE Lighting Incubator BJPX-L B/E Series (160 – 400 L)",
+      "source": "https://www.biobase.com/product/lighting-incubator-bjpx-l-series",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202204091547115903.jpg",
+        "file": "public/images/products/product-1144.jpg"
+      }
+    },
+    {
+      "id": "product-1145",
+      "name": "BIOBASE Horizontal Shaking Incubator BJPX-SW10 / SW10-L / SW20 / SW20-L",
+      "source": "https://www.biobase.com/product/horizontal-shaking-incubator-bjpx-sw10-bjpx-sw10-l-bjpx-sw20-bjpx-sw20-l",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202406171633375392.jpg",
+        "file": "public/images/products/product-1145.jpg"
+      }
+    },
+    {
+      "id": "product-1146",
+      "name": "BIOBASE Mould Incubator BJPX-MBI Series (80 – 400 L)",
+      "source": "https://www.biobase.com/product/mould-incubatorbjpx-mbi",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202408031523380489.jpg",
+        "file": "public/images/products/product-1146.jpg"
+      }
+    },
+    {
+      "id": "product-1147",
+      "name": "BIOBASE Multi-program BOD Incubator BJPX-B70P / BJPX-B150P / BJPX-B250P",
+      "source": "https://www.biobase.com/product/multi-program-bod-incubator-bjpx-b70p-bjpx-b150p-bjpx-b250p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407081416323114.jpg",
+        "file": "public/images/products/product-1147.jpg"
+      }
+    },
+    {
+      "id": "product-1148",
+      "name": "BIOBASE Constant Temperature and Humidity Incubator BJPX-HT70P / HT150P / HT250P",
+      "source": "https://www.biobase.com/product/constant-temperature-and-humidity-incubator-bjpx-ht70p-bjpx-ht150p-bjpx-ht250p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407081156212860.jpg",
+        "file": "public/images/products/product-1148.jpg"
+      }
+    },
+    {
+      "id": "product-1149",
+      "name": "BIOBASE Multi-chamber Biochemical & Mould Incubator BJPX-B150-2C / B100-4C / M150-2C / M100-4C",
+      "source": "https://www.biobase.com/product/multi-chamber-biochemical-incubator-multi-chamber-mould-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202407031727582604.jpg",
+        "file": "public/images/products/product-1149.jpg"
+      }
+    },
+    {
+      "id": "product-1150",
+      "name": "BIOBASE Constant-Temperature Incubator (Water Jacket) BJPX-HWJ163",
+      "source": "https://www.biobase.com/product/constant-temperature-incubator-water-jacket-bjpx-hwj163",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202311221525027259.jpg",
+        "file": "public/images/products/product-1150.jpg"
+      }
+    },
+    {
+      "id": "product-1151",
+      "name": "BIOBASE Formaldehyde Emission Test Chamber BJPX-FE801-3",
+      "source": "https://www.biobase.com/product/formaldehyde-emission-test-chamber",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202209131124395849.jpg",
+        "file": "public/images/products/product-1151.jpg"
+      }
+    },
+    {
+      "id": "product-1152",
+      "name": "BIOBASE Biological Indicator Incubator BIO-80",
+      "source": "https://www.biobase.com/product/biological-indicator-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207071110327916.jpg",
+        "file": "public/images/products/product-1152.jpg"
+      }
+    },
+    {
+      "id": "product-1153",
+      "name": "BIOBASE Tabletop Constant Temperature Shaking Incubator BX-T-HB",
+      "source": "https://www.biobase.com/product/tabletop-constant-temperature-shaking-incubator",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207211308290933.jpg",
+        "file": "public/images/products/product-1153.jpg"
+      }
+    },
+    {
+      "id": "product-1154",
+      "name": "BIOBASE Biological Indicator Incubator Bit1000 / Bit1000-S",
+      "source": "https://www.biobase.com/product/biological-indicator-incubator-bit1000bit1000-s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202207071110094485.jpg",
+        "file": "public/images/products/product-1154.jpg"
+      }
+    },
+    {
+      "id": "product-1155",
+      "name": "BIOBASE Big Mould Incubator BJPX-M / MII / MIII Series (160 – 397 L)",
+      "source": "https://www.biobase.com/product/300l-400l-big-mould-incubator-for-microbiology-laboratory",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202110181607050921.jpg",
+        "file": "public/images/products/product-1155.jpg"
+      }
+    },
+    {
+      "id": "product-1156",
+      "name": "BIOBASE Drying Oven/Incubator (Dual Purpose) BOV-D35 / D53 / D87 / D149 / D248",
+      "source": "https://www.biobase.com/product/biobase-30l-50l-70l-140l-240l-dual-use-drying-oven-incubator-sterilizer-machine-laboratory-equipment",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202603251459258234.jpg",
+        "file": "public/images/products/product-1156.jpg"
+      }
+    },
+    {
+      "id": "product-1157",
+      "name": "BIOBASE Drying Oven/Incubator (Dual Purpose) BOV-D20P / D45P / D72P / D125P / D210P",
+      "source": "https://www.biobase.com/product/drying-ovenincubator-dual-purpose-bov-d20p-bov-d45p-bov-d72p-bov-d125p-bov-d210p",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202211191833119247.jpg",
+        "file": "public/images/products/product-1157.jpg"
+      }
+    },
+    {
+      "id": "product-1158",
+      "name": "BIOBASE Drying Oven/Incubator (Dual Purpose) BOV-D35S / D50S / D70S / D140S / D240S",
+      "source": "https://www.biobase.com/product/drying-ovenincubator-dual-purpose-bov-d35s-bov-d50s-bov-d70s-bov-d140s-bov-d240s",
+      "image": {
+        "url": "https://img.waimaoniu.net/2587/2587-202210101139264308.jpg",
+        "file": "public/images/products/product-1158.jpg"
+      }
+    }
+  ]
+}
