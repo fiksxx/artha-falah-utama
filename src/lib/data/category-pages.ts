@@ -1,22 +1,29 @@
+import { catalogHref } from "@/lib/catalog";
 import { products } from "@/lib/data/products";
 import { slugify } from "@/lib/utils";
 import type { Product, ProductCategory } from "@/types";
 
 /**
- * HALAMAN KATEGORI & SUBKATEGORI KATALOG
- * ======================================
+ * KATEGORI & SUBKATEGORI KATALOG
+ * ==============================
  *
- * Sumber data untuk:
- *   /artha-labs/kategori/[category]                 -> halaman kategori
- *   /artha-labs/kategori/[category]/[subcategory]   -> halaman subkategori
- * serta section "Jelajahi per kategori" di /artha-labs dan entri sitemap.
+ * Sumber data kategori untuk katalog /artha-labs, kartu kategori di halaman
+ * Tentang Kami, breadcrumb produk, dan blok produk terkait di artikel.
  *
- * ATURAN HALAMAN (agar tidak ada halaman kosong atau tipis):
- * - Kategori hanya dibuatkan halaman bila memiliki minimal satu produk dan
- *   terdaftar di `categoryPageInfo` di bawah.
- * - Subkategori hanya dibuatkan halaman bila memiliki minimal
- *   MIN_PRODUCTS_FOR_SUBCATEGORY_PAGE produk. Subkategori yang lebih kecil tetap
- *   tampil dan tertaut dari halaman kategorinya.
+ * TIDAK ADA LAGI HALAMAN KATEGORI/SUBKATEGORI TERPISAH. Seluruh penelusuran
+ * produk terpusat di satu halaman katalog, dengan kategori & subkategori
+ * sebagai FILTER yang dapat dibawa lewat URL:
+ *
+ *   /artha-labs?kategori=reagen#katalog
+ *   /artha-labs?kategori=alat-laboratorium&subkategori=sentrifugasi#katalog
+ *
+ * Buat tautan seperti itu HANYA lewat `categoryHref` / `subcategoryHref` /
+ * `catalogHref` di bawah. ProductGrid membaca parameter yang sama saat halaman
+ * dibuka. URL lama /artha-labs/kategori/... dialihkan permanen ke URL ini
+ * (lihat redirects() di next.config.mjs).
+ *
+ * `slug` kategori dan subkategori dipakai sebagai nilai parameter URL. Jangan
+ * diubah agar tautan lama dan hasil pencarian Google tetap mengarah benar.
  *
  * Seluruh angka (jumlah produk, brand) dihitung otomatis dari lib/data/products.ts,
  * jadi tidak pernah perlu diperbarui manual. Teks pengantar di bawah hanya
@@ -24,18 +31,15 @@ import type { Product, ProductCategory } from "@/types";
  * distributor.
  */
 
-/** Jumlah produk minimal agar sebuah subkategori mendapat halaman sendiri. */
-export const MIN_PRODUCTS_FOR_SUBCATEGORY_PAGE = 5;
-
 type CategoryInfo = {
-  /** Segmen URL, mis. "alat-laboratorium". Jangan diubah setelah terindeks Google. */
+  /** Nilai parameter URL katalog, mis. "alat-laboratorium". Jangan diubah setelah terindeks Google. */
   slug: string;
   /** Nama yang ditampilkan di halaman, mis. "Alat Laboratorium". */
   label: string;
   intro: string;
 };
 
-/** Kategori yang dibuatkan halaman. */
+/** Kategori yang tampil di katalog (filter, kartu Tentang Kami, breadcrumb). */
 const categoryPageInfo: Partial<Record<ProductCategory, CategoryInfo>> = {
   Reagen: {
     slug: "reagen",
@@ -58,19 +62,19 @@ const categoryPageInfo: Partial<Record<ProductCategory, CategoryInfo>> = {
 };
 
 /**
- * Teks pengantar halaman subkategori (kunci = nama subkategori persis seperti di
- * categories.ts). Subkategori tanpa teks di sini tetap mendapat halaman dengan
- * pengantar singkat otomatis.
+ * Deskripsi singkat subkategori (kunci = nama subkategori persis seperti di
+ * categories.ts). Dahulu dipakai sebagai pengantar halaman subkategori; halaman
+ * itu sudah tidak ada, tetapi teksnya disimpan sebagai data konten subkategori.
  */
-const subcategoryIntro: Record<string, string> = {
+export const subcategoryIntro: Record<string, string> = {
   "Instrumen Analitik":
-    "Instrumen untuk pengukuran dan analisis kuantitatif di laboratorium klinik, riset, dan industri. Termasuk biochemistry analyzer, microplate reader, Kjeldahl analyzer, thermal cycler dan real-time PCR, power supply dan tangki elektroforesis, hematology analyzer, Karl Fischer titrator dan potentiometric titrator, viscometer dan particle size analyzer, polarimeter dan refractometer, gas chromatograph dan HPLC, halogen moisture analyzer, water activity meter, densimeter, flash point tester, melting point apparatus, carbon sulfur analyzer, alat fisiologi tanaman dan uji tanah, automobile exhaust analyzer, serta formaldehyde emission test chamber.",
+    "Instrumen untuk pengukuran dan analisis kuantitatif di laboratorium klinik, riset, dan industri. Termasuk biochemistry analyzer, microplate reader, Kjeldahl analyzer, thermal cycler dan real-time PCR, PCR fluoresensi isotermal, biofragment analyzer (elektroforesis kapiler), TOC analyzer (laboratorium dan online) beserta autosampler, sistem hibridisasi, automated cell counter, power supply dan tangki elektroforesis, hematology analyzer, Karl Fischer titrator dan potentiometric titrator, viscometer dan particle size analyzer, polarimeter dan refractometer, gas chromatograph dan HPLC, halogen moisture analyzer, water activity meter, densimeter, flash point tester, melting point apparatus, carbon sulfur analyzer, alat fisiologi tanaman dan uji tanah, automobile exhaust analyzer, serta formaldehyde emission test chamber.",
   "Persiapan Sampel":
-    "Peralatan untuk menyiapkan sampel sebelum dianalisis, dari penguapan pelarut hingga pemrosesan jaringan. Tersedia nitrogen evaporator, rotary evaporator (termasuk skala industri) dan vacuum controller, tissue processor, microtome dan cryostat, tissue embedding dan cooling center, tissue flotation bath, slide dryer, paraffin dispenser, fat analyzer, fiber analyzer, ultrasonic sonicator dan cell disruptor, microplate sealer, slide stainer, dan nucleic acid extractor.",
+    "Peralatan untuk menyiapkan sampel sebelum dianalisis, dari penguapan pelarut hingga pemrosesan jaringan. Tersedia nitrogen evaporator, rotary evaporator (termasuk skala industri) dan vacuum controller, tissue processor, microtome dan cryostat, tissue embedding dan cooling center, tissue flotation bath, slide dryer, paraffin dispenser, fat analyzer, fiber analyzer, ultrasonic sonicator dan cell disruptor, vacuum concentrator, microplate sealer dan seal remover, film cutting machine untuk cartridge, bead homogenizer, automated tissue dissociator, slide stainer, dan nucleic acid extractor.",
   "Uji Kualitas Air":
     "Alat ukur parameter air seperti pH, konduktivitas, TDS, dan oksigen terlarut (DO), untuk pengujian di laboratorium maupun di lapangan. Pilihan meliputi model benchtop, portable, dan pocket tester, termasuk multi-parameter analyzer, water hardness meter, turbidimeter, COD analyzer, dan water quality analyzer.",
   "Alat Pemanas":
-    "Peralatan pemanas untuk pengeringan, pengabuan, digesti, dan inkubasi pada suhu terkontrol. Termasuk dry bath incubator, drying oven (konveksi alami, sirkulasi udara paksa, dan suhu tinggi hingga 500 °C), vacuum oven, drying oven/incubator dua fungsi, muffle furnace, tube furnace, dan vacuum atmosphere furnace, heating mantle, hot plate, sand bath, microwave digestion system, serta Kjeldahl digester.",
+    "Peralatan pemanas untuk pengeringan, pengabuan, digesti, dan inkubasi pada suhu terkontrol. Termasuk dry bath incubator, drying oven (konveksi alami, sirkulasi udara paksa, dan suhu tinggi hingga 500 °C), vacuum oven, drying oven/incubator dua fungsi, muffle furnace, tube furnace, dan vacuum atmosphere furnace, heating mantle, hot plate, sand bath, microwave digestion system dan heating block untuk pra-pemanasan/penghilangan asam, serta Kjeldahl digester.",
   "Alat Laboratorium Klinik":
     "Instrumen diagnostik in vitro untuk laboratorium klinik manusia dan veteriner. Termasuk chemistry analyzer semi-otomatis hingga otomatis penuh, hematology analyzer 3-part dan 5-part, imunoasai kemiluminesensi dan fluoresensi, analyzer gas darah, elektrolit, HbA1c, koagulasi, ESR, urin, serta automated blood culture system.",
   "Reagen Diagnostik":
@@ -84,33 +88,35 @@ const subcategoryIntro: Record<string, string> = {
   "Reagen Analitik":
     "Reagen dan bahan kimia untuk analisis kuantitatif, titrasi, dan kromatografi. Meliputi asam, basa, dan garam anorganik, pelarut analitik, pelarut HPLC gradient grade dan LC-MS grade, reagen titrasi, serta indikator pH.",
   Spektroskopi:
-    "Spektrofotometer untuk mengukur serapan atau emisi cahaya oleh sampel, dari analisis rutin hingga penentuan logam. Tersedia UV-Vis single beam dan double beam, visible, fluorescence, atomic absorption (AAS), NIR, flame photometer, serta spektrofotometer portable, colorimeter, whiteness meter, microvolume spectrophotometer, UV-Vis-NIR, FT-IR spectrometer, dan benchtop color spectrophotometer.",
+    "Spektrofotometer untuk mengukur serapan atau emisi cahaya oleh sampel, dari analisis rutin hingga penentuan logam. Tersedia UV-Vis single beam dan double beam, visible, fluorescence, atomic absorption (AAS), NIR, flame photometer, serta spektrofotometer portable, colorimeter, whiteness meter, microvolume spectrophotometer, fluorometer asam nukleat, UV-Vis-NIR, FT-IR spectrometer, benchtop color spectrophotometer, serta kuvet.",
   "Alat Laboratorium Umum":
-    "Peralatan pendukung pekerjaan harian di laboratorium. Termasuk filtration manifold, pompa vakum, ultrasonic cleaner, glassware washer, pencuci kandang hewan dan botol minum, colony counter, vacuum aspiration system, Kjeldahl gas collection hood dan fume scrubber, seed counter, perlengkapan pengambilan sampel dan uji densitas tanah, serta generator gas laboratorium, steam generator, dehumidifier, jacketed glass reactor, UPS, kursi laboratorium, sistem kandang IVC dan kandang hewan, panel cleanroom, sistem pengolahan limbah cair, dan labware kultur sel.",
+    "Peralatan pendukung pekerjaan harian di laboratorium. Termasuk filtration manifold, pompa vakum, ultrasonic cleaner, glassware washer, pencuci kandang hewan dan botol minum, colony counter, vacuum aspiration system, Kjeldahl gas collection hood dan fume scrubber, seed counter, perlengkapan pengambilan sampel dan uji densitas tanah, serta generator gas laboratorium, steam generator, dehumidifier, jacketed glass reactor, UPS, kursi laboratorium, sistem kandang IVC dan kandang hewan, panel cleanroom, sistem pengolahan limbah cair, labware kultur sel, serta consumable laboratorium seperti tabung mikro dan konikal, tabung dan plate PCR, deepwell plate, microplate, penyegel plate, vial kriogenik, kotak penyimpanan beku dan rak tabung.",
   "Alat Pencampur":
     "Alat untuk mencampur, mengaduk, dan menghomogenkan sampel atau larutan. Pilihan meliputi magnetic stirrer dan hotplate magnetic stirrer, overhead stirrer, vortex mixer, orbital dan rocker shaker, homogenizer, stomacher blender, high speed disperser, rotator dan roller mixer, microplate shaker, thermo shaker, decolorization shaker, separatory funnel shaker, wrist action shaker, cell disruptor, serta aksesori mixer dan shaker.",
   Sterilisasi:
     "Peralatan untuk sterilisasi alat dan media laboratorium. Tersedia autoklaf vertikal, horizontal, portable, biosafety, dan benchtop (kelas N dan kelas B), hot air sterilizer, glass bead sterilizer, infrared sterilizer, bacti-cinerator, kabinet sterilisasi UV dan ozon, plasma sterilizer, serta medical sealer.",
   Sentrifugasi:
-    "Sentrifus untuk memisahkan komponen sampel dengan gaya sentrifugal. Pilihan meliputi refrigerated, low speed, high speed, dan clinical centrifuge, universal centrifuge, microcentrifuge, microhematocrit centrifuge, cytocentrifuge, microplate centrifuge, blood bag dan gel card centrifuge, PRP/CGF centrifuge, automatic uncapping centrifuge, filtration centrifuge, hingga dairy dan oil test centrifuge.",
+    "Sentrifus untuk memisahkan komponen sampel dengan gaya sentrifugal. Pilihan meliputi refrigerated, low speed, high speed, dan clinical centrifuge, universal centrifuge, microcentrifuge, microhematocrit centrifuge, cytocentrifuge, microplate centrifuge, blood bag dan gel card centrifuge, PRP/CGF centrifuge, automatic uncapping centrifuge, filtration centrifuge, dairy dan oil test centrifuge, mini centrifuge, high-speed floor-standing centrifuge dan ultracentrifuge, beserta rotor, adaptor serta tabung dan botol sentrifus.",
   "Pengujian Farmasi":
     "Alat uji mutu sediaan farmasi, terutama tablet dan kapsul. Termasuk dissolution tester, disintegration tester, tablet hardness tester, friability tester, thickness tester, vacuum leak tester, clarity dan transparency tester, thaw tester, gel strength tester, serta medicine stability test chamber untuk uji stabilitas obat.",
   Inkubator:
-    "Inkubator untuk menjaga suhu dan kondisi lingkungan sampel atau kultur. Tersedia inkubator suhu konstan, biokimia, BOD, dan bakteriologi, CO2 dan tri-gas incubator, shaking incubator, inkubator jamur (mould), inkubator suhu dan kelembapan konstan, lighting dan climate incubator, anaerobic incubator, microplate incubator, platelet incubator, gel card incubator, inkubator indikator biologis, serta climate dan temperature test chamber.",
+    "Inkubator untuk menjaga suhu dan kondisi lingkungan sampel atau kultur. Tersedia inkubator suhu konstan, biokimia, BOD, dan bakteriologi, CO2 dan tri-gas incubator, shaking incubator, inkubator jamur (mould), inkubator suhu dan kelembapan konstan, lighting dan climate incubator, anaerobic incubator, microplate incubator, platelet incubator, gel card incubator, inkubator indikator biologis, climate dan temperature test chamber, chamber suhu & kelembapan, heating & cooling chamber, serta plant growth chamber.",
   "Alat Penanganan Cairan":
-    "Alat untuk memindahkan dan menakar cairan secara presisi. Termasuk mikropipet manual dan elektronik (single dan multi-channel), pipette controller, pipette stepper, pipette stand, bottle-top dispenser (manual dan elektronik), automatic liquid dispenser, titrator elektronik, sistem aspirasi vakum, peristaltic pump, microplate washer, serta aksesori penanganan cairan.",
+    "Alat untuk memindahkan dan menakar cairan secara presisi. Termasuk mikropipet manual dan elektronik (single dan multi-channel), pipette controller, pipette stepper, pipette stand, bottle-top dispenser (manual dan elektronik), automatic liquid dispenser, titrator elektronik, sistem aspirasi vakum, peristaltic pump, microplate washer, repeating pipette, buret bottle-top, pipette tips (termasuk filter tips dan positive displacement tips), pipet serologis, serta aksesori penanganan cairan.",
   Mikroskopi:
     "Mikroskop untuk pengamatan biologi, material, dan pendidikan. Pilihan meliputi mikroskop biologi, stereo, metalurgi, fluoresensi, polarisasi, inverted, mikroskop pendidikan, mikroskop video digital, mikroskop fase kontras, serta atomic force microscope (AFM).",
   "Alat Pendingin & Pengering Beku":
-    "Peralatan pendingin dan pengering beku untuk laboratorium. Termasuk freeze dryer, ice maker, thermostatic ice box, serta chiller dan circulator suhu rendah.",
+    "Peralatan pendingin dan pengering beku untuk laboratorium. Termasuk freeze dryer, ice maker, thermostatic ice box, PCR cooler, chiller resirkulasi, refrigerated circulator, cold trap bath, serta circulator suhu rendah.",
   "Biosafety & Laminar Flow":
-    "Kabinet kerja untuk melindungi sampel, pengguna, dan lingkungan. Tersedia laminar flow cabinet, biological safety cabinet, PCR cabinet, fume hood (berducting dan ductless), serta fume extractor.",
+    "Kabinet kerja untuk melindungi sampel, pengguna, dan lingkungan. Tersedia laminar flow cabinet, biological safety cabinet, PCR cabinet, fume hood (berducting, ductless dan benchtop), fume extractor dan extraction arm, serta clean bench.",
   "Water Bath":
     "Water bath untuk memanaskan sampel secara merata pada suhu terkontrol. Pilihan meliputi water bath standar dan multi-lubang, water bath transparan, shaking water bath (termasuk versi ultrasonik dan berpendingin), circulating water bath, magnetic stirring water bath, constant temperature bath, serta oil bath.",
   "Alat Timbang":
     "Timbangan laboratorium untuk menimbang bahan dan sampel. Tersedia analytical balance, precision balance, semi-micro balance, electronic balance, platform scale, serta density balance dan hydrostatic balance.",
   "Peralatan Keselamatan Kerja":
-    "Peralatan keselamatan untuk area kerja laboratorium. Termasuk emergency eye wash dan shower, portable eye wash, lemari penyimpanan bahan kimia, serta shoe cover dispenser.",
+    "Peralatan keselamatan untuk area kerja laboratorium. Termasuk emergency eye wash dan shower, portable eye wash, lemari penyimpanan bahan kimia (termasuk lemari asam/korosif, lemari berfilter dan lemari tahan api untuk bahan mudah terbakar), lemari tabung gas, sistem pembuangan limbah cair, serta shoe cover dispenser.",
+  "Pendinginan & Penyimpanan":
+    "Peralatan penyimpanan bersuhu terkendali untuk laboratorium dan fasilitas kesehatan. Termasuk kulkas dan freezer laboratorium, kulkas farmasi, tangki nitrogen cair, rak freezer, serta mortuary refrigerator.",
   "Pemurnian Air":
     "Sistem pemurnian air untuk kebutuhan laboratorium, dari air RO dan air deionisasi hingga air ultra murni, termasuk water distiller, water softener, pemurni air dental, serta bahan habis pakai sistem pemurnian.",
 };
@@ -119,8 +125,6 @@ export type SubcategoryEntry = {
   name: string;
   slug: string;
   products: Product[];
-  /** true bila subkategori ini memiliki halaman sendiri. */
-  hasPage: boolean;
 };
 
 export type CategoryPage = {
@@ -130,11 +134,6 @@ export type CategoryPage = {
   intro: string;
   products: Product[];
   subcategories: SubcategoryEntry[];
-};
-
-export type SubcategoryPage = SubcategoryEntry & {
-  intro: string;
-  category: CategoryPage;
 };
 
 /** Urutan subkategori: yang produknya paling banyak lebih dulu, lalu alfabetis. */
@@ -161,7 +160,6 @@ function buildCategoryPages(): CategoryPage[] {
         name,
         slug: slugify(name),
         products: items,
-        hasPage: items.length >= MIN_PRODUCTS_FOR_SUBCATEGORY_PAGE,
       }))
       .sort(bySizeThenName);
 
@@ -171,59 +169,40 @@ function buildCategoryPages(): CategoryPage[] {
   return pages;
 }
 
-/** Semua halaman kategori - dihitung sekali saat modul dimuat. */
+/** Semua kategori katalog beserta subkategorinya - dihitung sekali saat modul dimuat. */
 export const categoryPages: CategoryPage[] = buildCategoryPages();
 
-/** Semua halaman subkategori (hanya yang memenuhi jumlah produk minimal). */
-export const subcategoryPages: SubcategoryPage[] = categoryPages.flatMap((category) =>
-  category.subcategories
-    .filter((entry) => entry.hasPage)
-    .map((entry) => ({
-      ...entry,
-      category,
-      intro:
-        subcategoryIntro[entry.name] ??
-        `Katalog ${entry.name.toLowerCase()} untuk kebutuhan laboratorium, lengkap dengan spesifikasi setiap produk.`,
-    })),
-);
-
+/** Katalog yang langsung tersaring ke satu kategori. */
 export function categoryHref(category: Pick<CategoryPage, "slug">) {
-  return `/artha-labs/kategori/${category.slug}`;
+  return catalogHref({ categorySlug: category.slug });
 }
 
+/** Katalog yang langsung tersaring ke satu subkategori (beserta kategorinya). */
 export function subcategoryHref(
   category: Pick<CategoryPage, "slug">,
   subcategory: Pick<SubcategoryEntry, "slug">,
 ) {
-  return `/artha-labs/kategori/${category.slug}/${subcategory.slug}`;
+  return catalogHref({ categorySlug: category.slug, subcategorySlug: subcategory.slug });
 }
 
+/** Kategori berdasarkan slug-nya (nilai parameter URL `kategori`). */
 export function getCategoryPage(slug: string) {
   return categoryPages.find((page) => page.slug === slug);
 }
 
-export function getSubcategoryPage(categorySlug: string, subcategorySlug: string) {
-  return subcategoryPages.find(
-    (page) => page.category.slug === categorySlug && page.slug === subcategorySlug,
-  );
-}
-
 /**
- * Halaman kategori dan subkategori tempat sebuah produk berada - dipakai
- * breadcrumb halaman detail produk. `subcategory` kosong bila subkategori produk
- * itu tidak memiliki halaman sendiri (kurang dari batas jumlah produk minimal);
- * `category` kosong bila kategorinya belum dibuatkan halaman.
+ * Kategori dan subkategori tempat sebuah produk berada - dipakai breadcrumb
+ * halaman detail produk (tautannya membuka katalog yang sudah tersaring).
+ * `category` kosong bila kategorinya tidak terdaftar di `categoryPageInfo`.
  */
 export function getProductCategoryTrail(product: Pick<Product, "category" | "subcategory">): {
   category?: CategoryPage;
-  subcategory?: SubcategoryPage;
+  subcategory?: SubcategoryEntry;
 } {
   const category = categoryPages.find((page) => page.category === product.category);
   if (!category) return {};
 
-  const subcategory = subcategoryPages.find(
-    (page) => page.category.slug === category.slug && page.name === product.subcategory,
-  );
+  const subcategory = category.subcategories.find((entry) => entry.name === product.subcategory);
   return { category, subcategory };
 }
 

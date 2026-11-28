@@ -60,15 +60,25 @@ export function isEventActivity(activity: Pick<Activity, "category">): boolean {
 
 /**
  * Satu entri Activity untuk kartu & daftar: semua field KECUALI isi artikel
- * (`body`) dan daftar artikel terkait (`relatedIds`), yang hanya dipakai di
- * halaman detail.
+ * (`body`), daftar artikel terkait (`relatedIds`), dan galeri foto (`gallery`),
+ * yang hanya dipakai di halaman detail.
  */
-export type ActivityListItem = Omit<Activity, "body" | "relatedIds">;
+export type ActivityListItem = Omit<Activity, "body" | "relatedIds" | "gallery">;
 
-/** Buang isi artikel sebelum entri dioper ke komponen browser. */
+/** Buang isi artikel (dan galeri foto) sebelum entri dioper ke komponen browser. */
 export function toActivityListItem(activity: Activity): ActivityListItem {
   const item = { ...activity };
   delete item.body;
   delete item.relatedIds;
+  delete item.gallery;
   return item;
+}
+
+/**
+ * Label waktu kartu & header. Kunjungan tanpa tanggal kunjungan yang pasti
+ * TIDAK menampilkan tanggal (tanggal terbit bisa disangka tanggal kunjungan) -
+ * kartu menampilkan jenis kegiatannya.
+ */
+export function isUndatedVisit(activity: Pick<Activity, "visit">): boolean {
+  return Boolean(activity.visit && !activity.visit.date);
 }

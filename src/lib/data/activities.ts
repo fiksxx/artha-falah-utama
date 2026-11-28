@@ -1,11 +1,13 @@
 import { basicGuides } from "@/lib/data/guides/basic";
 import { buyingGuides } from "@/lib/data/guides/buying";
 import { careGuides } from "@/lib/data/guides/care";
+import { equipmentGuidesNov2026 } from "@/lib/data/guides/equipment-2026-11";
 import { functionGuides } from "@/lib/data/guides/function";
 import { insightArticles } from "@/lib/data/guides/insight";
 import { selectionGuides } from "@/lib/data/guides/selection";
 import { troubleshootingGuides } from "@/lib/data/guides/troubleshooting";
 import { usageGuides } from "@/lib/data/guides/usage";
+import { visitActivities } from "@/lib/data/visits";
 import { activityCategories, guideTopics } from "@/lib/activity-meta";
 import { slugify } from "@/lib/utils";
 import type { Activity, ActivitySeed, ArticleBlock } from "@/types";
@@ -55,6 +57,10 @@ const activitySeeds: ActivitySeed[] = [
   ...troubleshootingGuides,
   ...buyingGuides,
   ...insightArticles,
+  // Artikel & panduan tambahan November 2026 (lihat file-nya untuk sudut bahasan).
+  ...equipmentGuidesNov2026,
+  // Dokumentasi company visit & factory visit (kategori "Kegiatan").
+  ...visitActivities,
 
   /* ======================================================================
      INSIGHT & PANDUAN

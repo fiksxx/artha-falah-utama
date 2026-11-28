@@ -241,6 +241,67 @@ export type Activity = {
   image?: string;
   /** Deskripsi gambar untuk pembaca layar. Wajib diisi bila `image` diisi. */
   imageAlt?: string;
+  /**
+   * Cara gambar sampul mengisi bingkai. Bawaan "cover" (foto memenuhi area).
+   * Pakai "contain" untuk foto produk berlatar putih agar alatnya tidak terpotong.
+   */
+  imageFit?: "cover" | "contain";
+  /**
+   * Judul khusus untuk tag <title> (opsional). Bila kosong, `title` dipakai.
+   * Berguna bila judul artikel panjang: judul SEO idealnya sekitar 50-60 karakter
+   * (akhiran " | Artha Labs" ditambahkan otomatis).
+   */
+  seoTitle?: string;
+  /**
+   * Meta description khusus (opsional, ±150-160 karakter). Bila kosong,
+   * `excerpt` dipakai dan dipotong di batas kata.
+   */
+  metaDescription?: string;
+  /**
+   * Data dokumentasi kunjungan (company visit / factory visit). Hanya untuk
+   * kategori "Kegiatan". Lihat bagian KUNJUNGAN di lib/data/activities.ts.
+   */
+  visit?: ActivityVisit;
+  /**
+   * Foto galeri dokumentasi - TIDAK ditulis manual. Diisi otomatis di server
+   * dari folder `public/images/kunjungan/<visit.photoDir>/` (lihat
+   * lib/activity-images.ts).
+   */
+  gallery?: ActivityPhoto[];
+};
+
+/** Keterangan sebuah kunjungan perusahaan / pabrik. */
+export type ActivityVisit = {
+  /** Nama resmi perusahaan yang dikunjungi, mis. "Infitek Co., Ltd.". */
+  company: string;
+  /** Jenis kegiatan, mis. "Company Visit & Factory Visit". */
+  activityType: string;
+  /**
+   * Tanggal kunjungan (YYYY-MM-DD). OPSIONAL - isi hanya bila tanggal pastinya
+   * sudah dikonfirmasi. Selama kosong, halaman hanya menampilkan tanggal terbit
+   * dokumentasi dan tidak menyebut tanggal kunjungan.
+   */
+  date?: string;
+  /** Tanggal akhir kunjungan bila berlangsung lebih dari satu hari (YYYY-MM-DD). */
+  endDate?: string;
+  /**
+   * Nama folder foto di `public/images/kunjungan/`, mis. "infitek". Semua foto
+   * .jpg/.jpeg/.png/.webp di folder itu otomatis tampil di galeri, berurutan
+   * menurut nama file (01.jpg, 02.jpg, ...). Foto pertama juga menjadi sampul.
+   */
+  photoDir: string;
+  /**
+   * Keterangan foto (opsional), kunci = nama file, mis. { "01.jpg": "Sesi
+   * pengenalan produk" }. Teks ini juga menjadi teks alternatif foto.
+   */
+  photoCaptions?: Record<string, string>;
+};
+
+/** Satu foto dokumentasi pada galeri kunjungan. */
+export type ActivityPhoto = {
+  src: string;
+  alt: string;
+  caption?: string;
 };
 
 /**
@@ -248,7 +309,9 @@ export type Activity = {
  * otomatis. `slug` boleh diisi untuk mengunci URL yang sudah terlanjur dipakai
  * (mis. sudah terindeks mesin pencari), walaupun judulnya kemudian diubah.
  */
-export type ActivitySeed = Omit<Activity, "slug" | "readingMinutes"> & { slug?: string };
+export type ActivitySeed = Omit<Activity, "slug" | "readingMinutes" | "gallery"> & {
+  slug?: string;
+};
 
 /**
  * Satu testimoni pelanggan (section Testimoni Pelanggan di halaman About).

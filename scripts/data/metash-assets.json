@@ -1,0 +1,1443 @@
+{
+ "brand": "Metash",
+ "brandId": "brand-17",
+ "source": "https://www.metashcorp.com",
+ "crawledAt": "2026-11-28T05:53:28.939Z",
+ "productRange": "product-2340..product-2393",
+ "sourceCategories": {
+  "UV/Visible Spectrophotometer": [
+   "https://www.metashcorp.com/UV-Visible-Spectrophotometer",
+   "https://www.metashcorp.com/Basic-UV-Visible-Spectrophotometer",
+   "https://www.metashcorp.com/Advanced-UV-Visible-Spectrophotometer",
+   "https://www.metashcorp.com/Superior-UV-Visible-Spectrophotometer",
+   "https://www.metashcorp.com/optional-uv-visible-spectrophotometer-accessories"
+  ],
+  "Total Organic Carbon Analyzer": [
+   "https://www.metashcorp.com/Total-Organic-Carbon-Analyzer",
+   "https://www.metashcorp.com/online-total-organic-carbon-analyzer",
+   "https://www.metashcorp.com/TOC-3000-Online-TOC-Analyzer",
+   "https://www.metashcorp.com/TOC-Total-Organic-Carbon-Analyzer",
+   "https://www.metashcorp.com/autosampler-for-TOC-analyzer"
+  ],
+  "Microwave Digestion System": [
+   "https://www.metashcorp.com/Microwave-Digestion-System",
+   "https://www.metashcorp.com/MWD-610-series-microwave-digestion-system",
+   "https://www.metashcorp.com/microwave-digestion-vessels",
+   "https://www.metashcorp.com/MWD-800-microwave-digestion-oven",
+   "https://www.metashcorp.com/Microwave-Digestion-System-Optional-Accessories"
+  ],
+  "Biophotometer": [
+   "https://www.metashcorp.com/Biophotometer",
+   "https://www.metashcorp.com/B-560-biological-photometer",
+   "https://www.metashcorp.com/B-600-laboratory-spectrophotometer"
+  ],
+  "Centrifuge": [
+   "https://www.metashcorp.com/Centrifuge",
+   "https://www.metashcorp.com/C5050-C5050R-laboratory-centrifuge-machine",
+   "https://www.metashcorp.com/C5080-C5080R-high-speed-centrifuge",
+   "https://www.metashcorp.com/Centrifuge-Optional-Accessories"
+  ]
+ },
+ "documents": {
+  "status": "Tidak ada dokumen publik: halaman /download kosong; tidak ada tautan PDF pada 35 halaman produk",
+  "checked": [
+   "https://www.metashcorp.com/download",
+   "https://www.metashcorp.com/V-5000-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/V-5100-UV-5100-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/V-5100-UV-5100-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/V-5800-UV-5800-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/V-5800-UV-5800-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-6000-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-6100-series-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-6100-series-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-6100-series-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-9000-series-Double-Beam-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-9000-series-Double-Beam-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/UV-9000-series-Double-Beam-UV-Visible-Spectrophotometer.html",
+   "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "https://www.metashcorp.com/Q6-double-beam-uv-spectrometer.html",
+   "https://www.metashcorp.com/5cm-spectrometer-cuvette.html",
+   "https://www.metashcorp.com/micro-cuvette-holder.html",
+   "https://www.metashcorp.com/lab-test-tube-holder.html",
+   "https://www.metashcorp.com/spectrophotometer-glass-holder.html",
+   "https://www.metashcorp.com/spectrophotometer-film-holder.html",
+   "https://www.metashcorp.com/spectrophotometer-reflection-accessory.html",
+   "https://www.metashcorp.com/TOC-1700-toc-total-organic-carbon-analyzer.html",
+   "https://www.metashcorp.com/TOC-1700-toc-total-organic-carbon-analyzer.html",
+   "https://www.metashcorp.com/TOC-3000-total-organic-carbon-analyzer.html",
+   "https://www.metashcorp.com/TOC-5000-total-organic-carbon-analyzer.html",
+   "https://www.metashcorp.com/TOC-5000-total-organic-carbon-analyzer.html",
+   "https://www.metashcorp.com/AS-W20-autosampler.html",
+   "https://www.metashcorp.com/AS-S200-autosampler.html",
+   "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "https://www.metashcorp.com/MWD-650-MWD-700-microwave-digestion-system.html",
+   "https://www.metashcorp.com/MWD-650-MWD-700-microwave-digestion-system.html",
+   "https://www.metashcorp.com/MWD-800-microwave-digestion-system.html",
+   "https://www.metashcorp.com/SPH-series-heating-block.html",
+   "https://www.metashcorp.com/SPH-series-heating-block.html",
+   "https://www.metashcorp.com/SPH-series-heating-block.html",
+   "https://www.metashcorp.com/b-560-biophotometer.html",
+   "https://www.metashcorp.com/B-600-biological-photometer.html",
+   "https://www.metashcorp.com/C5050-C5050R-benchtop-high-speed-centrifuge.html",
+   "https://www.metashcorp.com/C5050-C5050R-benchtop-high-speed-centrifuge.html",
+   "https://www.metashcorp.com/C5080-C5080R-benchtop-refrigerated-centrifuge.html",
+   "https://www.metashcorp.com/C5080-C5080R-benchtop-refrigerated-centrifuge.html",
+   "https://www.metashcorp.com/C5050RA2P24-benchtop-centrifuge-accessories.html",
+   "https://www.metashcorp.com/C5050RA5-5TP8-general-centrifuge-accessories.html",
+   "https://www.metashcorp.com/C5050RA0-2TP32-refrigerated-centrifuge-accessories.html",
+   "https://www.metashcorp.com/accessories-of-centrifuge.html",
+   "https://www.metashcorp.com/accessories-for-centrifuge.html",
+   "https://www.metashcorp.com/high-speed-centrifuge-accessories.html",
+   "https://www.metashcorp.com/benchtop-high-speed-centrifuge-accessories.html",
+   "https://www.metashcorp.com/ultraspeed-centrifuge-accessories.html"
+  ]
+ },
+ "images": {
+  "https://img03.71360.com/w3/1km62k/20260128/a262be4d63a4dfeef059c3ce74f4e0b1.png": {
+   "sha256": "dc5ac48df89cb0912335be0dd5ae660d102ca558aee631ce35c3c829c6d5d6ba",
+   "bytes": 180438,
+   "dim": [
+    600,
+    600
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/32b88b6bbdc1e7e7e2afe04fb8a18b34.png": {
+   "sha256": "a6aa3046a5c793d2cb77954646b1cb3024dd746da311daffa8e39f4b67ba5f77",
+   "bytes": 190029,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240919/1ecf65fc52abc0f37821b5586b618c28.png": {
+   "sha256": "a43ad7277df6f18c18530bf32c7503526ed978bd284a6a09fc2a7ab353913385",
+   "bytes": 153317,
+   "dim": [
+    1000,
+    1000
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240919/97b4ac771020ff3c57e028cbcc683be9.png": {
+   "sha256": "57eac944713660c12c546d348a90e2dce85edf9c8e8803a577dfb357d6fe10e2",
+   "bytes": 204441,
+   "dim": [
+    1000,
+    1000
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240919/2ae57585bb1f3da76e5d5e74ae18cab8.png": {
+   "sha256": "61d42ca7650058d5a55fec9a6443158c5bfbb3b6b6652bca32f15b8f11e34779",
+   "bytes": 239253,
+   "dim": [
+    1000,
+    1000
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240919/0829ba8b6dd56452180261c9aebaead2.png": {
+   "sha256": "a386e4ba05258b569e5ba5fbbf120faefa5c391ba8fee2014d581680d2a705b2",
+   "bytes": 158576,
+   "dim": [
+    1000,
+    1000
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240919/e26f281530ba21898a295825c31a1c80.png": {
+   "sha256": "0daf394adb7019e4e105a3d789d6c616d666060ee85b0e03c674525e1b81a964",
+   "bytes": 128509,
+   "dim": [
+    1000,
+    1000
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/5b9f7152796c5e54a7b11a82054117a2.png": {
+   "sha256": "af0e55ed42675d7665597e36b45dedba6d5e7173a24a9c7fd7ee11d53a3e1247",
+   "bytes": 183915,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/78efe523eca29d587b1df71429455fc5.png": {
+   "sha256": "ceb6a3930e88158f6bd3b274b5b33408150109e385f1d97d1a71ea38eeae7675",
+   "bytes": 164477,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/4b60788ce426c052252209812f15a1d7.png": {
+   "sha256": "fafda74bf075b6e6a17a6b835e4df0b1057356c41103d6c51b4fda3be6296f58",
+   "bytes": 175317,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20250317/82119cb875f4481f9f6ae50af4a68e79.png": {
+   "sha256": "8e9836803fc7dfd774f38af9b9da05a8239cd94956feadfb3ce0ed6733d09712",
+   "bytes": 1409222,
+   "dim": [
+    1080,
+    1080
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/13bb5f590f4e7352d92f010c1058c8f9.png": {
+   "sha256": "80792b399c959b94bdf157340bab16e94e402df2e774238b26f5eee8d95d4fa5",
+   "bytes": 194951,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240924/35fc2b6e160a4bb7bcc6fb9b7b04e454.webp": {
+   "sha256": "6e800b3767ccb04459f7c326d4561845aebfd15c115cfbe7be4d7bab8e69a8b0",
+   "bytes": 122696,
+   "dim": [
+    880,
+    460
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/9ee43e31e71082ee9c45af55733b26e7.png": {
+   "sha256": "250dbc7c3309d41e334bf1bbef02f08e7ac7ae6afa51f91c13e298af98e72a95",
+   "bytes": 68702,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/9a5541ab339f5e96cebecc8f8f0b08bb.png": {
+   "sha256": "3ca8b34994ec85f6fa683f6fcabd24f7cc4f334f1acace696f170ef4ff9af75a",
+   "bytes": 128658,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/cf4e17089c189b3cf9e62b6189881dda.png": {
+   "sha256": "0c3f88f66d51cf79110ff57fe2e4d851763d16f336bb02509a62fa89b83d7cc4",
+   "bytes": 110893,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240924/c640a438a1f13716db8097df0834e08d.webp": {
+   "sha256": "6eeeaa6b465281094767aed0275d7fe94a573d3010d59147441e8499318cee0c",
+   "bytes": 61422,
+   "dim": [
+    880,
+    460
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20250423/a94453a49a993083f44941584f5a9680.webp": {
+   "sha256": "a370473b335fbcf65a5bb4d317669efd0b40c278f0dfb5f42719903f176654d7",
+   "bytes": 18220,
+   "dim": [
+    600,
+    600
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/bc830967d6c3615ffc348020ebf356a1.png": {
+   "sha256": "92fd12d091e1ae1a3d51cd2bfb269bf61ab9bd0a5ff30236da452abaf4681c5c",
+   "bytes": 89316,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/e3aa6b4abdb2d8c490fd563cf7c2f480.png": {
+   "sha256": "21d71d3ca83a06b3defe8f3dd4f75498a7df435cd7f8502804bbd5844c4b9b3f",
+   "bytes": 129600,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/83baf66ddf84225e4bca0d3559637368.png": {
+   "sha256": "a83e17159a520c1105ecb46928247535092d5dcd324a3786aaf732ba6c40ee5e",
+   "bytes": 151365,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240924/4a6aa79a25b64ca7601e575e07682bdc.webp": {
+   "sha256": "b251ccd0eab640cfe1ebf9e253c78cd60c68194c279ddac8ecb8d8e6db4875d8",
+   "bytes": 115672,
+   "dim": [
+    880,
+    460
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20260204/d8391ed4b553f338448b505d6fe2f2e6.png": {
+   "sha256": "0afb65818de0f47708d1a1539804908298b2500d4f8af48cb5eeb642f97110ea",
+   "bytes": 437490,
+   "dim": [
+    1080,
+    1082
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20260129/6242edc93a7f3fcdd72a3bb068d73049.jpg": {
+   "sha256": "54be064fc3753be66edb9019da7b2b8f244975c43c7f47be97fc6adb400a6816",
+   "bytes": 1164021,
+   "dim": [
+    2574,
+    2282
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/43e4605c779be32f45e1b731ad58c963.png": {
+   "sha256": "77ac60993650cbd6a9b187a1f9e409e0e909d7f677c5ae40570765bf9e8526ec",
+   "bytes": 291624,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/1ba644db6b28772410750958248c8ee8.png": {
+   "sha256": "ecd7a5431a671aaf75e9ba00409c436eedee7e67cad8d72c1f24395f600ddefa",
+   "bytes": 181871,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/1b2c3a1f96500013a6f2cb2a142008da.png": {
+   "sha256": "8e08f6d5f49df459c397518739caaeebbbd63948f1ed05eedd42237ad43d9522",
+   "bytes": 146586,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/587bf759998fa9b4101a61fccf3d610a.png": {
+   "sha256": "5ba68ca51ab9227c6e8f8cc62dc461d45342f3a55d3a65cc271018194a5a5527",
+   "bytes": 176456,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/29f0e0898814a05dd561b1c98b578f5c.png": {
+   "sha256": "9da557f2be853b9dc234cf59b2db72d48d43e63b7505510b3477f6428cd3ce4f",
+   "bytes": 143265,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/8d4c931784ac49543137de8aeda5c76f.png": {
+   "sha256": "5a9b069f0c0e2209222e90c5831b5be4b48987de694bde828ef66400a5daf43e",
+   "bytes": 204268,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/db323c0313094217d0dbec6ef4b2d5fd.png": {
+   "sha256": "b5e96f6ccaa93c3e76c77ce69d677dfd5f11299ad2794acf299ae7f9a2206aff",
+   "bytes": 97174,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20250317/ff13b74cf727f96c877c7f14ec9328c5.png": {
+   "sha256": "94b7c5c4cb741fbb70f280dfbb5f2c1ba1ebf7a470b5f60de86eb6f217ea23c3",
+   "bytes": 248497,
+   "dim": [
+    1200,
+    627
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/4b98fd53b1bc59990ab13cda56b9b9f5.png": {
+   "sha256": "5d572e6b06479cd53c3279fdbe3eb4e25bdbc28f79d2ee5eb86c92ce55374ef1",
+   "bytes": 73393,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/1ffef3b36282ff92e73e0c906d229e16.png": {
+   "sha256": "4409d5f51ec288b58152b52ac4066b1c2ea39cb3ddcc76e91d602408f5953e88",
+   "bytes": 79788,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/ff1e8eb21cee59c0c6492580ca0f776a.png": {
+   "sha256": "7943bbac3829d362cb5b03f23c43acda296c78c78a88e5a1fec8f16da3f8f84b",
+   "bytes": 69475,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/f345af61c4ce60788074fa48adfe1a95.png": {
+   "sha256": "38f34698e0e70df4ace86f5b04f078c6d44c917ce7c0d288e41d157ab7f57b85",
+   "bytes": 91373,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/b5d9859a4fd6e2fd673a9f82425e282c.png": {
+   "sha256": "f7f777a034f7bc7a4587730e3f8ed66106dbae7b8f1847c3bc511b0a6f11d736",
+   "bytes": 82440,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/adb2ca5081577146acd75cdbbca01429.png": {
+   "sha256": "44ad97e14a8fc339ee5990e89d523789320676b078e9abfbe516a13fd8abeea7",
+   "bytes": 74364,
+   "dim": [
+    700,
+    700
+   ]
+  },
+  "https://img03.71360.com/w3/1km62k/20240910/a5cdbd2a6b0f92ce5c8611d694b91da1.png": {
+   "sha256": "0e45e001f6817e9faa7b2f91bc2cd7b99f8b818475d99c9e4dd28764f74ca582",
+   "bytes": 62448,
+   "dim": [
+    700,
+    700
+   ]
+  }
+ },
+ "products": [
+  {
+   "id": "product-2340",
+   "name": "Metash V-5000 Visible Spectrophotometer",
+   "model": "V-5000",
+   "sourcePage": "https://www.metashcorp.com/V-5000-Visible-Spectrophotometer.html",
+   "sourceTitle": "V-5000 Visible Spectrophotometer",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Visible Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/a5cdbd2a6b0f92ce5c8611d694b91da1.png",
+   "image": "/images/products/product-2340.jpg",
+   "specRows": 18,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2341",
+   "name": "Metash V-5100 Visible Spectrophotometer",
+   "model": "V-5100",
+   "sourcePage": "https://www.metashcorp.com/V-5100-UV-5100-Visible-Spectrophotometer.html",
+   "sourceTitle": "V-5100/UV-5100 Visible Spectrophotometer",
+   "pageModelColumn": "V-5100",
+   "subcategory": "Spektroskopi",
+   "productType": "Visible Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/adb2ca5081577146acd75cdbbca01429.png",
+   "image": "/images/products/product-2341.jpg",
+   "specRows": 20,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2342",
+   "name": "Metash UV-5100 UV-Vis Spectrophotometer",
+   "model": "UV-5100",
+   "sourcePage": "https://www.metashcorp.com/V-5100-UV-5100-Visible-Spectrophotometer.html",
+   "sourceTitle": "V-5100/UV-5100 Visible Spectrophotometer",
+   "pageModelColumn": "UV-5100",
+   "subcategory": "Spektroskopi",
+   "productType": "Single Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/adb2ca5081577146acd75cdbbca01429.png",
+   "image": "/images/products/product-2342.jpg",
+   "specRows": 20,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2343",
+   "name": "Metash V-5800 Visible Spectrophotometer",
+   "model": "V-5800",
+   "sourcePage": "https://www.metashcorp.com/V-5800-UV-5800-Visible-Spectrophotometer.html",
+   "sourceTitle": "V-5800/UV-5800 Visible Spectrophotometer",
+   "pageModelColumn": "V-5800",
+   "subcategory": "Spektroskopi",
+   "productType": "Visible Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/b5d9859a4fd6e2fd673a9f82425e282c.png",
+   "image": "/images/products/product-2343.jpg",
+   "specRows": 17,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2344",
+   "name": "Metash UV-5800 UV-Vis Spectrophotometer",
+   "model": "UV-5800",
+   "sourcePage": "https://www.metashcorp.com/V-5800-UV-5800-Visible-Spectrophotometer.html",
+   "sourceTitle": "V-5800/UV-5800 Visible Spectrophotometer",
+   "pageModelColumn": "UV-5800",
+   "subcategory": "Spektroskopi",
+   "productType": "UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/b5d9859a4fd6e2fd673a9f82425e282c.png",
+   "image": "/images/products/product-2344.jpg",
+   "specRows": 17,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2345",
+   "name": "Metash UV-6000 UV-Vis Spectrophotometer",
+   "model": "UV-6000",
+   "sourcePage": "https://www.metashcorp.com/UV-6000-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-6000 UV Visible Spectrophotometer",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/f345af61c4ce60788074fa48adfe1a95.png",
+   "image": "/images/products/product-2345.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2346",
+   "name": "Metash UV-6100 UV-Vis Spectrophotometer",
+   "model": "UV-6100",
+   "sourcePage": "https://www.metashcorp.com/UV-6100-series-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-6100 series UV Visible Spectrophotometer",
+   "pageModelColumn": "UV-6100",
+   "subcategory": "Spektroskopi",
+   "productType": "UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/ff1e8eb21cee59c0c6492580ca0f776a.png",
+   "image": "/images/products/product-2346.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2347",
+   "name": "Metash UV-6100A UV-Vis Spectrophotometer",
+   "model": "UV-6100A",
+   "sourcePage": "https://www.metashcorp.com/UV-6100-series-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-6100 series UV Visible Spectrophotometer",
+   "pageModelColumn": "UV-6100A",
+   "subcategory": "Spektroskopi",
+   "productType": "UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/ff1e8eb21cee59c0c6492580ca0f776a.png",
+   "image": "/images/products/product-2347.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2348",
+   "name": "Metash UV-6100S UV-Vis Spectrophotometer",
+   "model": "UV-6100S",
+   "sourcePage": "https://www.metashcorp.com/UV-6100-series-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-6100 series UV Visible Spectrophotometer",
+   "pageModelColumn": "UV-6100S",
+   "subcategory": "Spektroskopi",
+   "productType": "UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/ff1e8eb21cee59c0c6492580ca0f776a.png",
+   "image": "/images/products/product-2348.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2349",
+   "name": "Metash UV-9000 Double Beam UV-Vis Spectrophotometer",
+   "model": "UV-9000",
+   "sourcePage": "https://www.metashcorp.com/UV-9000-series-Double-Beam-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-9000 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "UV-9000",
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/1ffef3b36282ff92e73e0c906d229e16.png",
+   "image": "/images/products/product-2349.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2350",
+   "name": "Metash UV-9000A Double Beam UV-Vis Spectrophotometer",
+   "model": "UV-9000A",
+   "sourcePage": "https://www.metashcorp.com/UV-9000-series-Double-Beam-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-9000 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "UV-9000A",
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/1ffef3b36282ff92e73e0c906d229e16.png",
+   "image": "/images/products/product-2350.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2351",
+   "name": "Metash UV-9000S Double Beam UV-Vis Spectrophotometer",
+   "model": "UV-9000S",
+   "sourcePage": "https://www.metashcorp.com/UV-9000-series-Double-Beam-UV-Visible-Spectrophotometer.html",
+   "sourceTitle": "UV-9000 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "UV-9000S",
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/1ffef3b36282ff92e73e0c906d229e16.png",
+   "image": "/images/products/product-2351.jpg",
+   "specRows": 16,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2352",
+   "name": "Metash X6 Single Beam UV-Vis Spectrophotometer",
+   "model": "X6",
+   "sourcePage": "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "sourceTitle": "X6 Single Beam/X8 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "X6",
+   "subcategory": "Spektroskopi",
+   "productType": "Single Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/4b98fd53b1bc59990ab13cda56b9b9f5.png",
+   "image": "/images/products/product-2352.jpg",
+   "specRows": 17,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2353",
+   "name": "Metash X8 Double Beam UV-Vis Spectrophotometer",
+   "model": "X8",
+   "sourcePage": "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "sourceTitle": "X6 Single Beam/X8 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "X8",
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/4b98fd53b1bc59990ab13cda56b9b9f5.png",
+   "image": "/images/products/product-2353.jpg",
+   "specRows": 17,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2354",
+   "name": "Metash X8A Double Beam UV-Vis Spectrophotometer",
+   "model": "X8A",
+   "sourcePage": "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "sourceTitle": "X6 Single Beam/X8 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "X8A",
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/4b98fd53b1bc59990ab13cda56b9b9f5.png",
+   "image": "/images/products/product-2354.jpg",
+   "specRows": 17,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2355",
+   "name": "Metash X8S Double Beam UV-Vis Spectrophotometer",
+   "model": "X8S",
+   "sourcePage": "https://www.metashcorp.com/X6-X8-single-beam-uv-visible-spectrophotometer.html",
+   "sourceTitle": "X6 Single Beam/X8 series Double Beam UV Visible Spectrophotometer",
+   "pageModelColumn": "X8S",
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/4b98fd53b1bc59990ab13cda56b9b9f5.png",
+   "image": "/images/products/product-2355.jpg",
+   "specRows": 17,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2356",
+   "name": "Metash Q6 Double Beam UV-Vis Spectrophotometer (PMT)",
+   "model": "Q6",
+   "sourcePage": "https://www.metashcorp.com/Q6-double-beam-uv-spectrometer.html",
+   "sourceTitle": "Q6 Double Beam UV Visible Spectrophotometer with PMT detector",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Double Beam UV-Vis Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/db323c0313094217d0dbec6ef4b2d5fd.png",
+   "image": "/images/products/product-2356.jpg",
+   "specRows": 14,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2357",
+   "name": "Metash 50 mm Quartz Cuvette (5 cm)",
+   "model": "50 mm Quartz Cuvette (5 cm)",
+   "sourcePage": "https://www.metashcorp.com/5cm-spectrometer-cuvette.html",
+   "sourceTitle": "5cm cuvette",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Cuvette",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Semua model spektrofotometer Metash (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/43e4605c779be32f45e1b731ad58c963.png",
+   "image": "/images/products/product-2357.jpg",
+   "specRows": 4,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2358",
+   "name": "Metash Micro Cuvette Holder",
+   "model": "Micro Cuvette Holder",
+   "sourcePage": "https://www.metashcorp.com/micro-cuvette-holder.html",
+   "sourceTitle": "Holder for micro cuvette",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Spectrophotometer Accessories",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Spektrofotometer Metash seri 5, 6, 8, 9 dan X (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/1ba644db6b28772410750958248c8ee8.png",
+   "image": "/images/products/product-2358.jpg",
+   "specRows": 2,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2359",
+   "name": "Metash Test Tube Holder for Spectrophotometer",
+   "model": "Test Tube Holder for Spectrophotometer",
+   "sourcePage": "https://www.metashcorp.com/lab-test-tube-holder.html",
+   "sourceTitle": "Holder for test tube",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Spectrophotometer Accessories",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Spektrofotometer Metash seri 5, 6, 8, 9 dan X (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/1b2c3a1f96500013a6f2cb2a142008da.png",
+   "image": "/images/products/product-2359.jpg",
+   "specRows": 2,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2360",
+   "name": "Metash Glass/Film Holder (Fixed Angle)",
+   "model": "Glass/Film Holder (Fixed Angle)",
+   "sourcePage": "https://www.metashcorp.com/spectrophotometer-glass-holder.html",
+   "sourceTitle": "Holder for glass/film(angle fixed)",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Spectrophotometer Accessories",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Spektrofotometer Metash seri 5, 6, 8, 9 dan X (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/587bf759998fa9b4101a61fccf3d610a.png",
+   "image": "/images/products/product-2360.jpg",
+   "specRows": 5,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2361",
+   "name": "Metash Rotating Film Holder (Adjustable Angle)",
+   "model": "Rotating Film Holder (Adjustable Angle)",
+   "sourcePage": "https://www.metashcorp.com/spectrophotometer-film-holder.html",
+   "sourceTitle": "Holder for film(angle adjustable)",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Spectrophotometer Accessories",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Spektrofotometer Metash seri 5, 6, 8, 9 dan X (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/8d4c931784ac49543137de8aeda5c76f.png",
+   "image": "/images/products/product-2361.jpg",
+   "specRows": 4,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2362",
+   "name": "Metash Integrating Sphere Reflection Accessory",
+   "model": "Integrating Sphere Reflection Accessory",
+   "sourcePage": "https://www.metashcorp.com/spectrophotometer-reflection-accessory.html",
+   "sourceTitle": "Reflection accessory",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Spectrophotometer Accessories",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Spektrofotometer Metash seri 6, 8, 9 dan X (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/29f0e0898814a05dd561b1c98b578f5c.png",
+   "image": "/images/products/product-2362.jpg",
+   "specRows": 5,
+   "sourceCategory": "UV/Visible Spectrophotometer"
+  },
+  {
+   "id": "product-2363",
+   "name": "Metash TOC-1500 Total Organic Carbon Analyzer",
+   "model": "TOC-1500",
+   "sourcePage": "https://www.metashcorp.com/TOC-1700-toc-total-organic-carbon-analyzer.html",
+   "sourceTitle": "TOC-1500/TOC-1700 (Online) Total Organic Carbon Analyzer",
+   "pageModelColumn": "TOC-1500",
+   "subcategory": "Instrumen Analitik",
+   "productType": "TOC Analyzer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20260129/6242edc93a7f3fcdd72a3bb068d73049.jpg",
+   "image": "/images/products/product-2363.jpg",
+   "specRows": 9,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2364",
+   "name": "Metash TOC-1700 Online Total Organic Carbon Analyzer",
+   "model": "TOC-1700",
+   "sourcePage": "https://www.metashcorp.com/TOC-1700-toc-total-organic-carbon-analyzer.html",
+   "sourceTitle": "TOC-1500/TOC-1700 (Online) Total Organic Carbon Analyzer",
+   "pageModelColumn": "TOC-1700 (online)",
+   "subcategory": "Instrumen Analitik",
+   "productType": "Online TOC Analyzer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20260129/6242edc93a7f3fcdd72a3bb068d73049.jpg",
+   "image": "/images/products/product-2364.jpg",
+   "specRows": 9,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2365",
+   "name": "Metash TOC-3000 Total Organic Carbon Analyzer",
+   "model": "TOC-3000",
+   "sourcePage": "https://www.metashcorp.com/TOC-3000-total-organic-carbon-analyzer.html",
+   "sourceTitle": "TOC-3000 Total Organic Carbon Analyzer",
+   "pageModelColumn": null,
+   "subcategory": "Instrumen Analitik",
+   "productType": "TOC Analyzer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20260204/d8391ed4b553f338448b505d6fe2f2e6.png",
+   "image": "/images/products/product-2365.jpg",
+   "specRows": 12,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2366",
+   "name": "Metash TOC-5000 RN Total Organic Carbon Analyzer",
+   "model": "TOC-5000 RN",
+   "sourcePage": "https://www.metashcorp.com/TOC-5000-total-organic-carbon-analyzer.html",
+   "sourceTitle": "TOC-5000 RN/RD Total Organic Carbon Analyzer",
+   "pageModelColumn": "TOC-5000 RN",
+   "subcategory": "Instrumen Analitik",
+   "productType": "TOC Analyzer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/83baf66ddf84225e4bca0d3559637368.png",
+   "image": "/images/products/product-2366.jpg",
+   "specRows": 14,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2367",
+   "name": "Metash TOC-5000 RD Total Organic Carbon Analyzer",
+   "model": "TOC-5000 RD",
+   "sourcePage": "https://www.metashcorp.com/TOC-5000-total-organic-carbon-analyzer.html",
+   "sourceTitle": "TOC-5000 RN/RD Total Organic Carbon Analyzer",
+   "pageModelColumn": "TOC- 5000 RD",
+   "subcategory": "Instrumen Analitik",
+   "productType": "TOC Analyzer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/83baf66ddf84225e4bca0d3559637368.png",
+   "image": "/images/products/product-2367.jpg",
+   "specRows": 14,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2368",
+   "name": "Metash AS-W20 Liquid Autosampler for TOC Analyzer",
+   "model": "AS-W20",
+   "sourcePage": "https://www.metashcorp.com/AS-W20-autosampler.html",
+   "sourceTitle": "AS-W20 Autosampler",
+   "pageModelColumn": null,
+   "subcategory": "Instrumen Analitik",
+   "productType": "TOC Analyzer Autosampler",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Semua TOC analyzer Metash (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/e3aa6b4abdb2d8c490fd563cf7c2f480.png",
+   "image": "/images/products/product-2368.jpg",
+   "specRows": 8,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2369",
+   "name": "Metash AS-S200 Solid Sample Module for TOC-5000",
+   "model": "AS-S200",
+   "sourcePage": "https://www.metashcorp.com/AS-S200-autosampler.html",
+   "sourceTitle": "AS-S200 Autosampler",
+   "pageModelColumn": null,
+   "subcategory": "Instrumen Analitik",
+   "productType": "TOC Analyzer Autosampler",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "TOC-5000 RN/RD (menurut halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/bc830967d6c3615ffc348020ebf356a1.png",
+   "image": "/images/products/product-2369.jpg",
+   "specRows": 13,
+   "sourceCategory": "Total Organic Carbon Analyzer"
+  },
+  {
+   "id": "product-2370",
+   "name": "Metash MWD-610-T6 Microwave Digestion System (6 Vessel)",
+   "model": "MWD-610-T6",
+   "sourcePage": "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "sourceTitle": "MWD-610 Series Microwave Digestion System",
+   "pageModelColumn": "MWD-610-T6",
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20250423/a94453a49a993083f44941584f5a9680.webp",
+   "image": "/images/products/product-2370.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2371",
+   "name": "Metash MWD-610-T8 Microwave Digestion System (8 Vessel)",
+   "model": "MWD-610-T8",
+   "sourcePage": "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "sourceTitle": "MWD-610 Series Microwave Digestion System",
+   "pageModelColumn": "MWD-610-T8",
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20250423/a94453a49a993083f44941584f5a9680.webp",
+   "image": "/images/products/product-2371.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2372",
+   "name": "Metash MWD-610-T10 Microwave Digestion System (10 Vessel)",
+   "model": "MWD-610-T10",
+   "sourcePage": "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "sourceTitle": "MWD-610 Series Microwave Digestion System",
+   "pageModelColumn": "MWD-610-T10",
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20250423/a94453a49a993083f44941584f5a9680.webp",
+   "image": "/images/products/product-2372.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2373",
+   "name": "Metash MWD-610-T12 Microwave Digestion System (12 Vessel)",
+   "model": "MWD-610-T12",
+   "sourcePage": "https://www.metashcorp.com/MWD-610-microwave-digestion-system.html",
+   "sourceTitle": "MWD-610 Series Microwave Digestion System",
+   "pageModelColumn": "MWD-610-T12",
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20250423/a94453a49a993083f44941584f5a9680.webp",
+   "image": "/images/products/product-2373.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2374",
+   "name": "Metash MWD-650 Microwave Digestion System (12 Vessel)",
+   "model": "MWD-650",
+   "sourcePage": "https://www.metashcorp.com/MWD-650-MWD-700-microwave-digestion-system.html",
+   "sourceTitle": "MWD-650/MWD-700 Microwave Digestion System",
+   "pageModelColumn": "MWD-650",
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/cf4e17089c189b3cf9e62b6189881dda.png",
+   "image": "/images/products/product-2374.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2375",
+   "name": "Metash MWD-700 Microwave Digestion System (18 Vessel)",
+   "model": "MWD-700",
+   "sourcePage": "https://www.metashcorp.com/MWD-650-MWD-700-microwave-digestion-system.html",
+   "sourceTitle": "MWD-650/MWD-700 Microwave Digestion System",
+   "pageModelColumn": "MWD-700",
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/cf4e17089c189b3cf9e62b6189881dda.png",
+   "image": "/images/products/product-2375.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2376",
+   "name": "Metash MWD-800 Microwave Digestion System (40 Vessel)",
+   "model": "MWD-800",
+   "sourcePage": "https://www.metashcorp.com/MWD-800-microwave-digestion-system.html",
+   "sourceTitle": "MWD-800 Microwave Digestion System",
+   "pageModelColumn": null,
+   "subcategory": "Alat Pemanas",
+   "productType": "Microwave Digestion System",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/cf4e17089c189b3cf9e62b6189881dda.png",
+   "image": "/images/products/product-2376.jpg",
+   "specRows": 14,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2377",
+   "name": "Metash SPH-1 Digestion Heating Block (12 Positions)",
+   "model": "SPH-1",
+   "sourcePage": "https://www.metashcorp.com/SPH-series-heating-block.html",
+   "sourceTitle": "SPH series-Heating Blocks",
+   "pageModelColumn": "SPH-1",
+   "subcategory": "Alat Pemanas",
+   "productType": "Digestion Heating Block",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/9ee43e31e71082ee9c45af55733b26e7.png",
+   "image": "/images/products/product-2377.jpg",
+   "specRows": 8,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2378",
+   "name": "Metash SPH-2 Digestion Heating Block (20 Positions)",
+   "model": "SPH-2",
+   "sourcePage": "https://www.metashcorp.com/SPH-series-heating-block.html",
+   "sourceTitle": "SPH series-Heating Blocks",
+   "pageModelColumn": "SPH-2",
+   "subcategory": "Alat Pemanas",
+   "productType": "Digestion Heating Block",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/9ee43e31e71082ee9c45af55733b26e7.png",
+   "image": "/images/products/product-2378.jpg",
+   "specRows": 8,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2379",
+   "name": "Metash SPH-3 Digestion Heating Block (42 Positions)",
+   "model": "SPH-3",
+   "sourcePage": "https://www.metashcorp.com/SPH-series-heating-block.html",
+   "sourceTitle": "SPH series-Heating Blocks",
+   "pageModelColumn": "SPH-3",
+   "subcategory": "Alat Pemanas",
+   "productType": "Digestion Heating Block",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/9ee43e31e71082ee9c45af55733b26e7.png",
+   "image": "/images/products/product-2379.jpg",
+   "specRows": 8,
+   "sourceCategory": "Microwave Digestion System"
+  },
+  {
+   "id": "product-2380",
+   "name": "Metash B-560 Biophotometer (Nano UV-Vis Spectrophotometer)",
+   "model": "B-560",
+   "sourcePage": "https://www.metashcorp.com/b-560-biophotometer.html",
+   "sourceTitle": "B-560 Biophotometer",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Microvolume Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20260128/a262be4d63a4dfeef059c3ce74f4e0b1.png",
+   "image": "/images/products/product-2380.jpg",
+   "specRows": 12,
+   "sourceCategory": "Biophotometer"
+  },
+  {
+   "id": "product-2381",
+   "name": "Metash B-600 Biophotometer (Nano & Cuvette UV-Vis Spectrophotometer)",
+   "model": "B-600",
+   "sourcePage": "https://www.metashcorp.com/B-600-biological-photometer.html",
+   "sourceTitle": "B-600 Biophotometer Nano UV Visible Spectrophotometer",
+   "pageModelColumn": null,
+   "subcategory": "Spektroskopi",
+   "productType": "Microvolume & Cuvette Spectrophotometer",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/32b88b6bbdc1e7e7e2afe04fb8a18b34.png",
+   "image": "/images/products/product-2381.jpg",
+   "specRows": 20,
+   "sourceCategory": "Biophotometer"
+  },
+  {
+   "id": "product-2382",
+   "name": "Metash C5050 Benchtop High Speed Centrifuge",
+   "model": "C5050",
+   "sourcePage": "https://www.metashcorp.com/C5050-C5050R-benchtop-high-speed-centrifuge.html",
+   "sourceTitle": "C5050 Benchtop High Speed Centrifuge/C5050R Benchtop Refrigerated Centrifuge",
+   "pageModelColumn": "C5050",
+   "subcategory": "Sentrifugasi",
+   "productType": "High Speed Centrifuge",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/13bb5f590f4e7352d92f010c1058c8f9.png",
+   "image": "/images/products/product-2382.jpg",
+   "specRows": 13,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2383",
+   "name": "Metash C5050R Benchtop Refrigerated Centrifuge",
+   "model": "C5050R",
+   "sourcePage": "https://www.metashcorp.com/C5050-C5050R-benchtop-high-speed-centrifuge.html",
+   "sourceTitle": "C5050 Benchtop High Speed Centrifuge/C5050R Benchtop Refrigerated Centrifuge",
+   "pageModelColumn": "C5050R",
+   "subcategory": "Sentrifugasi",
+   "productType": "Refrigerated Centrifuge",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/13bb5f590f4e7352d92f010c1058c8f9.png",
+   "image": "/images/products/product-2383.jpg",
+   "specRows": 14,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2384",
+   "name": "Metash C5080 Benchtop High Speed Centrifuge",
+   "model": "C5080",
+   "sourcePage": "https://www.metashcorp.com/C5080-C5080R-benchtop-refrigerated-centrifuge.html",
+   "sourceTitle": "C5080 Benchtop High Speed Centrifuge/C5080R Benchtop Refrigerated Centrifuge",
+   "pageModelColumn": "C5080",
+   "subcategory": "Sentrifugasi",
+   "productType": "High Speed Centrifuge",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/4b60788ce426c052252209812f15a1d7.png",
+   "image": "/images/products/product-2384.jpg",
+   "specRows": 13,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2385",
+   "name": "Metash C5080R Benchtop Refrigerated Centrifuge",
+   "model": "C5080R",
+   "sourcePage": "https://www.metashcorp.com/C5080-C5080R-benchtop-refrigerated-centrifuge.html",
+   "sourceTitle": "C5080 Benchtop High Speed Centrifuge/C5080R Benchtop Refrigerated Centrifuge",
+   "pageModelColumn": "C5080R",
+   "subcategory": "Sentrifugasi",
+   "productType": "Refrigerated Centrifuge",
+   "accessory": false,
+   "warranty": true,
+   "compatibility": null,
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/4b60788ce426c052252209812f15a1d7.png",
+   "image": "/images/products/product-2385.jpg",
+   "specRows": 14,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2386",
+   "name": "Metash C5050RA2P24 Centrifuge Rotor (24 × 2/1,5 mL)",
+   "model": "C5050RA2P24",
+   "sourcePage": "https://www.metashcorp.com/C5050RA2P24-benchtop-centrifuge-accessories.html",
+   "sourceTitle": "C5050RA2P24",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "C5050/C5050R (dinyatakan pada halaman produsen)",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/78efe523eca29d587b1df71429455fc5.png",
+   "image": "/images/products/product-2386.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2387",
+   "name": "Metash C5050RA5/5TP8/8 Centrifuge Rotor (16 × 5 mL)",
+   "model": "C5050RA5/5TP8/8",
+   "sourcePage": "https://www.metashcorp.com/C5050RA5-5TP8-general-centrifuge-accessories.html",
+   "sourceTitle": "C5050RA5/5TP8/8",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5050 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240910/5b9f7152796c5e54a7b11a82054117a2.png",
+   "image": "/images/products/product-2387.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2388",
+   "name": "Metash C5050RA0.2TP32 Centrifuge Rotor (32 × 0,2 mL)",
+   "model": "C5050RA0.2TP32",
+   "sourcePage": "https://www.metashcorp.com/C5050RA0-2TP32-refrigerated-centrifuge-accessories.html",
+   "sourceTitle": "C5050RA0.2TP32",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5050 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240919/e26f281530ba21898a295825c31a1c80.png",
+   "image": "/images/products/product-2388.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2389",
+   "name": "Metash C5050RA0.5T/2P24/24 Centrifuge Rotor (24 × 2 mL dan 24 × 0,5 mL)",
+   "model": "C5050RA0.5T/2P24/24",
+   "sourcePage": "https://www.metashcorp.com/accessories-of-centrifuge.html",
+   "sourceTitle": "C5050RA0.5T/2P24/24",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5050 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240919/2ae57585bb1f3da76e5d5e74ae18cab8.png",
+   "image": "/images/products/product-2389.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2390",
+   "name": "Metash C5050RA5P18 Centrifuge Rotor (18 × 5 mL)",
+   "model": "C5050RA5P18",
+   "sourcePage": "https://www.metashcorp.com/accessories-for-centrifuge.html",
+   "sourceTitle": "C5050RA5P18",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5050 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240919/0829ba8b6dd56452180261c9aebaead2.png",
+   "image": "/images/products/product-2390.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2391",
+   "name": "Metash C5080RAP24 Centrifuge Rotor (24 × 2/1,5 mL)",
+   "model": "C5080RAP24",
+   "sourcePage": "https://www.metashcorp.com/high-speed-centrifuge-accessories.html",
+   "sourceTitle": "C5080RAP24",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5080 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240919/2ae57585bb1f3da76e5d5e74ae18cab8.png",
+   "image": "/images/products/product-2391.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2392",
+   "name": "Metash C5080RA50TP6 Centrifuge Rotor (6 × 50 mL)",
+   "model": "C5080RA50TP6",
+   "sourcePage": "https://www.metashcorp.com/benchtop-high-speed-centrifuge-accessories.html",
+   "sourceTitle": "C5080RA50TP6",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5080 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240919/97b4ac771020ff3c57e028cbcc683be9.png",
+   "image": "/images/products/product-2392.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  },
+  {
+   "id": "product-2393",
+   "name": "Metash C5080RA2P48 Centrifuge Rotor (48 × 2 mL)",
+   "model": "C5080RA2P48",
+   "sourcePage": "https://www.metashcorp.com/ultraspeed-centrifuge-accessories.html",
+   "sourceTitle": "C5080RA2P48",
+   "pageModelColumn": null,
+   "subcategory": "Sentrifugasi",
+   "productType": "Centrifuge Rotor & Adapter",
+   "accessory": true,
+   "warranty": false,
+   "compatibility": "Tidak dinyatakan pada halaman sumber; kode model berawalan C5080 — konfirmasi ke produsen/distributor",
+   "brochure": null,
+   "documentStatus": "Tidak ada brosur/datasheet publik (halaman Download kosong, tidak ada PDF di halaman produk)",
+   "imageSource": "https://img03.71360.com/w3/1km62k/20240919/1ecf65fc52abc0f37821b5586b618c28.png",
+   "image": "/images/products/product-2393.jpg",
+   "specRows": 5,
+   "sourceCategory": "Centrifuge"
+  }
+ ]
+}

@@ -65,7 +65,7 @@ type ProductCardProps = {
 };
 
 /**
- * Kartu produk katalog - dipakai di beranda, grid Artha Labs, halaman kategori,
+ * Kartu produk katalog - dipakai di beranda, grid Artha Labs,
  * dan section Produk Terkait. Tampilan sejak Tahap R3A: border tipis tanpa
  * bayangan, foto utuh di ubin abu muda, model memakai huruf mono, harga dan
  * status dalam satu baris.

@@ -37,8 +37,8 @@ export function ProductHeader({ product }: { product: Product }) {
     <section className="border-b border-line bg-surface">
       <Container width="wide" className="py-8 lg:py-12">
         {/* Breadcrumb: Home / Artha Labs / Kategori / Subkategori / Produk.
-            Kategori & subkategori hanya ditautkan bila halamannya ada
-            (lihat lib/data/category-pages.ts). */}
+            Kategori & subkategori membuka katalog /artha-labs yang langsung
+            tersaring (lihat categoryHref di lib/data/category-pages.ts). */}
         <Breadcrumb
           items={[
             { label: "Beranda", href: "/" },

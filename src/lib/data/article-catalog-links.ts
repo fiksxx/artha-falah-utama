@@ -1,9 +1,8 @@
 import { activities } from "@/lib/data/activities";
 import {
   categoryPages,
-  subcategoryPages,
   type CategoryPage,
-  type SubcategoryPage,
+  type SubcategoryEntry,
 } from "@/lib/data/category-pages";
 import type { Activity, Product, ProductCategory } from "@/types";
 
@@ -21,7 +20,7 @@ import type { Activity, Product, ProductCategory } from "@/types";
  * category / subcategory = nama persis seperti di lib/data/categories.ts.
  * productType = pola (regex) jenis produk untuk memilih kartu produk yang paling
  *   relevan, mis. /pH/ untuk artikel pH meter. Kosong = semua produk subkategori.
- * Tanpa `subcategory` -> blok hanya menautkan halaman kategori (tanpa kartu produk).
+ * Tanpa `subcategory` -> blok hanya menautkan katalog tersaring ke kategori (tanpa kartu produk).
  */
 type ArticleCatalogLink = {
   category: ProductCategory;
@@ -123,6 +122,22 @@ const articleCatalogLinks: Record<string, ArticleCatalogLink> = {
     productType: /moisture (analyzer|balance)/i,
   },
   "air-untuk-laboratorium": { category: "Alat Lab", subcategory: "Pemurnian Air" },
+  // Artikel tambahan November 2026
+  "memilih-mikropipet-dan-tip-sesuai-sifat-cairan": PIPETTE,
+  "jenis-jenis-centrifuge-dan-fungsinya": CENTRIFUGE,
+  "kelas-anak-timbang-dan-pemeriksaan-harian-timbangan": BALANCE,
+  "merawat-dan-membersihkan-elektroda-ph-meter": PH_METER,
+  "mengenal-chemistry-analyzer-dan-prinsip-kerjanya": {
+    category: "Alat Kesehatan",
+    subcategory: "Alat Laboratorium Klinik",
+    productType: /Chemistry/i,
+  },
+  "jenis-autoklaf-dan-fungsinya": AUTOCLAVE,
+  "tips-memilih-reagen-laboratorium-berdasarkan-grade": {
+    category: "Reagen",
+    subcategory: "Reagen Analitik",
+    productType: /Pelarut (HPLC|LC-MS)|Asam Analitik/,
+  },
   "menyimpan-reagen-suhu-cahaya-dan-masa-simpan": { category: "Reagen" },
 };
 
@@ -131,14 +146,14 @@ const PRODUCTS_PER_ARTICLE = 3;
 
 export type ArticleCatalogBlock = {
   category: CategoryPage;
-  /** Halaman subkategori tujuan (kosong bila blok hanya menautkan kategori). */
-  subcategory?: SubcategoryPage;
+  /** Subkategori tujuan (kosong bila blok hanya menautkan kategori). */
+  subcategory?: SubcategoryEntry;
   products: Product[];
 };
 
 /**
  * Data blok "Produk terkait di katalog" untuk satu artikel, atau undefined bila
- * artikel tidak dipasangkan atau halaman tujuannya tidak ada.
+ * artikel tidak dipasangkan atau kategori tujuannya tidak ada.
  * Produk dipilih secara pasti (tidak acak): produk `featured` lebih dahulu, lalu
  * urutan data katalog.
  */
@@ -151,9 +166,7 @@ export function getArticleCatalogBlock(articleSlug: string): ArticleCatalogBlock
 
   if (!link.subcategory) return { category, products: [] };
 
-  const subcategory = subcategoryPages.find(
-    (page) => page.category.slug === category.slug && page.name === link.subcategory,
-  );
+  const subcategory = category.subcategories.find((entry) => entry.name === link.subcategory);
   if (!subcategory) return { category, products: [] };
 
   const pattern = link.productType;
@@ -179,7 +192,7 @@ export const linkedArticleSlugs = Object.keys(articleCatalogLinks);
  * Pasangan di `articleCatalogLinks` dibaca terbalik: dari produk atau
  * subkategori ke artikelnya. Tidak ada daftar tautan baru yang harus dirawat -
  * menambah pasangan artikel di atas otomatis menambah tautan di halaman produk
- * dan subkategori yang cocok.
+ * yang cocok.
  */
 
 /** Jumlah tautan panduan yang ditampilkan di satu halaman produk. */
@@ -213,16 +226,4 @@ export function getGuidesForProduct(
       return link ? linkMatchesProduct(link, product) : false;
     })
     .slice(0, limit);
-}
-
-/**
- * Artikel panduan untuk satu halaman subkategori: semua artikel yang
- * dipasangkan dengan subkategori itu, ditambah artikel tingkat kategorinya.
- */
-export function getGuidesForSubcategory(category: ProductCategory, subcategory: string): Activity[] {
-  return activities.filter((activity) => {
-    const link = articleCatalogLinks[activity.slug];
-    if (!link || link.category !== category) return false;
-    return !link.subcategory || link.subcategory === subcategory;
-  });
 }

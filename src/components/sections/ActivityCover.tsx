@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import type { Activity } from "@/types";
 
 type ActivityCoverProps = {
-  activity: Pick<Activity, "category" | "topic" | "image" | "imageAlt">;
+  activity: Pick<Activity, "category" | "topic" | "image" | "imageAlt" | "imageFit">;
   /** Atribut `sizes` next/image - hanya dipakai bila artikel punya foto. */
   sizes: string;
   /** Preload (LCP) untuk sampul yang tampil di layar pertama, mis. header artikel. */
@@ -19,7 +19,9 @@ type ActivityCoverProps = {
 /**
  * Sampul satu entri Activity.
  *
- * - Bila `image` diisi: foto memenuhi area (object-cover).
+ * - Bila `image` diisi: foto memenuhi area (object-cover). Foto produk berlatar
+ *   putih (`imageFit: "contain"`) tampil utuh di atas latar putih dengan jarak
+ *   tepi, agar alatnya tidak terpotong.
  * - Bila kosong: sampul bergaya brand (gradien hijau gelap, pola titik, ikon
  *   kategori). Artikel teknis tidak perlu menunggu foto agar tampil rapi, dan
  *   tidak ada kotak abu-abu "foto belum tersedia" di halaman publik.
@@ -34,8 +36,16 @@ export function ActivityCover({
   eager = false,
   className,
 }: ActivityCoverProps) {
+  const contain = Boolean(activity.image) && activity.imageFit === "contain";
+
   return (
-    <div className={cn("relative overflow-hidden bg-surface-strong", className)}>
+    <div
+      className={cn(
+        "relative overflow-hidden",
+        contain ? "bg-white" : "bg-surface-strong",
+        className,
+      )}
+    >
       {activity.image ? (
         <Image
           src={activity.image}
@@ -44,7 +54,10 @@ export function ActivityCover({
           sizes={sizes}
           priority={priority}
           loading={priority ? undefined : eager ? "eager" : "lazy"}
-          className="object-cover transition-transform duration-500 ease-smooth group-hover/card:scale-[1.03] motion-reduce:transform-none"
+          className={cn(
+            "transition-transform duration-500 ease-smooth group-hover/card:scale-[1.03] motion-reduce:transform-none",
+            contain ? "object-contain p-[6%]" : "object-cover",
+          )}
         />
       ) : (
         <div aria-hidden="true" className="surface-brand-deep absolute inset-0">

@@ -1,169 +1,118 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { Button } from "@/components/ui/Button";
+import { ArrowRightIcon } from "@/components/ui/icons";
 import { Reveal, RevealItem } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/Section";
-import { categoryHref, categoryPages, subcategoryHref } from "@/lib/data/category-pages";
-import { cn } from "@/lib/utils";
-
-/** Jumlah subkategori yang ditampilkan sebagai jalan pintas di tiap panel. */
-const SUBCATEGORY_PREVIEW = 4;
+import { categoryHref, categoryPages } from "@/lib/data/category-pages";
 
 /**
- * Foto panel per kategori (kunci = slug halaman kategori). File lokal yang
- * sudah ada di /public/images. Kategori tanpa entri tampil tanpa foto.
+ * Foto kartu per kategori (kunci = slug kategori). File lokal di
+ * /public/images. Mengganti foto cukup dengan menimpa berkasnya (rasio 16:10,
+ * mis. 1600 x 1000 px) atau mengubah `src` di bawah.
  */
 const PANEL_PHOTO: Record<string, { src: string; alt: string; position: string }> = {
   "alat-laboratorium": {
     src: "/images/activities/activity-15.png",
     alt: "Teknisi bersarung tangan menyetel komponen instrumen laboratorium",
-    position: "object-[38%_50%]",
+    position: "object-[50%_45%]",
   },
   reagen: {
     src: "/images/gambar-reagen.png",
     alt: "Botol reagen dan bahan kimia laboratorium",
     position: "object-[50%_60%]",
   },
+  "alat-kesehatan": {
+    src: "/images/gambar-alat-kesehatan.jpg",
+    alt: "Autoklaf CSSD, chemistry analyzer, dan hematology analyzer untuk fasilitas kesehatan",
+    position: "object-center",
+  },
 };
 
 /**
- * Beranda - "Jual Reagen, Alat Laboratorium, dan Alat Kesehatan" (Tahap R2).
+ * Tentang Kami - "Jual Reagen, Alat Laboratorium, dan Alat Kesehatan".
  *
- * Menggantikan kartu navigasi dan pita hijau lini bisnis yang lama:
- *   1. Judul + deskripsi (teks yang sama dengan sebelumnya).
- *   2. Satu panel per kategori katalog: kategori dengan produk terbanyak tampil
- *      lebar dan gelap, lainnya terang. Jumlah produk, teks pengantar, dan
- *      tautan subkategori diambil dari lib/data/category-pages.ts, jadi selalu
- *      sama dengan halaman kategori.
+ * Ketiga kategori tampil sebagai kartu yang SERAGAM dan ringkas:
+ * foto -> judul -> deskripsi -> "Buka Katalog". Urutan: kategori dengan produk
+ * terbanyak lebih dulu. Statistik jumlah produk/subkategori sengaja tidak
+ * ditampilkan.
  *
- * Tahap P1: tiga blok lini bisnis dihapus dari beranda atas permintaan pemilik;
- * datanya (lib/data/about.ts) tidak dihapus.
+ * SELURUH KARTU DAPAT DIKLIK dan langsung membuka Katalog Artha Labs yang
+ * sudah tersaring ke kategori itu (/artha-labs?kategori=<slug>#katalog) - tanpa
+ * halaman perantara. Caranya sama dengan ActivityCard: tautan pada judul diberi
+ * overlay `after:` yang menutupi kartu, sehingga hanya ada SATU tautan per
+ * kartu (tanpa anchor bersarang). "Buka Katalog" hanya tampilan tombol.
+ *
+ * Teks deskripsi diambil dari `intro` di lib/data/category-pages.ts.
+ *
+ * Tata letak:
+ *   Desktop (lg) : tiga kolom, foto di atas.
+ *   Tablet (md)  : satu kolom, foto di kiri dan isi di kanan.
+ *   Mobile       : satu kolom, foto di atas.
  */
 export function HomeCategories() {
-  // Kategori dengan produk terbanyak tampil lebih dulu (panel lebar di kiri).
   const pages = [...categoryPages].sort((a, b) => b.products.length - a.products.length);
-  const largest = pages[0]?.products.length ?? 0;
 
   return (
     <Section id="lini-bisnis" spacing="md" width="wide">
       <SectionHeading
         title="Jual Reagen, Alat Laboratorium, dan Alat Kesehatan"
-        description="Artha Labs menyediakan kebutuhan laboratorium, dari reagen dan bahan habis pakai hingga instrumen dan peralatan, untuk penelitian, pendidikan, pengujian, dan kegiatan operasional."
       />
 
-      <Reveal stagger className="mt-9 grid gap-6 lg:grid-cols-12">
+      <Reveal stagger className="mt-9 grid gap-6 lg:grid-cols-3">
         {pages.map((page) => {
-          const primary = page.products.length === largest;
           const photo = PANEL_PHOTO[page.slug];
-          const shortcuts = page.subcategories
-            .filter((entry) => entry.hasPage)
-            .slice(0, SUBCATEGORY_PREVIEW);
-          const subcategoryCount = page.subcategories.length;
+          const headingId = `kategori-${page.slug}`;
 
           return (
-            <RevealItem
-              key={page.slug}
-              className={cn(primary ? "lg:col-span-8" : "lg:col-span-4")}
-            >
+            <RevealItem key={page.slug} className="h-full">
               <article
-                className={cn(
-                  "flex h-full overflow-hidden rounded-2xl",
-                  primary
-                    ? "flex-col bg-brand-900 text-white md:flex-row"
-                    : "flex-col border border-line bg-surface-muted",
-                )}
+                aria-labelledby={headingId}
+                className="group/cat relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface transition duration-300 ease-smooth hover:-translate-y-[3px] hover:border-brand-300 focus-within:border-brand-300 motion-reduce:transform-none md:flex-row lg:flex-col"
               >
-                {photo && !primary ? (
-                  <div className="relative h-52 shrink-0">
+                {photo ? (
+                  <div className="relative aspect-[16/10] shrink-0 overflow-hidden bg-surface-strong md:aspect-auto md:min-h-[240px] md:basis-[40%] lg:aspect-[16/10] lg:min-h-0 lg:basis-auto">
                     <Image
                       src={photo.src}
                       alt={photo.alt}
                       fill
-                      sizes="(max-width: 1024px) 100vw, 33vw"
-                      className={cn("object-cover", photo.position)}
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 40vw, 33vw"
+                      className={`object-cover transition-transform duration-500 ease-smooth group-hover/cat:scale-[1.03] motion-reduce:transform-none ${photo.position}`}
                     />
                   </div>
                 ) : null}
 
-                <div className={cn("flex flex-1 flex-col p-7", primary && "md:basis-[58%] md:p-10")}>
-                  <p className={cn("text-[0.9375rem]", primary ? "text-white/85" : "text-ink-muted")}>
-                    <span
-                      className={cn("font-mono", primary ? "text-accent-300" : "text-brand-700")}
-                    >
-                      {page.products.length}
-                    </span>{" "}
-                    produk
-                    {subcategoryCount > 1 ? ` dalam ${subcategoryCount} subkategori` : ""}
-                  </p>
+                <div className="flex flex-1 flex-col p-6 sm:p-7">
                   <h3
-                    className={cn(
-                      "mt-2.5 text-2xl font-semibold leading-[1.15] tracking-[-0.02em]",
-                      primary ? "text-white" : "text-ink",
-                    )}
+                    id={headingId}
+                    className="text-2xl font-semibold leading-[1.15] tracking-[-0.02em] text-ink"
                   >
-                    {page.label}
-                  </h3>
-                  <p
-                    className={cn(
-                      "mt-3 text-[0.9375rem] leading-[1.6]",
-                      primary ? "text-white/85" : "text-ink-muted",
-                    )}
-                  >
-                    {page.intro}
-                  </p>
-
-                  {shortcuts.length > 0 ? (
-                    <ul className="mt-5 flex flex-wrap gap-2">
-                      {shortcuts.map((entry) => (
-                        <li key={entry.slug}>
-                          <Link
-                            href={subcategoryHref(page, entry)}
-                            className={cn(
-                              "inline-flex min-h-[44px] items-center gap-2.5 rounded-lg border px-3.5 text-[0.9375rem] font-medium transition-colors duration-200 ease-smooth",
-                              primary
-                                ? "border-white/30 text-white hover:border-accent-300 hover:bg-white/10"
-                                : "border-line-strong bg-surface text-ink hover:border-brand-300 hover:text-brand-700",
-                            )}
-                          >
-                            {entry.name}
-                            <span
-                              className={cn(
-                                "font-mono text-[0.8125rem]",
-                                primary ? "text-accent-300" : "text-ink-subtle",
-                              )}
-                            >
-                              {entry.products.length}
-                            </span>
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-
-                  <div className="mt-auto pt-7">
-                    <Button
+                    <Link
                       href={categoryHref(page)}
-                      variant={primary ? "accent" : "secondary"}
-                      size="md"
-                      className="text-center"
+                      aria-label={`${page.label}: buka katalog`}
+                      className="rounded transition-colors duration-200 after:absolute after:inset-0 after:content-[''] group-hover/cat:text-brand-700"
                     >
-                      Buka kategori {page.label}
-                    </Button>
+                      {page.label}
+                    </Link>
+                  </h3>
+
+                  <p className="mt-3 text-[0.9375rem] leading-[1.65] text-ink-muted">{page.intro}</p>
+
+                  {/* Tampilan tombol saja - seluruh kartu sudah menjadi tautan */}
+                  <div className="mt-auto pt-6">
+                    <span
+                      aria-hidden="true"
+                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-line-strong bg-surface px-5 text-center text-[0.9375rem] font-semibold text-ink transition duration-200 ease-smooth group-hover/cat:border-brand-300 group-hover/cat:bg-brand-50 group-hover/cat:text-brand-700 sm:w-auto"
+                    >
+                      Buka Katalog
+                      <ArrowRightIcon
+                        width={16}
+                        height={16}
+                        className="transition-transform duration-200 ease-smooth group-hover/cat:translate-x-1 motion-reduce:transform-none"
+                      />
+                    </span>
                   </div>
                 </div>
-
-                {photo && primary ? (
-                  <div className="relative min-h-[190px] md:min-h-[260px] md:basis-[42%]">
-                    <Image
-                      src={photo.src}
-                      alt={photo.alt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className={cn("object-cover", photo.position)}
-                    />
-                  </div>
-                ) : null}
               </article>
             </RevealItem>
           );

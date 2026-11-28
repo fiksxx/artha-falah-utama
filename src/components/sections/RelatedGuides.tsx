@@ -6,7 +6,7 @@ import type { Activity } from "@/types";
 type Guide = Pick<Activity, "id" | "slug" | "title" | "category" | "date" | "readingMinutes">;
 
 /**
- * Daftar tautan "Panduan terkait" di halaman produk dan subkategori (Tahap S5).
+ * Daftar tautan "Panduan terkait" di halaman detail produk (Tahap S5).
  *
  * Gayanya sama dengan daftar tulisan di beranda (HomeGuides): baris bergaris
  * tipis, keterangan kecil di atas judul. Teks tautan = judul artikel itu

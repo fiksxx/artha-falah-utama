@@ -185,7 +185,7 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
     topicFilter !== "Semua topik"
       ? guideTopicDescription[topicFilter]
       : activeFilter === "Semua"
-        ? "Catatan teknis, panduan penggunaan alat, dan rekam jejak kegiatan kami."
+        ? "Catatan teknis serta panduan pemilihan, penggunaan, dan perawatan alat laboratorium."
         : activityCategoryDescription[activeFilter];
 
   return (

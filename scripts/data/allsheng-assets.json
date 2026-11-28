@@ -1,0 +1,4736 @@
+{
+ "brand": "Allsheng Instruments",
+ "brandId": "brand-15",
+ "source": "https://www.allsheng.com",
+ "crawledAt": "2026-11-28T05:29:13.683Z",
+ "productRange": "product-2215..product-2339",
+ "sourceLists": {
+  "122": {
+   "name": "Homogenizer",
+   "url": "https://www.allsheng.com/products-list-122",
+   "pages": 1,
+   "products": 3
+  },
+  "123": {
+   "name": "Centrifuge",
+   "url": "https://www.allsheng.com/products-list-123",
+   "pages": 2,
+   "products": 10
+  },
+  "124": {
+   "name": "Dry Bath Incubator",
+   "url": "https://www.allsheng.com/products-list-124",
+   "pages": 4,
+   "products": 20
+  },
+  "125": {
+   "name": "Microplate Sealer/Remover & Consumables",
+   "url": "https://www.allsheng.com/products-list-125",
+   "pages": 3,
+   "products": 13
+  },
+  "126": {
+   "name": "Thermo Shaker and Incubator",
+   "url": "https://www.allsheng.com/products-list-126",
+   "pages": 3,
+   "products": 13
+  },
+  "127": {
+   "name": "Sterilizer",
+   "url": "https://www.allsheng.com/products-list-127",
+   "pages": 1,
+   "products": 6
+  },
+  "138": {
+   "name": "Micro-Spectrophotometer",
+   "url": "https://www.allsheng.com/products-list-138",
+   "pages": 1,
+   "products": 4
+  },
+  "139": {
+   "name": "Real-Time PCR (QPCR) System",
+   "url": "https://www.allsheng.com/products-list-139",
+   "pages": 2,
+   "products": 10
+  },
+  "140": {
+   "name": "Biofragment Analysis System",
+   "url": "https://www.allsheng.com/products-list-140",
+   "pages": 1,
+   "products": 2
+  },
+  "141": {
+   "name": "Fluorometer & Hybridization System",
+   "url": "https://www.allsheng.com/products-list-141",
+   "pages": 1,
+   "products": 5
+  },
+  "142": {
+   "name": "Automated Tissue Dissociation",
+   "url": "https://www.allsheng.com/products-list-142",
+   "pages": 1,
+   "products": 2
+  },
+  "143": {
+   "name": "Cell Counter",
+   "url": "https://www.allsheng.com/products-list-143",
+   "pages": 1,
+   "products": 4
+  },
+  "145": {
+   "name": "Orbital Shaker",
+   "url": "https://www.allsheng.com/products-list-145",
+   "pages": 1,
+   "products": 2
+  },
+  "146": {
+   "name": "Mini Electrophoresis System",
+   "url": "https://www.allsheng.com/products-list-146",
+   "pages": 1,
+   "products": 1
+  },
+  "149": {
+   "name": "Others",
+   "url": "https://www.allsheng.com/products-list-149",
+   "pages": 1,
+   "products": 5
+  },
+  "152": {
+   "name": "Economical Multi-Mode Microplate Reader (M Series)",
+   "url": "https://www.allsheng.com/products-list-152",
+   "pages": 2,
+   "products": 9
+  },
+  "153": {
+   "name": "Multi-Mode Microplate Reader (A Series)",
+   "url": "https://www.allsheng.com/products-list-153",
+   "pages": 1,
+   "products": 3
+  },
+  "154": {
+   "name": "Multi-Mode Microplate Reader (S Series)",
+   "url": "https://www.allsheng.com/products-list-154",
+   "pages": 1,
+   "products": 4
+  },
+  "155": {
+   "name": "Fluorescence/Luminescence Microplate Reader",
+   "url": "https://www.allsheng.com/products-list-155",
+   "pages": 1,
+   "products": 2
+  },
+  "156": {
+   "name": "Full-Wavelength Microplate Reader (Grating-Based)",
+   "url": "https://www.allsheng.com/products-list-156",
+   "pages": 1,
+   "products": 2
+  },
+  "157": {
+   "name": "Basic Microplate Reader (Filter-Based)",
+   "url": "https://www.allsheng.com/products-list-157",
+   "pages": 1,
+   "products": 4
+  },
+  "158": {
+   "name": "Microplate Washer",
+   "url": "https://www.allsheng.com/products-list-158",
+   "pages": 1,
+   "products": 1
+  }
+ },
+ "downloadCenter": [
+  {
+   "title": "PRODUCT CATALOGUE-Simple Version",
+   "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf",
+   "date": "2025-03-12",
+   "sha256": "84151c3638852ab6a7a133b0266083e3d3465536881083aa21f42fcbf45ccf1b",
+   "bytes": 8185424
+  },
+  {
+   "title": "Micro-Spectrophotometer Series",
+   "sourceUrl": "https://www.allsheng.com/public/uploads/file_3c4725db4a7048f8c2d9a61fe0cfe0a9.pdf",
+   "date": "2022-11-25",
+   "sha256": "0767e129b71df6182c09cda0371d5d67ad2bd5cc594d9ef01d29b77808265bfd",
+   "bytes": 3141793
+  },
+  {
+   "title": "Fluo-200&800 Fluorometer",
+   "sourceUrl": "https://www.allsheng.com/public/uploads/file_d11c9f35c01a5e0bb912d485ac429c3a.pdf",
+   "date": "2025-06-30",
+   "sha256": "cb33a99aeb3103842162aff2134165da0459109f8a1e14a50b2f5ccc1725507e",
+   "bytes": 4284096
+  },
+  {
+   "title": "Centrifuge Series",
+   "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf",
+   "date": "2025-12-16",
+   "sha256": "385366bb3f1b72cd745b4c4eb8eaa64410cc1905dc47505910d7dff5c34ad2fb",
+   "bytes": 3062276
+  },
+  {
+   "title": "Thermo Shaker and Incubator Series",
+   "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf",
+   "date": "2025-12-10",
+   "sha256": "54c3bedee9cd199ffa9d8b99e4e0fb9f07670760d4343f872dcd703a4bea5ea0",
+   "bytes": 5356407
+  },
+  {
+   "title": "Dry Bath Incubator Series",
+   "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf",
+   "date": "2025-10-09",
+   "sha256": "9c21ee3b6811132681f1e80f28a60cdab70c9690dd15c788a2ab4fea07ee66de",
+   "bytes": 27916267
+  }
+ ],
+ "products": [
+  {
+   "id": "product-2215",
+   "name": "Allsheng Feyond-MF200/MF280 Microplate Reader",
+   "model": "Feyond-MF200/MF280",
+   "series": "Feyond-MF200/MF280",
+   "sourceId": "1327",
+   "source": "https://www.allsheng.com/products-details-1327",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19110-00",
+    "AS-19120-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261014_144806.webp",
+   "image": "/images/products/product-2215.jpg",
+   "specRows": 57
+  },
+  {
+   "id": "product-2216",
+   "name": "Allsheng Feyond-ML200/ML280 Microplate Reader",
+   "model": "Feyond-ML200/ML280",
+   "series": "Feyond-ML200/ML280",
+   "sourceId": "1285",
+   "source": "https://www.allsheng.com/products-details-1285",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19130-00",
+    "AS-19140-00",
+    "AS-19111-01",
+    "AS-19111-07",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261014_144901.webp",
+   "image": "/images/products/product-2216.jpg",
+   "specRows": 56
+  },
+  {
+   "id": "product-2217",
+   "name": "Allsheng Feyond-M300/M380 Microplate Reader",
+   "model": "Feyond-M300/M380",
+   "series": "Feyond-M300/M380",
+   "sourceId": "1330",
+   "source": "https://www.allsheng.com/products-details-1330",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19150-00",
+    "AS-19160-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-04",
+    "AS-19111-07",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260805_110630.webp",
+   "image": "/images/products/product-2217.jpg",
+   "specRows": 66
+  },
+  {
+   "id": "product-2218",
+   "name": "Allsheng Feyond-M300_Pro/M380_Pro Microplate Reader",
+   "model": "Feyond-M300_Pro/M380_Pro",
+   "series": "Feyond-M300_Pro/M380_Pro",
+   "sourceId": "1335",
+   "source": "https://www.allsheng.com/products-details-1335",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19300-00",
+    "AS-19310-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-04",
+    "AS-19111-07",
+    "AS-19301-01",
+    "AS-19301-02",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261014_145054.webp",
+   "image": "/images/products/product-2218.jpg",
+   "specRows": 68
+  },
+  {
+   "id": "product-2219",
+   "name": "Allsheng Feyond-M400/M480 Microplate Reader",
+   "model": "Feyond-M400/M480",
+   "series": "Feyond-M400/M480",
+   "sourceId": "1331",
+   "source": "https://www.allsheng.com/products-details-1331",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19170-00",
+    "AS-19180-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-04",
+    "AS-19111-05",
+    "AS-19111-07",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260805_110630.webp",
+   "image": "/images/products/product-2219.jpg",
+   "specRows": 69
+  },
+  {
+   "id": "product-2220",
+   "name": "Allsheng Feyond-M400_Pro/M480_Pro Microplate Reader",
+   "model": "Feyond-M400_Pro/M480_Pro",
+   "series": "Feyond-M400_Pro/M480_Pro",
+   "sourceId": "1337",
+   "source": "https://www.allsheng.com/products-details-1337",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19320-00",
+    "AS-19330-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-04",
+    "AS-19111-05",
+    "AS-19111-07",
+    "AS-19301-01",
+    "AS-19301-02",
+    "AS-19321-01",
+    "AS-19321-02",
+    "AS-19321-03",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261014_145137.webp",
+   "image": "/images/products/product-2220.jpg",
+   "specRows": 74
+  },
+  {
+   "id": "product-2221",
+   "name": "Allsheng Feyond-M500/M580 Microplate Reader",
+   "model": "Feyond-M500/M580",
+   "series": "Feyond-M500/M580",
+   "sourceId": "1333",
+   "source": "https://www.allsheng.com/products-details-1333",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19190-00",
+    "AS-19200-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-04",
+    "AS-19111-05",
+    "AS-19111-06",
+    "AS-19111-07",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260805_110630.webp",
+   "image": "/images/products/product-2221.jpg",
+   "specRows": 72
+  },
+  {
+   "id": "product-2222",
+   "name": "Allsheng Feyond-M500_Plus/M580_Plus Microplate Reader",
+   "model": "Feyond-M500_Plus/M580_Plus",
+   "series": "Feyond-M500_Plus/M580_Plus",
+   "sourceId": "1341",
+   "source": "https://www.allsheng.com/products-details-1341",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19360-00",
+    "AS-19370-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-04",
+    "AS-19111-05",
+    "AS-19111-06",
+    "AS-19111-07",
+    "AS-19321-01",
+    "AS-19321-02",
+    "AS-19321-03",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261014_145311.webp",
+   "image": "/images/products/product-2222.jpg",
+   "specRows": 75
+  },
+  {
+   "id": "product-2223",
+   "name": "Allsheng Feyond-M500_Pro/M580_Pro Microplate Reader",
+   "model": "Feyond-M500_Pro/M580_Pro",
+   "series": "Feyond-M500_Pro/M580_Pro",
+   "sourceId": "1339",
+   "source": "https://www.allsheng.com/products-details-1339",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Economical Multi-Mode Microplate Reader (M Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19340-00",
+    "AS-19350-00",
+    "AS-19111-01",
+    "AS-19111-02",
+    "AS-19111-03",
+    "AS-19111-05",
+    "AS-19111-06",
+    "AS-19111-07",
+    "AS-19301-01",
+    "AS-19301-02",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05",
+    "AS-19091-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261014_145220.webp",
+   "image": "/images/products/product-2223.jpg",
+   "specRows": 73
+  },
+  {
+   "id": "product-2224",
+   "name": "Allsheng Feyond-A300 Microplate Reader",
+   "model": "Feyond-A300",
+   "series": "Feyond-A300",
+   "sourceId": "1283",
+   "source": "https://www.allsheng.com/products-details-1283",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (A Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19050-00",
+    "AS-19051-01",
+    "AS-19051-02",
+    "AS-19051-03",
+    "AS-19051-04",
+    "AS-19011-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Feyond-A Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_141602.webp",
+   "image": "/images/products/product-2224.jpg",
+   "specRows": 64
+  },
+  {
+   "id": "product-2225",
+   "name": "Allsheng Feyond-A400 Microplate Reader",
+   "model": "Feyond-A400",
+   "series": "Feyond-A400",
+   "sourceId": "1284",
+   "source": "https://www.allsheng.com/products-details-1284",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (A Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19060-00",
+    "AS-19051-01",
+    "AS-19051-02",
+    "AS-19051-03",
+    "AS-19051-04",
+    "AS-19051-05",
+    "AS-19011-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Feyond-A Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250922_094456.webp",
+   "image": "/images/products/product-2225.jpg",
+   "specRows": 67
+  },
+  {
+   "id": "product-2226",
+   "name": "Allsheng Feyond-A500 Microplate Reader",
+   "model": "Feyond-A500",
+   "series": "Feyond-A500",
+   "sourceId": "1271",
+   "source": "https://www.allsheng.com/products-details-1271",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (A Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19070-00",
+    "AS-19051-01",
+    "AS-19051-02",
+    "AS-19051-03",
+    "AS-19051-04",
+    "AS-19051-05",
+    "AS-19051-06",
+    "AS-19011-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Feyond-A Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250922_094928.webp",
+   "image": "/images/products/product-2226.jpg",
+   "specRows": 70
+  },
+  {
+   "id": "product-2227",
+   "name": "Allsheng Feyond-S300 Microplate Reader",
+   "model": "Feyond-S300",
+   "series": "Feyond-S300",
+   "sourceId": "1343",
+   "source": "https://www.allsheng.com/products-details-1343",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (S Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19210-00",
+    "AS-19211-01",
+    "AS-19211-02",
+    "AS-19211-03",
+    "AS-19211-05",
+    "AS-19091-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260806_103851.webp",
+   "image": "/images/products/product-2227.jpg",
+   "specRows": 70
+  },
+  {
+   "id": "product-2228",
+   "name": "Allsheng Feyond-S300 Pro Microplate Reader",
+   "model": "Feyond-S300 Pro",
+   "series": "Feyond-S300 Pro",
+   "sourceId": "1344",
+   "source": "https://www.allsheng.com/products-details-1344",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (S Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19220-00",
+    "AS-19211-01",
+    "AS-19211-02",
+    "AS-19211-03",
+    "AS-19211-04",
+    "AS-19211-05",
+    "AS-19211-07",
+    "AS-19211-08",
+    "AS-19091-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260806_103851.webp",
+   "image": "/images/products/product-2228.jpg",
+   "specRows": 74
+  },
+  {
+   "id": "product-2229",
+   "name": "Allsheng Feyond-S400 Microplate Reader",
+   "model": "Feyond-S400",
+   "series": "Feyond-S400",
+   "sourceId": "1345",
+   "source": "https://www.allsheng.com/products-details-1345",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (S Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19230-00",
+    "AS-19211-01",
+    "AS-19211-02",
+    "AS-19211-03",
+    "AS-19211-04",
+    "AS-19211-05",
+    "AS-19211-09",
+    "AS-19211-10",
+    "AS-19091-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260806_103851.webp",
+   "image": "/images/products/product-2229.jpg",
+   "specRows": 76
+  },
+  {
+   "id": "product-2230",
+   "name": "Allsheng Feyond-S400 Pro Microplate Reader",
+   "model": "Feyond-S400 Pro",
+   "series": "Feyond-S400 Pro",
+   "sourceId": "1346",
+   "source": "https://www.allsheng.com/products-details-1346",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Multi-Mode Microplate Reader (S Series)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Multimode Microplate Reader",
+   "orderCodes": [
+    "AS-19240-00",
+    "AS-19211-01",
+    "AS-19211-02",
+    "AS-19211-03",
+    "AS-19211-05",
+    "AS-19211-06",
+    "AS-19211-07",
+    "AS-19211-08",
+    "AS-19091-01",
+    "AS-19011-02",
+    "AS-19011-03",
+    "AS-19011-04",
+    "AS-19011-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260806_103851.webp",
+   "image": "/images/products/product-2230.jpg",
+   "specRows": 76
+  },
+  {
+   "id": "product-2231",
+   "name": "Allsheng Feyond-F100 Fluorescence Microplate Reader",
+   "model": "Feyond-F100",
+   "series": "Feyond-F100",
+   "sourceId": "1223",
+   "source": "https://www.allsheng.com/products-detail-1223",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Fluorescence/Luminescence Microplate Reader",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Fluorescence Microplate Reader",
+   "orderCodes": [
+    "AS-19100-00",
+    "AS-19101-01",
+    "AS-19101-02",
+    "AS-19101-03",
+    "AS-19011-01",
+    "AS-19011-04"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Feyond-A Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_133442.webp",
+   "image": "/images/products/product-2231.jpg",
+   "specRows": 35
+  },
+  {
+   "id": "product-2232",
+   "name": "Allsheng Feyond-L100 Luminescence Microplate Reader",
+   "model": "Feyond-L100",
+   "series": "Feyond-L100",
+   "sourceId": "1012",
+   "source": "https://www.allsheng.com/products-detail-1012",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Fluorescence/Luminescence Microplate Reader",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Luminescence Microplate Reader",
+   "orderCodes": [
+    "AS-19090-00",
+    "AS-19091-01",
+    "AS-19091-02",
+    "AS-19091-03",
+    "AS-19011-01",
+    "AS-19011-04"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Feyond-A Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250818_133429.webp",
+   "image": "/images/products/product-2232.jpg",
+   "specRows": 34
+  },
+  {
+   "id": "product-2233",
+   "name": "Allsheng FlexA-200 Microplate Reader",
+   "model": "FlexA-200",
+   "series": "FlexA-200",
+   "sourceId": "1274",
+   "source": "https://www.allsheng.com/products-detail-1274",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Full-Wavelength Microplate Reader (Grating-Based)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Full-Wavelength Microplate Reader",
+   "orderCodes": [
+    "AS-19010-00",
+    "AS-19011-01",
+    "AS-19011-02",
+    "AS-19011-03"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_152525.webp",
+   "image": "/images/products/product-2233.jpg",
+   "specRows": 30
+  },
+  {
+   "id": "product-2234",
+   "name": "Allsheng FlexA-200HT Microplate Reader",
+   "model": "FlexA-200HT",
+   "series": "FlexA-200HT",
+   "sourceId": "1162",
+   "source": "https://www.allsheng.com/products-detail-1162",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Full-Wavelength Microplate Reader (Grating-Based)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Full-Wavelength Microplate Reader",
+   "orderCodes": [
+    "AS-19010-00",
+    "AS-19020-00",
+    "AS-19011-01",
+    "AS-19011-02",
+    "AS-19011-03"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_152525.webp",
+   "image": "/images/products/product-2234.jpg",
+   "specRows": 31
+  },
+  {
+   "id": "product-2235",
+   "name": "Allsheng AMR-100 Microplate Reader",
+   "model": "AMR-100",
+   "series": "AMR-100",
+   "sourceId": "1163",
+   "source": "https://www.allsheng.com/products-detail-1163",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Basic Microplate Reader (Filter-Based)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Microplate Reader",
+   "orderCodes": [
+    "AS-16050-00",
+    "AS-16051-01",
+    "AS-16051-02",
+    "AS-16051-03",
+    "AS-16051-04",
+    "AS-16051-05",
+    "AS-16051-06",
+    "AS-16051-07",
+    "AS-16051-08",
+    "AS-16051-09",
+    "AS-16051-10",
+    "AS-16051-11",
+    "AS-16051-12",
+    "AS-16051-13",
+    "AS-16051-14",
+    "AS-16051-15",
+    "AS-16051-16",
+    "AS-16051-17",
+    "AS-16051-18",
+    "AS-16051-19",
+    "AS-16051-20",
+    "AS-16051-21",
+    "AS-16051-22",
+    "AS-16051-23",
+    "AS-16051-24",
+    "AS-16051-25",
+    "AS-16051-26",
+    "AS-16051-27",
+    "AS-16051-28",
+    "AS-16051-29",
+    "AS-16051-50",
+    "AS-16051-51",
+    "AS-16051-52",
+    "AS-19011-03",
+    "AS-16051-54"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_153046.webp",
+   "image": "/images/products/product-2235.jpg",
+   "specRows": 55
+  },
+  {
+   "id": "product-2236",
+   "name": "Allsheng AMR-100T Microplate Reader",
+   "model": "AMR-100T",
+   "series": "AMR-100T",
+   "sourceId": "1019",
+   "source": "https://www.allsheng.com/products-detail-1019",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Basic Microplate Reader (Filter-Based)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Microplate Reader",
+   "orderCodes": [
+    "AS-16060-00",
+    "AS-16051-01",
+    "AS-16051-02",
+    "AS-16051-03",
+    "AS-16051-04",
+    "AS-16051-05",
+    "AS-16051-06",
+    "AS-16051-07",
+    "AS-16051-08",
+    "AS-16051-09",
+    "AS-16051-10",
+    "AS-16051-11",
+    "AS-16051-12",
+    "AS-16051-13",
+    "AS-16051-14",
+    "AS-16051-15",
+    "AS-16051-16",
+    "AS-16051-17",
+    "AS-16051-18",
+    "AS-16051-19",
+    "AS-16051-20",
+    "AS-16051-21",
+    "AS-16051-22",
+    "AS-16051-23",
+    "AS-16051-24",
+    "AS-16051-25",
+    "AS-16051-26",
+    "AS-16051-27",
+    "AS-16051-28",
+    "AS-16051-29",
+    "AS-16051-50",
+    "AS-16051-51",
+    "AS-16051-52",
+    "AS-19011-03",
+    "AS-16051-54"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250819_090354.webp",
+   "image": "/images/products/product-2236.jpg",
+   "specRows": 58
+  },
+  {
+   "id": "product-2237",
+   "name": "Allsheng AMR-Mini Microplate Reader",
+   "model": "AMR-Mini",
+   "series": "AMR-Mini",
+   "sourceId": "1272",
+   "source": "https://www.allsheng.com/products-detail-1272",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Basic Microplate Reader (Filter-Based)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Microplate Reader",
+   "orderCodes": [
+    "AS-16070-00",
+    "AS-19011-03",
+    "AS-16071-01",
+    "AS-16071-02",
+    "AS-16071-03",
+    "AS-16071-04",
+    "AS-16071-05",
+    "AS-16071-06",
+    "AS-16071-07",
+    "AS-16071-08",
+    "AS-16071-09",
+    "AS-16071-10",
+    "AS-16071-11",
+    "AS-16071-12",
+    "AS-16071-13",
+    "AS-16071-14",
+    "AS-16071-15",
+    "AS-16071-16",
+    "AS-16071-17",
+    "AS-16071-18"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251208_165317.webp",
+   "image": "/images/products/product-2237.jpg",
+   "specRows": 43
+  },
+  {
+   "id": "product-2238",
+   "name": "Allsheng AMR-MiniT Microplate Reader",
+   "model": "AMR-MiniT",
+   "series": "AMR-MiniT",
+   "sourceId": "1161",
+   "source": "https://www.allsheng.com/products-detail-1161",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Basic Microplate Reader (Filter-Based)",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Microplate Reader",
+   "orderCodes": [
+    "AS-16080-00",
+    "AS-19011-03",
+    "AS-16071-01",
+    "AS-16071-02",
+    "AS-16071-03",
+    "AS-16071-04",
+    "AS-16071-05",
+    "AS-16071-06",
+    "AS-16071-07",
+    "AS-16071-08",
+    "AS-16071-09",
+    "AS-16071-10",
+    "AS-16071-11",
+    "AS-16071-12",
+    "AS-16071-13",
+    "AS-16071-14",
+    "AS-16071-15",
+    "AS-16071-16",
+    "AS-16071-17",
+    "AS-16071-18"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Reader Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251208_165357.webp",
+   "image": "/images/products/product-2238.jpg",
+   "specRows": 43
+  },
+  {
+   "id": "product-2239",
+   "name": "Allsheng APW-200 Microplate Washer",
+   "model": "APW-200",
+   "series": "APW-200",
+   "sourceId": "1230",
+   "source": "https://www.allsheng.com/products-detail-1230",
+   "sourceCategory": "Life Science Detection › Microplate Detection Related › Microplate Washer",
+   "alsoListedIn": [],
+   "subcategory": "Alat Penanganan Cairan",
+   "productType": "Microplate Washer",
+   "orderCodes": [
+    "AS-16020-00",
+    "AS-16011-01",
+    "AS-16011-02",
+    "AS-16011-03",
+    "AS-16011-04"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250905_164445.webp",
+   "image": "/images/products/product-2239.jpg",
+   "specRows": 20
+  },
+  {
+   "id": "product-2240",
+   "name": "Allsheng Nano-1000 Micro-Spectrophotometer",
+   "model": "Nano-1000",
+   "series": "Nano-1000",
+   "sourceId": "1023",
+   "source": "https://www.allsheng.com/products-detail-1023",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Micro-Spectrophotometer",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Microvolume Spectrophotometer",
+   "orderCodes": [
+    "AS-11090-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Micro-Spectrophotometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_100209.webp",
+   "image": "/images/products/product-2240.jpg",
+   "specRows": 30
+  },
+  {
+   "id": "product-2241",
+   "name": "Allsheng Nano-500 Micro-Spectrophotometer",
+   "model": "Nano-500",
+   "series": "Nano-500",
+   "sourceId": "1307",
+   "source": "https://www.allsheng.com/products-detail-1307",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Micro-Spectrophotometer",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Microvolume Spectrophotometer",
+   "orderCodes": [
+    "AS-11060-00",
+    "AS-11070-00",
+    "AS-11080-00",
+    "AS-11090-00",
+    "AS-11021-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-micro-spectrophotometer-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-micro-spectrophotometer-series.pdf",
+     "label": "Brosur: Micro-Spectrophotometer Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_3c4725db4a7048f8c2d9a61fe0cfe0a9.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Micro-Spectrophotometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251215_160331.webp",
+   "image": "/images/products/product-2241.jpg",
+   "specRows": 32
+  },
+  {
+   "id": "product-2242",
+   "name": "Allsheng Nano-300 Micro-Spectrophotometer",
+   "model": "Nano-300",
+   "series": "Nano-300",
+   "sourceId": "1175",
+   "source": "https://www.allsheng.com/products-detail-1175",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Micro-Spectrophotometer",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Microvolume Spectrophotometer",
+   "orderCodes": [
+    "AS-11020-00",
+    "AS-11021-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-micro-spectrophotometer-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-micro-spectrophotometer-series.pdf",
+     "label": "Brosur: Micro-Spectrophotometer Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_3c4725db4a7048f8c2d9a61fe0cfe0a9.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Micro-Spectrophotometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251215_161206.webp",
+   "image": "/images/products/product-2242.jpg",
+   "specRows": 26
+  },
+  {
+   "id": "product-2243",
+   "name": "Allsheng Nano-400A Micro-Spectrophotometer",
+   "model": "Nano-400A",
+   "series": "Nano-400A",
+   "sourceId": "1176",
+   "source": "https://www.allsheng.com/products-detail-1176",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Micro-Spectrophotometer",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Microvolume Spectrophotometer",
+   "orderCodes": [
+    "AS-11050-00",
+    "AS-11021-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-micro-spectrophotometer-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-micro-spectrophotometer-series.pdf",
+     "label": "Brosur: Micro-Spectrophotometer Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_3c4725db4a7048f8c2d9a61fe0cfe0a9.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Micro-Spectrophotometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251215_161823.webp",
+   "image": "/images/products/product-2243.jpg",
+   "specRows": 25
+  },
+  {
+   "id": "product-2244",
+   "name": "Allsheng GeneCE-100 Biofragment Analysis System",
+   "model": "GeneCE-100",
+   "series": "GeneCE-100",
+   "sourceId": "1261",
+   "source": "https://www.allsheng.com/products-details-1261",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Biofragment Analysis System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Biofragment Analyzer",
+   "orderCodes": [
+    "AS-31010-00",
+    "AS-31011-01",
+    "AS-31011-02",
+    "AS-31011-03",
+    "AS-31011-04",
+    "AS-31011-05",
+    "AS-31011-06",
+    "AS-31011-07",
+    "AS-31011-96",
+    "AS-31011-97",
+    "AS-31011-98",
+    "AS-31011-99"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Biofragment Analysis System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_093329.webp",
+   "image": "/images/products/product-2244.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2245",
+   "name": "Allsheng GeneCE-Mini Biofragment Analysis System",
+   "model": "GeneCE-Mini",
+   "series": "GeneCE-Mini",
+   "sourceId": "1316",
+   "source": "https://www.allsheng.com/products-detail-1316",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Biofragment Analysis System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Biofragment Analyzer",
+   "orderCodes": [
+    "AS-31050-00",
+    "AS-31051-01",
+    "AS-31051-02",
+    "AS-31051-03",
+    "AS-31051-04",
+    "AS-31051-05",
+    "AS-31051-06",
+    "AS-31011-96",
+    "AS-31011-97",
+    "AS-31011-98",
+    "AS-31051-99"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251226_152006.webp",
+   "image": "/images/products/product-2245.jpg",
+   "specRows": 27
+  },
+  {
+   "id": "product-2246",
+   "name": "Allsheng Ecos-Gene 6400 Automated Nucleic Acid Extraction and PCR System",
+   "model": "Ecos-Gene 6400",
+   "series": "Ecos-Gene 6400",
+   "sourceId": "1174",
+   "source": "https://www.allsheng.com/products-details-1174",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Automated Nucleic Acid Extraction & PCR System",
+   "orderCodes": [
+    "AS-29010-00",
+    "AS-29011-01",
+    "AS-29011-02",
+    "AS-29011-03"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_170500.webp",
+   "image": "/images/products/product-2246.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2247",
+   "name": "Allsheng Emos-Gene 400 Real-Time PCR System",
+   "model": "Emos-Gene 400",
+   "series": "Emos-Gene 400",
+   "sourceId": "1289",
+   "source": "https://www.allsheng.com/products-detail-1289",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_154639.webp",
+   "image": "/images/products/product-2247.jpg",
+   "specRows": 21
+  },
+  {
+   "id": "product-2248",
+   "name": "Allsheng Esan-Gene 496 Real-Time PCR System",
+   "model": "Esan-Gene 496",
+   "series": "Esan-Gene 496",
+   "sourceId": "1291",
+   "source": "https://www.allsheng.com/products-detail-1291",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [
+    "AS-30050-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_092624.webp",
+   "image": "/images/products/product-2248.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2249",
+   "name": "Allsheng Esan-Gene 496A Real-Time PCR System",
+   "model": "Esan-Gene 496A",
+   "series": "Esan-Gene 496A",
+   "sourceId": "1166",
+   "source": "https://www.allsheng.com/products-detail-1166",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [
+    "AS-30070-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_092656.webp",
+   "image": "/images/products/product-2249.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2250",
+   "name": "Allsheng Esan-Gene 696 Real-Time PCR System",
+   "model": "Esan-Gene 696",
+   "series": "Esan-Gene 696",
+   "sourceId": "1292",
+   "source": "https://www.allsheng.com/products-detail-1292",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [
+    "AS-30060-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_092710.webp",
+   "image": "/images/products/product-2250.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2251",
+   "name": "Allsheng Esan-Gene 696A Real-Time PCR System",
+   "model": "Esan-Gene 696A",
+   "series": "Esan-Gene 696A",
+   "sourceId": "1167",
+   "source": "https://www.allsheng.com/products-detail-1167",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [
+    "AS-30080-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_092724.webp",
+   "image": "/images/products/product-2251.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2252",
+   "name": "Allsheng Esan-Gene 162 Real-Time PCR System",
+   "model": "Esan-Gene 162",
+   "series": "Esan-Gene 162",
+   "sourceId": "1168",
+   "source": "https://www.allsheng.com/products-detail-1168",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [
+    "AS-30010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_161545.webp",
+   "image": "/images/products/product-2252.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2253",
+   "name": "Allsheng Esan-Gene 164 Real-Time PCR System",
+   "model": "Esan-Gene 164",
+   "series": "Esan-Gene 164",
+   "sourceId": "1169",
+   "source": "https://www.allsheng.com/products-detail-1169",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Real-Time PCR",
+   "orderCodes": [
+    "AS-30020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_161736.webp",
+   "image": "/images/products/product-2253.jpg",
+   "specRows": 29
+  },
+  {
+   "id": "product-2254",
+   "name": "Allsheng Gene-8C Isothermal Fluorescence PCR",
+   "model": "Gene-8C",
+   "series": "Gene-8C",
+   "sourceId": "1276",
+   "source": "https://www.allsheng.com/products-detail-1276",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Isothermal Fluorescence PCR",
+   "orderCodes": [
+    "AS-20010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_161949.webp",
+   "image": "/images/products/product-2254.jpg",
+   "specRows": 23
+  },
+  {
+   "id": "product-2255",
+   "name": "Allsheng Gene-8C2 Isothermal Fluorescence PCR",
+   "model": "Gene-8C2",
+   "series": "Gene-8C2",
+   "sourceId": "1170",
+   "source": "https://www.allsheng.com/products-detail-1170",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Real-Time PCR (QPCR) System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Isothermal Fluorescence PCR",
+   "orderCodes": [
+    "AS-20020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Real-Time PCR System Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_161949.webp",
+   "image": "/images/products/product-2255.jpg",
+   "specRows": 23
+  },
+  {
+   "id": "product-2256",
+   "name": "Allsheng Fluo-200 Fluorometer",
+   "model": "Fluo-200",
+   "series": "Fluo-200",
+   "sourceId": "1204",
+   "source": "https://www.allsheng.com/products-detail-1204",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Fluorometer & Hybridization System",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Fluorometer",
+   "orderCodes": [
+    "AS-18050-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-fluo-200-800-fluorometer.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-fluo-200-800-fluorometer.pdf",
+     "label": "Brosur: Fluo-200 & Fluo-800 Fluorometer (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_d11c9f35c01a5e0bb912d485ac429c3a.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Fluorometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251215_153744.webp",
+   "image": "/images/products/product-2256.jpg",
+   "specRows": 19
+  },
+  {
+   "id": "product-2257",
+   "name": "Allsheng Fluo-800 Fluorometer",
+   "model": "Fluo-800",
+   "series": "Fluo-800",
+   "sourceId": "1203",
+   "source": "https://www.allsheng.com/products-detail-1203",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Fluorometer & Hybridization System",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Fluorometer",
+   "orderCodes": [
+    "AS-18060-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-fluo-200-800-fluorometer.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-fluo-200-800-fluorometer.pdf",
+     "label": "Brosur: Fluo-200 & Fluo-800 Fluorometer (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_d11c9f35c01a5e0bb912d485ac429c3a.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Fluorometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251215_154427.webp",
+   "image": "/images/products/product-2257.jpg",
+   "specRows": 19
+  },
+  {
+   "id": "product-2258",
+   "name": "Allsheng Fluo-200 Mini Fluorometer",
+   "model": "Fluo-200 Mini",
+   "series": "Fluo-200 Mini",
+   "sourceId": "1179",
+   "source": "https://www.allsheng.com/products-detail-1179",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Fluorometer & Hybridization System",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Fluorometer",
+   "orderCodes": [
+    "AS-18070-00",
+    "AS-18070-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Fluorometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_125559.webp",
+   "image": "/images/products/product-2258.jpg",
+   "specRows": 18
+  },
+  {
+   "id": "product-2259",
+   "name": "Allsheng Fluo-800 Mini Fluorometer",
+   "model": "Fluo-800 Mini",
+   "series": "Fluo-800 Mini",
+   "sourceId": "1180",
+   "source": "https://www.allsheng.com/products-detail-1180",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Fluorometer & Hybridization System",
+   "alsoListedIn": [],
+   "subcategory": "Spektroskopi",
+   "productType": "Fluorometer",
+   "orderCodes": [
+    "AS-18080-00",
+    "AS-18070-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Fluorometer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251216_125619.webp",
+   "image": "/images/products/product-2259.jpg",
+   "specRows": 18
+  },
+  {
+   "id": "product-2260",
+   "name": "Allsheng TDH-500 Hybridization System",
+   "model": "TDH-500",
+   "series": "TDH-500",
+   "sourceId": "1181",
+   "source": "https://www.allsheng.com/products-detail-1181",
+   "sourceCategory": "Life Science Detection › Molecular Biology Detection Related › Fluorometer & Hybridization System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Hybridization System",
+   "orderCodes": [
+    "AS-05010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250829_091732.webp",
+   "image": "/images/products/product-2260.jpg",
+   "specRows": 14
+  },
+  {
+   "id": "product-2261",
+   "name": "Allsheng Cyteprep 4 Automated Tissue Dissociation",
+   "model": "Cyteprep 4",
+   "series": "Cyteprep 4",
+   "sourceId": "1322",
+   "source": "https://www.allsheng.com/products-details-1322",
+   "sourceCategory": "Life Science Detection › Cell Biology Related › Automated Tissue Dissociation",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Automated Tissue Dissociator",
+   "orderCodes": [
+    "AS-32170-00",
+    "AS-32171-01",
+    "AS-32171-02",
+    "AS-32171-03",
+    "AS-32171-04",
+    "AS-32171-05",
+    "AS-32171-06"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Cyteprep Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260106_170127.webp",
+   "image": "/images/products/product-2261.jpg",
+   "specRows": 23
+  },
+  {
+   "id": "product-2262",
+   "name": "Allsheng Cyteprep 8 Automated Tissue Dissociation",
+   "model": "Cyteprep 8",
+   "series": "Cyteprep 8",
+   "sourceId": "1323",
+   "source": "https://www.allsheng.com/products-details-1323",
+   "sourceCategory": "Life Science Detection › Cell Biology Related › Automated Tissue Dissociation",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Automated Tissue Dissociator",
+   "orderCodes": [
+    "AS-32180-00",
+    "AS-32171-01",
+    "AS-32171-02",
+    "AS-32171-03",
+    "AS-32171-04",
+    "AS-32171-05",
+    "AS-32171-06"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Cyteprep Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260106_171551.webp",
+   "image": "/images/products/product-2262.jpg",
+   "specRows": 23
+  },
+  {
+   "id": "product-2263",
+   "name": "Allsheng Leap-Count 100 Automated Cell Counter",
+   "model": "Leap-Count 100",
+   "series": "Leap-Count 100",
+   "sourceId": "1195",
+   "source": "https://www.allsheng.com/products-detail-1195",
+   "sourceCategory": "Life Science Detection › Cell Biology Related › Cell Counter",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Cell Counter",
+   "orderCodes": [
+    "AS-32020-00",
+    "AS-32011-01",
+    "AS-32011-02",
+    "AS-32011-03",
+    "AS-32011-04"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Cell Counter Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250829_094455.webp",
+   "image": "/images/products/product-2263.jpg",
+   "specRows": 27
+  },
+  {
+   "id": "product-2264",
+   "name": "Allsheng Leap-Count 100A Automated Cell Counter",
+   "model": "Leap-Count 100A",
+   "series": "Leap-Count 100A",
+   "sourceId": "1182",
+   "source": "https://www.allsheng.com/products-detail-1182",
+   "sourceCategory": "Life Science Detection › Cell Biology Related › Cell Counter",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Cell Counter",
+   "orderCodes": [
+    "AS-32010-00",
+    "AS-32011-01",
+    "AS-32011-02",
+    "AS-32011-03",
+    "AS-32011-04"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Cell Counter Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250922_102437.webp",
+   "image": "/images/products/product-2264.jpg",
+   "specRows": 27
+  },
+  {
+   "id": "product-2265",
+   "name": "Allsheng Leap-Count 300 Automated Cell Counter",
+   "model": "Leap-Count 300",
+   "series": "Leap-Count 300",
+   "sourceId": "1324",
+   "source": "https://www.allsheng.com/products-detail-1324",
+   "sourceCategory": "Life Science Detection › Cell Biology Related › Cell Counter",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Cell Counter",
+   "orderCodes": [
+    "AS-32040-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Cell Counter Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260515_160330.webp",
+   "image": "/images/products/product-2265.jpg",
+   "specRows": 20
+  },
+  {
+   "id": "product-2266",
+   "name": "Allsheng Leap-Count 300A Automated Cell Counter",
+   "model": "Leap-Count 300A",
+   "series": "Leap-Count 300A",
+   "sourceId": "1325",
+   "source": "https://www.allsheng.com/products-detail-1325",
+   "sourceCategory": "Life Science Detection › Cell Biology Related › Cell Counter",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Cell Counter",
+   "orderCodes": [
+    "AS-32030-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Cell Counter Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20260515_160712.webp",
+   "image": "/images/products/product-2266.jpg",
+   "specRows": 18
+  },
+  {
+   "id": "product-2267",
+   "name": "Allsheng Bioprep-6 Homogenizer",
+   "model": "Bioprep-6",
+   "series": "Bioprep-6",
+   "sourceId": "1076",
+   "source": "https://www.allsheng.com/products-detail-1076",
+   "sourceCategory": "Laboratory Instrument › Homogenizer",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Bead Homogenizer",
+   "orderCodes": [
+    "AS-13020-00",
+    "AS-13021-01",
+    "AS-13021-02",
+    "AS-13021-03",
+    "AS-13021-04"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Homogenizer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_110529.webp",
+   "image": "/images/products/product-2267.jpg",
+   "specRows": 23
+  },
+  {
+   "id": "product-2268",
+   "name": "Allsheng Bioprep-24 Homogenizer",
+   "model": "Bioprep-24",
+   "series": "Bioprep-24",
+   "sourceId": "1077",
+   "source": "https://www.allsheng.com/products-detail-1077",
+   "sourceCategory": "Laboratory Instrument › Homogenizer",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Bead Homogenizer",
+   "orderCodes": [
+    "AS-13010-00",
+    "AS-13011-01",
+    "AS-13011-02",
+    "AS-13011-30",
+    "AS-13011-03",
+    "AS-13011-04",
+    "AS-13011-05",
+    "AS-13011-06",
+    "AS-13011-07",
+    "AS-13011-08",
+    "AS-13011-09",
+    "AS-13011-10",
+    "AS-13011-12",
+    "AS-13011-13"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Homogenizer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_110657.webp",
+   "image": "/images/products/product-2268.jpg",
+   "specRows": 32
+  },
+  {
+   "id": "product-2269",
+   "name": "Allsheng Bioprep-24R Homogenizer",
+   "model": "Bioprep-24R",
+   "series": "Bioprep-24R",
+   "sourceId": "1078",
+   "source": "https://www.allsheng.com/products-detail-1078",
+   "sourceCategory": "Laboratory Instrument › Homogenizer",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Bead Homogenizer",
+   "orderCodes": [
+    "AS-13030-00",
+    "AS-13011-01",
+    "AS-13011-02",
+    "AS-13011-30",
+    "AS-13011-03",
+    "AS-13011-04",
+    "AS-13011-05",
+    "AS-13011-06",
+    "AS-13011-07",
+    "AS-13011-08",
+    "AS-13011-09",
+    "AS-13011-10",
+    "AS-13011-12",
+    "AS-13011-13"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Homogenizer Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_111411.webp",
+   "image": "/images/products/product-2269.jpg",
+   "specRows": 35
+  },
+  {
+   "id": "product-2270",
+   "name": "Allsheng iCen-24 High Speed Centrifuge",
+   "model": "iCen-24",
+   "series": "iCen-24",
+   "sourceId": "1079",
+   "source": "https://www.allsheng.com/products-detail-1079",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "High Speed Centrifuge",
+   "orderCodes": [
+    "AS-08120-00",
+    "AS-08121-01",
+    "AS-08121-02",
+    "AS-08121-03",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_112730.webp",
+   "image": "/images/products/product-2270.jpg",
+   "specRows": 25
+  },
+  {
+   "id": "product-2271",
+   "name": "Allsheng iCen-24R High Speed Centrifuge",
+   "model": "iCen-24R",
+   "series": "iCen-24R",
+   "sourceId": "1080",
+   "source": "https://www.allsheng.com/products-detail-1080",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Refrigerated Microcentrifuge",
+   "orderCodes": [
+    "AS-08130-00",
+    "AS-08121-01",
+    "AS-08121-02",
+    "AS-08121-03",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_125123.webp",
+   "image": "/images/products/product-2271.jpg",
+   "specRows": 28
+  },
+  {
+   "id": "product-2272",
+   "name": "Allsheng Mini-15K High Speed Centrifuge",
+   "model": "Mini-15K",
+   "series": "Mini-15K",
+   "sourceId": "1033",
+   "source": "https://www.allsheng.com/products-detail-1033",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "High Speed Centrifuge",
+   "orderCodes": [
+    "AS-08110-00",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250922_150031.webp",
+   "image": "/images/products/product-2272.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2273",
+   "name": "Allsheng Mini-6KC Mini Centrifuge",
+   "model": "Mini-6KC",
+   "series": "Mini-6KC",
+   "sourceId": "1082",
+   "source": "https://www.allsheng.com/products-detail-1082",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Mini Centrifuge",
+   "orderCodes": [
+    "AS-08020-00",
+    "AS-08021-01",
+    "AS-08021-02",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_125447.webp",
+   "image": "/images/products/product-2273.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2274",
+   "name": "Allsheng Mini-6KS Mini Centrifuge",
+   "model": "Mini-6KS",
+   "series": "Mini-6KS",
+   "sourceId": "1083",
+   "source": "https://www.allsheng.com/products-detail-1083",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Mini Centrifuge",
+   "orderCodes": [
+    "AS-08030-00",
+    "AS-08031-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_125647.webp",
+   "image": "/images/products/product-2274.jpg",
+   "specRows": 9
+  },
+  {
+   "id": "product-2275",
+   "name": "Allsheng Mini-6K Mini Centrifuge",
+   "model": "Mini-6K",
+   "series": "Mini-6K",
+   "sourceId": "1278",
+   "source": "https://www.allsheng.com/products-detail-1278",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Mini Centrifuge",
+   "orderCodes": [
+    "AS-08060-00",
+    "AS-08061-01",
+    "AS-08061-02",
+    "AS-08061-03",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_131510.webp",
+   "image": "/images/products/product-2275.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2276",
+   "name": "Allsheng Mini-7K Mini Centrifuge",
+   "model": "Mini-7K",
+   "series": "Mini-7K",
+   "sourceId": "1277",
+   "source": "https://www.allsheng.com/products-detail-1277",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Mini Centrifuge",
+   "orderCodes": [
+    "AS-08070-00",
+    "AS-08061-01",
+    "AS-08061-02",
+    "AS-08061-03",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_131510.webp",
+   "image": "/images/products/product-2276.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2277",
+   "name": "Allsheng Mini-10K Mini Centrifuge",
+   "model": "Mini-10K",
+   "series": "Mini-10K",
+   "sourceId": "1084",
+   "source": "https://www.allsheng.com/products-detail-1084",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Mini Centrifuge",
+   "orderCodes": [
+    "AS-08080-00",
+    "AS-08061-01",
+    "AS-08061-02",
+    "AS-08061-03",
+    "AS-08061-04",
+    "AS-08041-01",
+    "AS-08041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_131510.webp",
+   "image": "/images/products/product-2277.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2278",
+   "name": "Allsheng MPC-P25 Microplate Centrifuge",
+   "model": "MPC-P25",
+   "series": "MPC-P25",
+   "sourceId": "1035",
+   "source": "https://www.allsheng.com/products-detail-1035",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Microplate Centrifuge",
+   "orderCodes": [
+    "AS-08090-00",
+    "AS-08091-01",
+    "AS-08091-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250922_151937.webp",
+   "image": "/images/products/product-2278.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2279",
+   "name": "Allsheng Mini-P25 Microplate Centrifuge",
+   "model": "Mini-P25",
+   "series": "Mini-P25",
+   "sourceId": "1086",
+   "source": "https://www.allsheng.com/products-detail-1086",
+   "sourceCategory": "Laboratory Instrument › Centrifuge",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Microplate Centrifuge",
+   "orderCodes": [
+    "AS-08010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-centrifuge-series.pdf",
+     "label": "Brosur: Centrifuge Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_6beb42aec87aabc80a865c0135471421.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_131920.webp",
+   "image": "/images/products/product-2279.jpg",
+   "specRows": 8
+  },
+  {
+   "id": "product-2280",
+   "name": "Allsheng MSC-3000 Thermo Shaker Incubator",
+   "model": "MSC-3000",
+   "series": "MSC-3000",
+   "sourceId": "1087",
+   "source": "https://www.allsheng.com/products-detail-1087",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-02080-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_133524.webp",
+   "image": "/images/products/product-2280.jpg",
+   "specRows": 27
+  },
+  {
+   "id": "product-2281",
+   "name": "Allsheng MS-3000 Thermo Shaker Incubator",
+   "model": "MS-3000",
+   "series": "MS-3000",
+   "sourceId": "1088",
+   "source": "https://www.allsheng.com/products-detail-1088",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-02090-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_134940.webp",
+   "image": "/images/products/product-2281.jpg",
+   "specRows": 23
+  },
+  {
+   "id": "product-2282",
+   "name": "Allsheng MSC-100 Thermo Shaker Incubator",
+   "model": "MSC-100",
+   "series": "MSC-100",
+   "sourceId": "1089",
+   "source": "https://www.allsheng.com/products-detail-1089",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-02020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_135403.webp",
+   "image": "/images/products/product-2282.jpg",
+   "specRows": 17
+  },
+  {
+   "id": "product-2283",
+   "name": "Allsheng MS-100 Thermo Shaker Incubator",
+   "model": "MS-100",
+   "series": "MS-100",
+   "sourceId": "1090",
+   "source": "https://www.allsheng.com/products-detail-1090",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-02010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_135721.webp",
+   "image": "/images/products/product-2283.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2284",
+   "name": "Allsheng TMS-200 Thermo Shaker Incubator",
+   "model": "TMS-200",
+   "series": "TMS-200",
+   "sourceId": "1091",
+   "source": "https://www.allsheng.com/products-detail-1091",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-02050-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_140349.webp",
+   "image": "/images/products/product-2284.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2285",
+   "name": "Allsheng TMS-300 Thermo Shaker Incubator",
+   "model": "TMS-300",
+   "series": "TMS-300",
+   "sourceId": "1092",
+   "source": "https://www.allsheng.com/products-detail-1092",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-02060-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_140607.webp",
+   "image": "/images/products/product-2285.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2286",
+   "name": "Allsheng MB100-2A Thermo Shaker",
+   "model": "MB100-2A",
+   "series": "MB100-2A",
+   "sourceId": "1093",
+   "source": "https://www.allsheng.com/products-detail-1093",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-03030-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_143509.webp",
+   "image": "/images/products/product-2286.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2287",
+   "name": "Allsheng MB100-4A Microplate Thermo Shaker",
+   "model": "MB100-4A",
+   "series": "MB100-4A",
+   "sourceId": "1094",
+   "source": "https://www.allsheng.com/products-detail-1094",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Thermo Shaker",
+   "orderCodes": [
+    "AS-03020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_143842.webp",
+   "image": "/images/products/product-2287.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2288",
+   "name": "Allsheng MK100-2A Microplate Incubator",
+   "model": "MK100-2A",
+   "series": "MK100-2A",
+   "sourceId": "1095",
+   "source": "https://www.allsheng.com/products-detail-1095",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Inkubator",
+   "productType": "Microplate Incubator",
+   "orderCodes": [
+    "AS-01140-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_144100.webp",
+   "image": "/images/products/product-2288.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2289",
+   "name": "Allsheng MK100-4A Microplate Incubator",
+   "model": "MK100-4A",
+   "series": "MK100-4A",
+   "sourceId": "1096",
+   "source": "https://www.allsheng.com/products-detail-1096",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Inkubator",
+   "productType": "Microplate Incubator",
+   "orderCodes": [
+    "AS-01060-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_144150.webp",
+   "image": "/images/products/product-2289.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2290",
+   "name": "Allsheng MX100-4A Microplate Shaker",
+   "model": "MX100-4A",
+   "series": "MX100-4A",
+   "sourceId": "1097",
+   "source": "https://www.allsheng.com/products-detail-1097",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Microplate Shaker",
+   "orderCodes": [
+    "AS-04040-00",
+    "AS-04041-01",
+    "AS-04041-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_144402.webp",
+   "image": "/images/products/product-2290.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2291",
+   "name": "Allsheng MTV-100 Multi-Tube Vortexer",
+   "model": "MTV-100",
+   "series": "MTV-100",
+   "sourceId": "1098",
+   "source": "https://www.allsheng.com/products-detail-1098",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Multi-Tube Vortex Mixer",
+   "orderCodes": [
+    "AS-02040-00",
+    "AS-02041-01",
+    "AS-02041-02",
+    "AS-02041-03",
+    "AS-02041-04",
+    "AS-02041-05",
+    "AS-02041-06",
+    "AS-02041-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_144704.webp",
+   "image": "/images/products/product-2291.jpg",
+   "specRows": 18
+  },
+  {
+   "id": "product-2292",
+   "name": "Allsheng MTV-1 Mini Vortex",
+   "model": "MTV-1",
+   "series": "MTV-1",
+   "sourceId": "1099",
+   "source": "https://www.allsheng.com/products-detail-1099",
+   "sourceCategory": "Laboratory Instrument › Thermo Shaker and Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Vortex Mixer",
+   "orderCodes": [
+    "AS-02080-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-thermo-shaker-and-incubator-series.pdf",
+     "label": "Brosur: Thermo Shaker and Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_2733b2f3b8376de25bf6b192e76784e4.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Thermo Shaker and Incubator Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_145156.webp",
+   "image": "/images/products/product-2292.jpg",
+   "specRows": 9
+  },
+  {
+   "id": "product-2293",
+   "name": "Allsheng MK-3000 Dry Bath Incubator",
+   "model": "MK-3000",
+   "series": "MK-3000",
+   "sourceId": "1100",
+   "source": "https://www.allsheng.com/products-detail-1100",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01280-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_151358.webp",
+   "image": "/images/products/product-2293.jpg",
+   "specRows": 25
+  },
+  {
+   "id": "product-2294",
+   "name": "Allsheng MK2000-1 Dry Bath Incubator",
+   "model": "MK2000-1",
+   "series": "MK2000-1",
+   "sourceId": "1101",
+   "source": "https://www.allsheng.com/products-detail-1101",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01180-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_151813.webp",
+   "image": "/images/products/product-2294.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2295",
+   "name": "Allsheng MK2000-2 Dry Bath Incubator",
+   "model": "MK2000-2",
+   "series": "MK2000-2",
+   "sourceId": "1104",
+   "source": "https://www.allsheng.com/products-detail-1104",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01190-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_153255.webp",
+   "image": "/images/products/product-2295.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2296",
+   "name": "Allsheng MK2000-2E Dry Bath Incubator",
+   "model": "MK2000-2E",
+   "series": "MK2000-2E",
+   "sourceId": "1102",
+   "source": "https://www.allsheng.com/products-detail-1102",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01120-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_152440.webp",
+   "image": "/images/products/product-2296.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2297",
+   "name": "Allsheng MK2000-2HL Dry Bath Incubator",
+   "model": "MK2000-2HL",
+   "series": "MK2000-2HL",
+   "sourceId": "1051",
+   "source": "https://www.allsheng.com/products-detail-1051",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01210-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250822_112755.webp",
+   "image": "/images/products/product-2297.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2298",
+   "name": "Allsheng MK200-1 Dry Bath Incubator",
+   "model": "MK200-1",
+   "series": "MK200-1",
+   "sourceId": "1105",
+   "source": "https://www.allsheng.com/products-detail-1105",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01080-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_153443.webp",
+   "image": "/images/products/product-2298.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2299",
+   "name": "Allsheng MK200-1A Dry Bath Incubator",
+   "model": "MK200-1A",
+   "series": "MK200-1A",
+   "sourceId": "1106",
+   "source": "https://www.allsheng.com/products-detail-1106",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01090-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_153658.webp",
+   "image": "/images/products/product-2299.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2300",
+   "name": "Allsheng MK200-2 Dry Bath Incubator",
+   "model": "MK200-2",
+   "series": "MK200-2",
+   "sourceId": "1107",
+   "source": "https://www.allsheng.com/products-detail-1107",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01100-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_153834.webp",
+   "image": "/images/products/product-2300.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2301",
+   "name": "Allsheng MK200-4 Dry Bath Incubator",
+   "model": "MK200-4",
+   "series": "MK200-4",
+   "sourceId": "1108",
+   "source": "https://www.allsheng.com/products-detail-1108",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01110-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_154026.webp",
+   "image": "/images/products/product-2301.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2302",
+   "name": "Allsheng MK-20 Dry Bath Incubator",
+   "model": "MK-20",
+   "series": "MK-20",
+   "sourceId": "1109",
+   "source": "https://www.allsheng.com/products-detail-1109",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01050-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_154238.webp",
+   "image": "/images/products/product-2302.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2303",
+   "name": "Allsheng MK-10 Dry Bath Incubator",
+   "model": "MK-10",
+   "series": "MK-10",
+   "sourceId": "1060",
+   "source": "https://www.allsheng.com/products-detail-1060",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01040-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250822_164011.webp",
+   "image": "/images/products/product-2303.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2304",
+   "name": "Allsheng K30 Dry Bath Incubator",
+   "model": "K30",
+   "series": "K30",
+   "sourceId": "1110",
+   "source": "https://www.allsheng.com/products-detail-1110",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01030-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_154407.webp",
+   "image": "/images/products/product-2304.jpg",
+   "specRows": 9
+  },
+  {
+   "id": "product-2305",
+   "name": "Allsheng MiniT Mini-Dry Bath Incubator",
+   "model": "MiniT",
+   "series": "MiniT",
+   "sourceId": "1111",
+   "source": "https://www.allsheng.com/products-detail-1111",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01130-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_154611.webp",
+   "image": "/images/products/product-2305.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2306",
+   "name": "Allsheng MiniT-C Mini-Dry Bath Incubator",
+   "model": "MiniT-C",
+   "series": "MiniT-C",
+   "sourceId": "1113",
+   "source": "https://www.allsheng.com/products-detail-1113",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01170-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_160032.webp",
+   "image": "/images/products/product-2306.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2307",
+   "name": "Allsheng MiniT-100 Mini-Dry Bath Incubator",
+   "model": "MiniT-100",
+   "series": "MiniT-100",
+   "sourceId": "1114",
+   "source": "https://www.allsheng.com/products-detail-1114",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01150-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_160404.webp",
+   "image": "/images/products/product-2307.jpg",
+   "specRows": 11
+  },
+  {
+   "id": "product-2308",
+   "name": "Allsheng MiniT-100H Mini-Dry Bath Incubator",
+   "model": "MiniT-100H",
+   "series": "MiniT-100H",
+   "sourceId": "1063",
+   "source": "https://www.allsheng.com/products-detail-1063",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01160-00",
+    "AS-01131-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250822_171122.webp",
+   "image": "/images/products/product-2308.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2309",
+   "name": "Allsheng MiniT-H2C Mini-Dry Bath Incubator",
+   "model": "MiniT-H2C",
+   "series": "MiniT-H2C",
+   "sourceId": "1115",
+   "source": "https://www.allsheng.com/products-detail-1115",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01230-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_160948.webp",
+   "image": "/images/products/product-2309.jpg",
+   "specRows": 14
+  },
+  {
+   "id": "product-2310",
+   "name": "Allsheng MiniT-H3 Mini-Dry Bath Incubator",
+   "model": "MiniT-H3",
+   "series": "MiniT-H3",
+   "sourceId": "1116",
+   "source": "https://www.allsheng.com/products-detail-1116",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01220-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_161351.webp",
+   "image": "/images/products/product-2310.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2311",
+   "name": "Allsheng IB-10HL Dry Bath Incubator",
+   "model": "IB-10HL",
+   "series": "IB-10HL",
+   "sourceId": "1117",
+   "source": "https://www.allsheng.com/products-detail-1117",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01270-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_161755.webp",
+   "image": "/images/products/product-2311.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2312",
+   "name": "Allsheng IB-20HL Dry Bath Incubator",
+   "model": "IB-20HL",
+   "series": "IB-20HL",
+   "sourceId": "1118",
+   "source": "https://www.allsheng.com/products-detail-1118",
+   "sourceCategory": "Laboratory Instrument › Dry Bath Incubator",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pemanas",
+   "productType": "Dry Bath Incubator",
+   "orderCodes": [
+    "AS-01280-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-dry-bath-incubator-series.pdf",
+     "label": "Brosur: Dry Bath Incubator Series (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_24a38e5deb82a5571313df89f04a0914.pdf"
+    },
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Dry Bath Incubator Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_162001.webp",
+   "image": "/images/products/product-2312.jpg",
+   "specRows": 15
+  },
+  {
+   "id": "product-2313",
+   "name": "Allsheng SealBio-1 Automated Sealer",
+   "model": "SealBio-1",
+   "series": "SealBio-1",
+   "sourceId": "1279",
+   "source": "https://www.allsheng.com/products-detail-1279",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Sealer",
+   "orderCodes": [
+    "AS-15010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Microplate Sealer & Tearer Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251209_161042.webp",
+   "image": "/images/products/product-2313.jpg",
+   "specRows": 19
+  },
+  {
+   "id": "product-2314",
+   "name": "Allsheng SealBio-2 Semi Automated Plate Sealer",
+   "model": "SealBio-2",
+   "series": "SealBio-2",
+   "sourceId": "1074",
+   "source": "https://www.allsheng.com/products-detail-1074",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Sealer",
+   "orderCodes": [
+    "AS-15020-00",
+    "AS-15021-01",
+    "AS-15021-02",
+    "AS-15021-03",
+    "AS-15021-11",
+    "AS-15021-12",
+    "AS-15021-13"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Microplate Sealer & Tearer Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_105529.webp",
+   "image": "/images/products/product-2314.jpg",
+   "specRows": 20
+  },
+  {
+   "id": "product-2315",
+   "name": "Allsheng SealBio-3 Automated Sealer",
+   "model": "SealBio-3",
+   "series": "SealBio-3",
+   "sourceId": "1075",
+   "source": "https://www.allsheng.com/products-detail-1075",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Sealer",
+   "orderCodes": [
+    "AS-15030-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [
+    {
+     "title": "Microplate Sealer & Tearer Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20251209_161811.webp",
+   "image": "/images/products/product-2315.jpg",
+   "specRows": 18
+  },
+  {
+   "id": "product-2316",
+   "name": "Allsheng SealBio-10 Automated Sealer",
+   "model": "SealBio-10",
+   "series": "SealBio-10",
+   "sourceId": "1358",
+   "source": "https://www.allsheng.com/products-detail-1358",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Sealer",
+   "orderCodes": [
+    "AS-15050-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261009_160629.webp",
+   "image": "/images/products/product-2316.jpg",
+   "specRows": 14
+  },
+  {
+   "id": "product-2317",
+   "name": "Allsheng SealBio-20 Automated Sealer",
+   "model": "SealBio-20",
+   "series": "SealBio-20",
+   "sourceId": "1359",
+   "source": "https://www.allsheng.com/products-detail-1359",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Sealer",
+   "orderCodes": [
+    "AS-15060-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261009_162652.webp",
+   "image": "/images/products/product-2317.jpg",
+   "specRows": 17
+  },
+  {
+   "id": "product-2318",
+   "name": "Allsheng SealBio-2000 Automated Plate Seal Remover",
+   "model": "SealBio-2000",
+   "series": "SealBio-2000",
+   "sourceId": "1360",
+   "source": "https://www.allsheng.com/products-detail-1360",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Seal Remover",
+   "orderCodes": [
+    "AS-15080-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261009_165706.webp",
+   "image": "/images/products/product-2318.jpg",
+   "specRows": 17
+  },
+  {
+   "id": "product-2319",
+   "name": "Allsheng SealBio-1000 Automated Plate Seal Remover",
+   "model": "SealBio-1000",
+   "series": "SealBio-1000",
+   "sourceId": "1361",
+   "source": "https://www.allsheng.com/products-detail-1361",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Microplate Seal Remover",
+   "orderCodes": [
+    "AS-15070-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20261009_171433.webp",
+   "image": "/images/products/product-2319.jpg",
+   "specRows": 18
+  },
+  {
+   "id": "product-2320",
+   "name": "Allsheng FCM-2 Film Cutting Machine",
+   "model": "FCM-2",
+   "series": "FCM-2",
+   "sourceId": "1216",
+   "source": "https://www.allsheng.com/products-detail-1216",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Film Cutting Machine",
+   "orderCodes": [],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Microplate Sealer & Tearer Series Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250904_154616.webp",
+   "image": "/images/products/product-2320.jpg",
+   "specRows": 8
+  },
+  {
+   "id": "product-2321",
+   "name": "Allsheng FCM-3 Film Cutting Machine",
+   "model": "FCM-3",
+   "series": "FCM-3",
+   "sourceId": "1200",
+   "source": "https://www.allsheng.com/products-detail-1200",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Persiapan Sampel",
+   "productType": "Film Cutting Machine",
+   "orderCodes": [
+    "AS-17020-00",
+    "AS-17021-01"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250904_161141.webp",
+   "image": "/images/products/product-2321.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2322",
+   "name": "Allsheng Foil Heat Seal",
+   "model": "Foil Heat Seal",
+   "series": "Heat Seal",
+   "sourceId": "1232",
+   "source": "https://www.allsheng.com/products-detail-1232",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Alat Laboratorium Umum",
+   "productType": "Plate Sealing",
+   "orderCodes": [],
+   "warranty": false,
+   "consumable": true,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250910_171431.webp",
+   "image": "/images/products/product-2322.jpg",
+   "specRows": 5
+  },
+  {
+   "id": "product-2323",
+   "name": "Allsheng Pierce Foil Heat Seal",
+   "model": "Pierce Foil Heat Seal",
+   "series": "Pierce Seal",
+   "sourceId": "1268",
+   "source": "https://www.allsheng.com/products-detail-1268",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Alat Laboratorium Umum",
+   "productType": "Plate Sealing",
+   "orderCodes": [],
+   "warranty": false,
+   "consumable": true,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250911_134353.webp",
+   "image": "/images/products/product-2323.jpg",
+   "specRows": 5
+  },
+  {
+   "id": "product-2324",
+   "name": "Allsheng High Transmittance Pressure Sensitive Seal",
+   "model": "High Transmittance Pressure Sensitive Seal",
+   "series": "Pressure Sensitive Seal",
+   "sourceId": "1234",
+   "source": "https://www.allsheng.com/products-detail-1234",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Alat Laboratorium Umum",
+   "productType": "Plate Sealing",
+   "orderCodes": [],
+   "warranty": false,
+   "consumable": true,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250911_142610.webp",
+   "image": "/images/products/product-2324.jpg",
+   "specRows": 5
+  },
+  {
+   "id": "product-2325",
+   "name": "Allsheng High Transmittance Adhesive Seal",
+   "model": "High Transmittance Adhesive Seal",
+   "series": "Adhesive Seal",
+   "sourceId": "1235",
+   "source": "https://www.allsheng.com/products-detail-1235",
+   "sourceCategory": "Laboratory Instrument › Microplate Sealer/Remover & Consumables",
+   "alsoListedIn": [],
+   "subcategory": "Alat Laboratorium Umum",
+   "productType": "Plate Sealing",
+   "orderCodes": [],
+   "warranty": false,
+   "consumable": true,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250911_143158.webp",
+   "image": "/images/products/product-2325.jpg",
+   "specRows": 5
+  },
+  {
+   "id": "product-2326",
+   "name": "Allsheng HM-3000A Bacti-Cinerator Sterilizer",
+   "model": "HM-3000A",
+   "series": "HM-3000A",
+   "sourceId": "1125",
+   "source": "https://www.allsheng.com/products-detail-1125",
+   "sourceCategory": "Laboratory Instrument › Sterilizer",
+   "alsoListedIn": [],
+   "subcategory": "Sterilisasi",
+   "productType": "Bacti-Cinerator Sterilizer",
+   "orderCodes": [
+    "AS-07020-00",
+    "AS-07021-01",
+    "AS-07021-03"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_171031.webp",
+   "image": "/images/products/product-2326.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2327",
+   "name": "Allsheng HM-3000C Bacti-Cinerator Sterilizer",
+   "model": "HM-3000C",
+   "series": "HM-3000C",
+   "sourceId": "1126",
+   "source": "https://www.allsheng.com/products-detail-1126",
+   "sourceCategory": "Laboratory Instrument › Sterilizer",
+   "alsoListedIn": [],
+   "subcategory": "Sterilisasi",
+   "productType": "Bacti-Cinerator Sterilizer",
+   "orderCodes": [
+    "AS-07050-00",
+    "AS-07051-01",
+    "AS-07051-03"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_171258.webp",
+   "image": "/images/products/product-2327.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2328",
+   "name": "Allsheng HM-3000D Bacti-Cinerator Sterilizer",
+   "model": "HM-3000D",
+   "series": "HM-3000D",
+   "sourceId": "1127",
+   "source": "https://www.allsheng.com/products-detail-1127",
+   "sourceCategory": "Laboratory Instrument › Sterilizer",
+   "alsoListedIn": [],
+   "subcategory": "Sterilisasi",
+   "productType": "Bacti-Cinerator Sterilizer",
+   "orderCodes": [
+    "AS-07090-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_172111.webp",
+   "image": "/images/products/product-2328.jpg",
+   "specRows": 9
+  },
+  {
+   "id": "product-2329",
+   "name": "Allsheng HM-3000E Bacti-Cinerator Sterilizer",
+   "model": "HM-3000E",
+   "series": "HM-3000E",
+   "sourceId": "1128",
+   "source": "https://www.allsheng.com/products-detail-1128",
+   "sourceCategory": "Laboratory Instrument › Sterilizer",
+   "alsoListedIn": [],
+   "subcategory": "Sterilisasi",
+   "productType": "Bacti-Cinerator Sterilizer",
+   "orderCodes": [
+    "AS-07100-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_085423.webp",
+   "image": "/images/products/product-2329.jpg",
+   "specRows": 9
+  },
+  {
+   "id": "product-2330",
+   "name": "Allsheng GBS-5000A Glass Bead Sterilizer",
+   "model": "GBS-5000A",
+   "series": "GBS-5000A",
+   "sourceId": "1129",
+   "source": "https://www.allsheng.com/products-detail-1129",
+   "sourceCategory": "Laboratory Instrument › Sterilizer",
+   "alsoListedIn": [],
+   "subcategory": "Sterilisasi",
+   "productType": "Glass Bead Sterilizer",
+   "orderCodes": [
+    "AS-07070-00",
+    "AS-07071-01",
+    "AS-07071-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_085625.webp",
+   "image": "/images/products/product-2330.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2331",
+   "name": "Allsheng GBS-5000B Glass Bead Sterilizer",
+   "model": "GBS-5000B",
+   "series": "GBS-5000B",
+   "sourceId": "1130",
+   "source": "https://www.allsheng.com/products-detail-1130",
+   "sourceCategory": "Laboratory Instrument › Sterilizer",
+   "alsoListedIn": [],
+   "subcategory": "Sterilisasi",
+   "productType": "Glass Bead Sterilizer",
+   "orderCodes": [
+    "AS-07080-00",
+    "AS-07071-01",
+    "AS-07071-02"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": null,
+   "documents": [],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_090512.webp",
+   "image": "/images/products/product-2331.jpg",
+   "specRows": 12
+  },
+  {
+   "id": "product-2332",
+   "name": "Allsheng OS-100 Orbital Shaker",
+   "model": "OS-100",
+   "series": "OS-100",
+   "sourceId": "1119",
+   "source": "https://www.allsheng.com/products-detail-1119",
+   "sourceCategory": "Laboratory Instrument › Orbital Shaker",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Orbital Shaker",
+   "orderCodes": [
+    "AS-04030-00",
+    "AS-04021-01",
+    "AS-04021-02",
+    "AS-04021-03",
+    "AS-04021-04",
+    "AS-04021-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_162718.webp",
+   "image": "/images/products/product-2332.jpg",
+   "specRows": 15
+  },
+  {
+   "id": "product-2333",
+   "name": "Allsheng OS-200 Orbital Shaker",
+   "model": "OS-200",
+   "series": "OS-200",
+   "sourceId": "1120",
+   "source": "https://www.allsheng.com/products-detail-1120",
+   "sourceCategory": "Laboratory Instrument › Orbital Shaker",
+   "alsoListedIn": [],
+   "subcategory": "Alat Pencampur",
+   "productType": "Orbital Shaker",
+   "orderCodes": [
+    "AS-04020-00",
+    "AS-04021-01",
+    "AS-04021-02",
+    "AS-04021-03",
+    "AS-04021-04",
+    "AS-04021-05"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250827_162916.webp",
+   "image": "/images/products/product-2333.jpg",
+   "specRows": 15
+  },
+  {
+   "id": "product-2334",
+   "name": "Allsheng Mini-ES2 Mini-Electrophoresis System",
+   "model": "Mini-ES2",
+   "series": "Mini-ES2",
+   "sourceId": "1196",
+   "source": "https://www.allsheng.com/products-detail-1196",
+   "sourceCategory": "Laboratory Instrument › Mini Electrophoresis System",
+   "alsoListedIn": [],
+   "subcategory": "Instrumen Analitik",
+   "productType": "Mini Electrophoresis System",
+   "orderCodes": [
+    "AS-14020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250904_103521.webp",
+   "image": "/images/products/product-2334.jpg",
+   "specRows": 13
+  },
+  {
+   "id": "product-2335",
+   "name": "Allsheng TD2-12 Gel Card Centrifuge",
+   "model": "TD2-12",
+   "series": "TD2-12",
+   "sourceId": "1131",
+   "source": "https://www.allsheng.com/products-detail-1131",
+   "sourceCategory": "Laboratory Instrument › Others",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Gel Card Centrifuge",
+   "orderCodes": [
+    "AS-10030-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_091422.webp",
+   "image": "/images/products/product-2335.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2336",
+   "name": "Allsheng TD2-24 Gel Card Centrifuge",
+   "model": "TD2-24",
+   "series": "TD2-24",
+   "sourceId": "1132",
+   "source": "https://www.allsheng.com/products-detail-1132",
+   "sourceCategory": "Laboratory Instrument › Others",
+   "alsoListedIn": [],
+   "subcategory": "Sentrifugasi",
+   "productType": "Gel Card Centrifuge",
+   "orderCodes": [
+    "AS-10010-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [
+    {
+     "title": "Centrifuge Catalogue",
+     "url": null,
+     "status": "gated (form) — tidak diunduh"
+    }
+   ],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250828_091602.webp",
+   "image": "/images/products/product-2336.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2337",
+   "name": "Allsheng K37-24 Gel Card Incubator",
+   "model": "K37-24",
+   "series": "K37-24",
+   "sourceId": "1286",
+   "source": "https://www.allsheng.com/products-detail-1286",
+   "sourceCategory": "Laboratory Instrument › Others",
+   "alsoListedIn": [],
+   "subcategory": "Inkubator",
+   "productType": "Gel Card Incubator",
+   "orderCodes": [
+    "AS-10020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250918_095752.webp",
+   "image": "/images/products/product-2337.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2338",
+   "name": "Allsheng MiniT-1 Biological Indicator Incubator",
+   "model": "MiniT-1",
+   "series": "MiniT-1",
+   "sourceId": "1287",
+   "source": "https://www.allsheng.com/products-detail-1287",
+   "sourceCategory": "Laboratory Instrument › Others",
+   "alsoListedIn": [],
+   "subcategory": "Inkubator",
+   "productType": "Biological Indicator Incubator",
+   "orderCodes": [
+    "AS-09020-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250919_163242.webp",
+   "image": "/images/products/product-2338.jpg",
+   "specRows": 10
+  },
+  {
+   "id": "product-2339",
+   "name": "Allsheng MiniT-3 Biological Indicator Incubator",
+   "model": "MiniT-3",
+   "series": "MiniT-3",
+   "sourceId": "1288",
+   "source": "https://www.allsheng.com/products-detail-1288",
+   "sourceCategory": "Laboratory Instrument › Others",
+   "alsoListedIn": [],
+   "subcategory": "Inkubator",
+   "productType": "Biological Indicator Incubator",
+   "orderCodes": [
+    "AS-09030-00"
+   ],
+   "warranty": true,
+   "consumable": false,
+   "brochure": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+   "documents": [
+    {
+     "file": "/brochures/allsheng/allsheng-product-catalogue-simple-version.pdf",
+     "label": "Katalog Produk: Allsheng Product Catalogue – Simple Version (EN)",
+     "sourceUrl": "https://www.allsheng.com/public/uploads/file_dd00c4f57014b23cd904228da5f99098.pdf"
+    }
+   ],
+   "productPageDocs": [],
+   "imageSource": "https://www.allsheng.com/public/uploads/admin_img_20250919_163139.webp",
+   "image": "/images/products/product-2339.jpg",
+   "specRows": 10
+  }
+ ],
+ "notes": [
+  "Harga tidak diambil (DEFAULT_PRICE); availability \"Indent\".",
+  "Dokumen pada halaman produk (tombol \"Click to download\") memiliki data-url kosong dan memerlukan formulir kontak — tidak diunduh. Brosur diambil dari Download Center publik (allsheng.com/download).",
+  "Dokumen dihubungkan ke produk hanya bila nomor model tercantum di teks PDF.",
+  "Tabel \"Selection Guide\" (perbandingan antarmodel) tidak dipakai agar spesifikasi tidak tercampur.",
+  "Seal film (4 produk) = consumable, tanpa INSTRUMENT_WARRANTY."
+ ]
+}

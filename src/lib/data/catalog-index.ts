@@ -96,21 +96,22 @@ export function getCatalogFacets(): CatalogFacets {
 }
 
 /**
- * Navigasi kategori untuk katalog /artha-labs - kategori yang memiliki halaman
- * (berarti memiliki produk) beserta subkategorinya. Label, tautan, dan jumlah
- * produk diambil dari lib/data/category-pages.ts agar sama persis dengan
- * halaman kategori.
+ * Navigasi kategori untuk katalog /artha-labs - kategori yang memiliki produk
+ * beserta subkategorinya. Label, slug, dan jumlah produk diambil dari
+ * lib/data/category-pages.ts; tautannya membuka katalog yang sudah tersaring.
  */
 export function getCatalogCategoryNav(): CatalogCategoryNavItem[] {
   return categoryPages.map((page) => ({
     category: page.category,
+    slug: page.slug,
     label: page.label,
     href: categoryHref(page),
     count: page.products.length,
     subcategories: page.subcategories.map((entry) => ({
       name: entry.name,
+      slug: entry.slug,
       count: entry.products.length,
-      ...(entry.hasPage ? { href: subcategoryHref(page, entry) } : {}),
+      href: subcategoryHref(page, entry),
     })),
   }));
 }

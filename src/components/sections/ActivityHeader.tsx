@@ -25,16 +25,38 @@ import type { Activity } from "@/types";
 export function ActivityHeader({ activity }: { activity: Activity }) {
   const isEvent = isEventActivity(activity);
 
+  const visit = activity.visit;
+
   const dateLabel = activity.endDate
     ? formatDateRangeID(activity.date, activity.endDate)
     : formatDateID(activity.date);
 
   /** Ringkasan metadata. Hanya field yang benar-benar ada di data yang ditampilkan. */
-  const meta: Array<{ label: string; value: string; dateTime?: string }> = [
-    { label: isEvent ? "Tanggal" : "Diterbitkan", value: dateLabel, dateTime: activity.date },
-  ];
-  if (activity.location) meta.push({ label: "Lokasi", value: activity.location });
-  if (!isEvent) meta.push({ label: "Waktu baca", value: `${activity.readingMinutes} menit` });
+  const meta: Array<{ label: string; value: string; dateTime?: string }> = [];
+
+  if (visit) {
+    // Dokumentasi kunjungan: perusahaan, jenis kegiatan, lokasi, lalu tanggal.
+    // Tanggal kunjungan hanya tampil bila sudah diisi di data; tanpa itu yang
+    // tampil adalah tanggal terbit dokumentasi, dengan label yang jelas.
+    meta.push({ label: "Perusahaan", value: visit.company });
+    meta.push({ label: "Jenis kegiatan", value: visit.activityType });
+    if (activity.location) meta.push({ label: "Lokasi", value: activity.location });
+    if (visit.date) {
+      meta.push({
+        label: "Tanggal kunjungan",
+        value: visit.endDate
+          ? formatDateRangeID(visit.date, visit.endDate)
+          : formatDateID(visit.date),
+        dateTime: visit.date,
+      });
+    } else {
+      meta.push({ label: "Diterbitkan", value: formatDateID(activity.date), dateTime: activity.date });
+    }
+  } else {
+    meta.push({ label: isEvent ? "Tanggal" : "Diterbitkan", value: dateLabel, dateTime: activity.date });
+    if (activity.location) meta.push({ label: "Lokasi", value: activity.location });
+    if (!isEvent) meta.push({ label: "Waktu baca", value: `${activity.readingMinutes} menit` });
+  }
 
   return (
     <section className="border-b border-line bg-surface">
@@ -61,6 +83,14 @@ export function ActivityHeader({ activity }: { activity: Activity }) {
             {/* Eyebrow: kategori dengan titik emas, gaya yang sama dengan hero About */}
             <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.9375rem] font-semibold text-brand-700">
               {activity.category}
+              {visit ? (
+                <>
+                  <span aria-hidden="true" className="text-ink-subtle">
+                    /
+                  </span>
+                  <span className="font-medium text-ink-muted">Kunjungan Produsen</span>
+                </>
+              ) : null}
               {activity.topic ? (
                 <>
                   <span aria-hidden="true" className="text-ink-subtle">
@@ -105,7 +135,7 @@ export function ActivityHeader({ activity }: { activity: Activity }) {
             kanan. Foto sungguhan tetap tampil di semua ukuran layar.
           */}
           <div className={cn("lg:col-span-5", !activity.image && "hidden lg:block")}>
-            <div className="relative overflow-hidden rounded-xl bg-surface-muted">
+            <div className="relative overflow-hidden rounded-xl border border-line bg-surface-muted">
               <ActivityCover
                 activity={activity}
                 priority

@@ -1,16 +1,17 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import Link from "next/link";
 import { type MouseEvent, useDeferredValue, useEffect, useMemo, useState } from "react";
 
 import { ProductCard } from "@/components/sections/ProductCard";
 import { Button } from "@/components/ui/Button";
 import { MultiSelect } from "@/components/ui/MultiSelect";
-import { ArrowRightIcon, CloseIcon, FilterIcon, SearchIcon } from "@/components/ui/icons";
+import { ChevronDownIcon, CloseIcon, FilterIcon, SearchIcon } from "@/components/ui/icons";
 import { trackEvent } from "@/lib/analytics";
 import {
+  CATALOG_ANCHOR,
   CATALOG_INDEX_URL,
+  CATALOG_PARAM,
   applicationOptionsOf,
   buildSearchIndex,
   catalogSortOptions as sortOptions,
@@ -93,6 +94,67 @@ function opensLink(event: MouseEvent<HTMLAnchorElement>) {
   );
 }
 
+/**
+ * Filter awal dari URL, mis. ?kategori=alat-laboratorium&subkategori=sentrifugasi.
+ * Inilah yang membuat kartu kategori di Tentang Kami, breadcrumb produk, tautan
+ * artikel, dan URL lama /artha-labs/kategori/... (dialihkan di next.config.mjs)
+ * langsung membuka katalog yang sudah tersaring. Slug yang tidak dikenal
+ * diabaikan sehingga katalog tetap tampil tanpa filter, bukan kosong/error.
+ */
+function filtersFromUrl(search: string, nav: readonly CatalogCategoryNavItem[]) {
+  const params = new URLSearchParams(search);
+  const categorySlug = params.get(CATALOG_PARAM.category)?.trim().toLowerCase() ?? "";
+  const subcategorySlugs = (params.get(CATALOG_PARAM.subcategory) ?? "")
+    .split(",")
+    .map((value) => value.trim().toLowerCase())
+    .filter(Boolean);
+
+  const category = nav.find((item) => item.slug === categorySlug);
+  // Subkategori dicari di kategori terpilih; tanpa kategori, di seluruh katalog.
+  const scope = category ? [category] : nav;
+  const matches = scope.flatMap((item) =>
+    item.subcategories
+      .filter((entry) => subcategorySlugs.includes(entry.slug))
+      .map((entry) => ({ category: item.category, name: entry.name })),
+  );
+
+  // Hanya subkategori tanpa kategori: kategori ikut dipilih bila semuanya satu induk.
+  const parents = [...new Set(matches.map((match) => match.category))];
+  const categories = category ? [category.category] : parents.length === 1 ? parents : [];
+
+  return {
+    categories,
+    subcategories: [...new Set(matches.map((match) => match.name))],
+  };
+}
+
+/** Tulis filter kategori/subkategori aktif ke URL (tanpa menambah riwayat browser). */
+function writeFiltersToUrl(
+  categories: readonly string[],
+  subcategories: readonly string[],
+  nav: readonly CatalogCategoryNavItem[],
+) {
+  const url = new URL(window.location.href);
+  const category = categories.length === 1 ? nav.find((item) => item.category === categories[0]) : undefined;
+  const scope = category ? [category] : nav;
+  const subcategorySlugs = [
+    ...new Set(
+      subcategories.flatMap((name) =>
+        scope.flatMap((item) => item.subcategories.filter((entry) => entry.name === name)),
+      ).map((entry) => entry.slug),
+    ),
+  ];
+
+  if (category) url.searchParams.set(CATALOG_PARAM.category, category.slug);
+  else url.searchParams.delete(CATALOG_PARAM.category);
+  if (subcategorySlugs.length > 0) url.searchParams.set(CATALOG_PARAM.subcategory, subcategorySlugs.join(","));
+  else url.searchParams.delete(CATALOG_PARAM.subcategory);
+
+  if (url.href !== window.location.href) {
+    window.history.replaceState(window.history.state, "", url.href);
+  }
+}
+
 type LoadedIndex = {
   items: CatalogItem[];
   search: CatalogSearchIndex;
@@ -105,7 +167,7 @@ type ProductGridProps = {
   initialItems: CatalogItem[];
   /** Pilihan filter, dihitung di server dari data produk. */
   facets: CatalogFacets;
-  /** Navigasi kategori & subkategori (dengan tautan halaman kategori), dari server. */
+  /** Navigasi kategori & subkategori (tautannya = URL katalog tersaring), dari server. */
   categoryNav: CatalogCategoryNavItem[];
   /** Jumlah seluruh produk di katalog. */
   total: number;
@@ -144,7 +206,34 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
   const [loaded, setLoaded] = useState<LoadedIndex | null>(null);
   const [loadFailed, setLoadFailed] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
+  /**
+   * true setelah filter awal dari URL dipasang. Berupa state (bukan ref) agar
+   * penulisan URL baru berjalan pada render BERIKUTNYA, setelah filter dari URL
+   * benar-benar aktif - parameter URL tidak sempat terhapus sesaat.
+   */
+  const [urlLoaded, setUrlLoaded] = useState(false);
   const prefersReducedMotion = useReducedMotion();
+
+  /** Pasang filter kategori/subkategori dari URL saat katalog pertama kali dibuka. */
+  useEffect(() => {
+    const initial = filtersFromUrl(window.location.search, categoryNav);
+    if (initial.categories.length > 0) setCategories(initial.categories);
+    if (initial.subcategories.length > 0) setSubcategories(initial.subcategories);
+
+    // Datang dari tautan berfilter tanpa #katalog (mis. URL lama yang dialihkan):
+    // langsung tampilkan katalognya, bukan hero halaman.
+    const hasFilter = initial.categories.length > 0 || initial.subcategories.length > 0;
+    if (hasFilter && window.location.hash === "") {
+      document.getElementById(CATALOG_ANCHOR)?.scrollIntoView({ block: "start" });
+    }
+    setUrlLoaded(true);
+  }, [categoryNav]);
+
+  /** URL selalu mencerminkan kategori/subkategori aktif, jadi bisa dibagikan. */
+  useEffect(() => {
+    if (!urlLoaded) return;
+    writeFiltersToUrl(categories, subcategories, categoryNav);
+  }, [categories, subcategories, categoryNav, urlLoaded]);
 
   useEffect(() => {
     let next = SSR_SEED;
@@ -225,17 +314,6 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
     : subcategoryChips.filter(
         (entry, index) => index >= SUBCATEGORY_PREVIEW && !subcategories.includes(entry.name),
       ).length;
-
-  /** Tautan ke halaman kategori/subkategori yang sedang dipilih (bila halamannya ada). */
-  const selectedSubcategoryPage =
-    subcategories.length === 1
-      ? subcategoryChips.find((entry) => entry.name === subcategories[0] && entry.href)
-      : undefined;
-  const pageLink = selectedSubcategoryPage?.href
-    ? { href: selectedSubcategoryPage.href, label: selectedSubcategoryPage.name }
-    : activeCategory
-      ? { href: activeCategory.href, label: activeCategory.label }
-      : null;
 
   const categoryLabel = (value: string) =>
     categoryNav.find((item) => item.category === value)?.label ?? value;
@@ -499,29 +577,18 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
 
                 return (
                   <li key={entry.name} className={cn("shrink-0 lg:shrink", collapsed && "sm:hidden")}>
-                    {entry.href ? (
-                      <a
-                        href={entry.href}
-                        aria-current={isActive ? "true" : undefined}
-                        onClick={(event) => {
-                          if (opensLink(event)) return;
-                          event.preventDefault();
-                          toggleValue(entry.name, subcategories, setSubcategories);
-                        }}
-                        className={subChipClass(isActive)}
-                      >
-                        {label}
-                      </a>
-                    ) : (
-                      <button
-                        type="button"
-                        aria-pressed={isActive}
-                        onClick={() => toggleValue(entry.name, subcategories, setSubcategories)}
-                        className={subChipClass(isActive)}
-                      >
-                        {label}
-                      </button>
-                    )}
+                    <a
+                      href={entry.href}
+                      aria-current={isActive ? "true" : undefined}
+                      onClick={(event) => {
+                        if (opensLink(event)) return;
+                        event.preventDefault();
+                        toggleValue(entry.name, subcategories, setSubcategories);
+                      }}
+                      className={subChipClass(isActive)}
+                    >
+                      {label}
+                    </a>
                   </li>
                 );
               })}
@@ -543,20 +610,6 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
             </ul>
           ) : null}
 
-          {pageLink ? (
-            <Link
-              href={pageLink.href}
-              className="group mt-3 inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-brand-700 lg:px-3 transition-colors duration-200 hover:text-brand-600"
-            >
-              Buka halaman {pageLink.label}
-              <ArrowRightIcon
-                aria-hidden="true"
-                width={16}
-                height={16}
-                className="transition-transform duration-200 ease-smooth group-hover:translate-x-1 motion-reduce:transform-none"
-              />
-            </Link>
-          ) : null}
         </nav>
 
         <div className="min-w-0">
@@ -678,34 +731,40 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
                 onChange={setApplications}
                 searchPlaceholder="Cari bidang penggunaan..."
               />
+              {/* Ketersediaan: dropdown satu pilihan. Nilai & logika filter tidak berubah
+                  (state tetap berupa daftar, kosong = semua ketersediaan). */}
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-subtle">
-                  Ketersediaan
-                </p>
-                <div
-                  role="group"
-                  aria-label="Filter ketersediaan produk"
-                  className="mt-2.5 flex flex-wrap gap-2"
+                <label
+                  htmlFor="filter-availability"
+                  className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-subtle"
                 >
-                  {facets.availabilities.map((option) => {
-                    const isActive = availabilities.includes(option);
-                    return (
-                      <button
-                        key={option}
-                        type="button"
-                        onClick={() => toggleValue(option, availabilities, setAvailabilities)}
-                        aria-pressed={isActive}
-                        className={cn(
-                          "inline-flex min-h-[44px] shrink-0 items-center whitespace-nowrap rounded-lg border px-4 text-sm font-medium transition duration-200 ease-smooth active:translate-y-px motion-reduce:active:translate-y-0",
-                          isActive
-                            ? "border-brand-700 bg-brand-700 text-white"
-                            : "border-line-strong bg-surface text-ink-muted hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700",
-                        )}
-                      >
+                  Ketersediaan
+                </label>
+                <div className="relative mt-2.5">
+                  <select
+                    id="filter-availability"
+                    value={availabilities[0] ?? ""}
+                    onChange={(event) =>
+                      setAvailabilities(event.target.value ? [event.target.value] : [])
+                    }
+                    className={cn(
+                      "h-12 w-full cursor-pointer appearance-none truncate rounded-lg border bg-surface pl-3.5 pr-10 text-[0.9375rem] transition-colors duration-200 focus:border-brand-500 focus:outline-none",
+                      availabilities.length > 0
+                        ? "border-brand-500 text-ink"
+                        : "border-line-strong text-ink-muted hover:border-brand-300",
+                    )}
+                  >
+                    <option value="">Semua ketersediaan</option>
+                    {facets.availabilities.map((option) => (
+                      <option key={option} value={option}>
                         {option}
-                      </button>
-                    );
-                  })}
+                      </option>
+                    ))}
+                  </select>
+                  <ChevronDownIcon
+                    aria-hidden="true"
+                    className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-ink-subtle"
+                  />
                 </div>
               </div>
             </div>

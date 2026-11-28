@@ -66,9 +66,11 @@ export default function ArthaLabsPage() {
 
       <BrandMarquee />
 
-      {/* Satu section katalog (Tahap 5F): navigasi kategori ada di dalam panel
-          katalog. Tautan kategori & subkategori tetap dirender di server agar
-          setiap halaman kategori dapat ditemukan mesin pencari. */}
+      {/* Satu-satunya pusat penelusuran produk: kategori, subkategori,
+          ketersediaan, dan pencarian semuanya berupa filter di sini (tidak ada
+          halaman kategori/subkategori terpisah). Filter kategori & subkategori
+          bisa dibawa lewat URL, mis. /artha-labs?kategori=reagen#katalog -
+          lihat catalogHref di lib/catalog.ts. */}
       <Section id="katalog" width="wide">
         <SectionHeading size="display" title="Katalog Produk Artha Labs" />
         <div className="mt-8">

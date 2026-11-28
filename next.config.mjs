@@ -42,6 +42,30 @@ const nextConfig = {
     return [
       { source: "/artha-exp", destination: "/artha-labs", permanent: true },
       { source: "/artha-exp/:path*", destination: "/artha-labs", permanent: true },
+      /**
+       * Halaman kategori & subkategori terpisah sudah DIHAPUS: semua penelusuran
+       * produk terpusat di katalog /artha-labs dengan filter. Tautan lama
+       * dialihkan permanen ke katalog yang sudah tersaring. Nama parameter
+       * (kategori, subkategori) harus sama dengan CATALOG_PARAM di lib/catalog.ts;
+       * slug lama = slug filter, jadi tidak perlu tabel pemetaan.
+       */
+      { source: "/artha-labs/kategori", destination: "/artha-labs", permanent: true },
+      // Nama perusahaan dikoreksi dari "Hermo" menjadi "Hermle".
+      {
+        source: "/activity/company-visit-factory-visit-hermo-shanghai-china",
+        destination: "/activity/company-visit-factory-visit-hermle-shanghai-china",
+        permanent: true,
+      },
+      {
+        source: "/artha-labs/kategori/:category/:subcategory",
+        destination: "/artha-labs?kategori=:category&subkategori=:subcategory",
+        permanent: true,
+      },
+      {
+        source: "/artha-labs/kategori/:category",
+        destination: "/artha-labs?kategori=:category",
+        permanent: true,
+      },
     ];
   },
   async headers() {

@@ -181,8 +181,10 @@ Semua kombinasi teks/latar minimal 4.5:1 (WCAG AA): teks putih di atas `brand-70
 
 | Route | Isi |
 | --- | --- |
-| `/artha-labs` | Katalog: brand marquee, search real-time, filter kategori & brand, grid product card |
+| `/artha-labs` | Katalog (satu-satunya pusat penelusuran produk): brand marquee, search real-time, filter kategori, subkategori, brand, jenis, aplikasi, ketersediaan, grid product card |
+| `/artha-labs?kategori=<slug>&subkategori=<slug>#katalog` | Katalog yang langsung tersaring - dipakai kartu kategori Tentang Kami, breadcrumb produk, dan tautan artikel |
 | `/artha-labs/[slug]` | Halaman detail produk (dibuat otomatis dari data, `generateStaticParams`) |
+| `/artha-labs/kategori/...` | **Sudah dihapus.** Dialihkan permanen (308) ke katalog berfilter lewat `redirects()` di `next.config.mjs` |
 | `/contact?product=<slug>&category=<kategori>#contact-form` | Contact Us dengan form terisi otomatis (RFQ) |
 
 ### Struktur data produk (`src/lib/data/products.ts`)
@@ -270,7 +272,7 @@ penggunaan alat, sampai dokumentasi kegiatan.
 
 | Route | Isi |
 | --- | --- |
-| `/activity` | Satu tulisan sorotan + filter kategori + grid seluruh tulisan |
+| `/activity` | Section "Kunjungan ke Produsen" + tulisan sorotan + filter kategori + grid tulisan |
 | `/activity/[slug]` | Halaman baca (dibuat otomatis dari data, `generateStaticParams`) |
 
 ### Menambah tulisan baru
@@ -308,6 +310,33 @@ jenis blok yang belum diberi tampilan.
 Tiga kategori (`Insight`, `Panduan`, `Kegiatan`) didefinisikan di
 `ActivityCategory`. Filter hanya menampilkan kategori yang benar-benar dipakai
 minimal satu tulisan, jadi tidak pernah ada filter yang nol hasil.
+
+### Dokumentasi kunjungan perusahaan & pabrik
+
+Data kunjungan (Infitek, BIOBASE, Hermle) ada di `src/lib/data/visits.ts`.
+Setiap kunjungan punya halaman sendiri di `/activity/<slug>` dan tampil di
+section "Kunjungan ke Produsen Alat Laboratorium" pada `/activity` (tidak
+diulang di grid tulisan).
+
+Menambah foto dokumentasi **tanpa mengubah kode**:
+
+1. Setiap folder `public/images/kunjungan/<folder>/` (`infitek`, `biobase`,
+   `hermle`) saat ini berisi placeholder `visit-001.png`. Timpa file itu dengan
+   foto asli (nama sama), lalu tambahkan `visit-002.png`, `visit-003.png`, dst.
+   Foto pertama menjadi sampul kartu. Disarankan lanskap ±1600 px, < 500 KB.
+2. (Opsional) isi `photoCaptions` di `visits.ts` untuk keterangan per foto.
+3. Build ulang. Bila folder kosong, halaman menampilkan area galeri dengan
+   keterangan "Foto dokumentasi sedang disiapkan".
+
+Tanggal kunjungan (`visit.date`) sengaja dikosongkan sampai dikonfirmasi;
+selama kosong, halaman hanya menampilkan tanggal terbit dokumentasi.
+
+### Gambar sampul tulisan
+
+Tulisan tanpa `image` memakai `public/images/activities/activity-NN.png`
+sesuai urutannya. Tulisan yang menulis `image` sendiri (mis. foto produk,
+dengan `imageFit: "contain"` untuk latar putih) dan entri kunjungan tidak ikut
+dinomori, sehingga menambahkannya tidak menggeser gambar tulisan lama.
 
 ---
 
@@ -410,6 +439,28 @@ Ringkasan teknis. Panduan langkah demi langkah untuk pengelola konten ada di
   batch berikutnya dimuat.
 - **Tiga kartu teratas** dipaksa mewakili Reagen, Alat Lab, dan Alat Kesehatan;
   wakilnya diambil dari produk `featured: true` lebih dahulu.
+
+### Kategori & subkategori = filter, bukan halaman
+
+Tidak ada halaman kategori/subkategori terpisah. Kategori dan subkategori
+dipilih di panel kiri katalog dan bisa dibawa lewat URL:
+
+```
+/artha-labs?kategori=reagen#katalog
+/artha-labs?kategori=alat-laboratorium&subkategori=sentrifugasi#katalog
+```
+
+- Buat tautan hanya lewat `catalogHref` (`src/lib/catalog.ts`) atau
+  `categoryHref` / `subcategoryHref` (`src/lib/data/category-pages.ts`).
+- `ProductGrid` membaca parameter itu saat dibuka dan memperbarui URL
+  (`history.replaceState`) setiap kali kategori/subkategori berubah, jadi
+  tampilan katalog yang tersaring dapat dibagikan.
+- Slug yang tidak dikenal diabaikan (katalog tampil tanpa filter, bukan 404).
+- URL lama `/artha-labs/kategori/<kategori>[/<subkategori>]` dialihkan ke URL
+  di atas oleh `next.config.mjs`. Folder `src/app/artha-labs/kategori/` kini
+  hanya berisi pengalihan cadangan dan boleh dihapus.
+- Filter **Ketersediaan** berupa dropdown satu pilihan (Semua / Tersedia /
+  Pre-Order / Indent).
 
 ### Filter dan pencarian
 

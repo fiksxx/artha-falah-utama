@@ -9,8 +9,8 @@ import { categoryHref, subcategoryHref } from "@/lib/data/category-pages";
 /**
  * Blok "Produk terkait di katalog" di halaman artikel.
  *
- * Menautkan artikel ke halaman subkategori (atau kategori) yang relevan, beserta
- * beberapa contoh produknya. Pasangan artikel -> katalog diatur di
+ * Menautkan artikel ke katalog yang sudah tersaring ke subkategori (atau
+ * kategori) yang relevan, beserta beberapa contoh produknya. Pasangan artikel -> katalog diatur di
  * lib/data/article-catalog-links.ts; artikel yang tidak dipasangkan tidak
  * menampilkan blok ini sama sekali.
  */

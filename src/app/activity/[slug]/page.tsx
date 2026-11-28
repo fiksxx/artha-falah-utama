@@ -5,6 +5,7 @@ import { ActivityCard } from "@/components/sections/ActivityCard";
 import { ActivityHeader } from "@/components/sections/ActivityHeader";
 import { ArticleCatalogLinks } from "@/components/sections/ArticleCatalogLinks";
 import { ArticleBody, extractHeadings } from "@/components/sections/ArticleBody";
+import { VisitGallery } from "@/components/sections/VisitGallery";
 import { Button } from "@/components/ui/Button";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { LinkedinIcon, MailIcon, WhatsappIcon } from "@/components/ui/icons";
@@ -59,10 +60,11 @@ export async function generateMetadata({ params }: ActivityPageProps): Promise<M
   const activity = activityImagesById().get(found.id) ?? found;
 
   return createPageMetadata({
-    title: activity.title,
+    // Judul SEO khusus bila ada (judul artikel panjang), kalau tidak judul artikel.
+    title: activity.seoTitle ?? activity.title,
     // Tahap S2: ringkasan dipendekkan di batas kata agar cuplikan tidak terpotong
     // sembarangan. Ringkasan utuh tetap tampil di halaman dan di JSON-LD Article.
-    description: truncateAtWord(activity.excerpt, META_DESCRIPTION_MAX),
+    description: truncateAtWord(activity.metaDescription ?? activity.excerpt, META_DESCRIPTION_MAX),
     path: `/activity/${activity.slug}`,
     image: activity.image,
     keywords: activity.tags,
@@ -97,6 +99,14 @@ export default async function ActivityDetailPage({ params }: ActivityPageProps) 
     // Tanpa foto sampul, field image dihilangkan - lebih baik kosong daripada menunjuk ke berkas yang tidak ada.
     ...(activity.image ? { image: `${siteConfig.url}${activity.image}` } : {}),
     articleSection: activity.category,
+    ...(activity.tags?.length ? { keywords: activity.tags.join(", ") } : {}),
+    // Dokumentasi kunjungan: perusahaan yang dikunjungi dan foto galerinya.
+    ...(activity.visit
+      ? {
+          about: { "@type": "Organization", name: activity.visit.company },
+          ...(activity.location ? { contentLocation: { "@type": "Place", name: activity.location } } : {}),
+        }
+      : {}),
     // Tahap S3: penulis & penerbit merujuk blok Organization di halaman ini
     // (layout.tsx), bukan menulis ulang namanya. Tanpa dateModified dan tanpa
     // penulis perorangan: datanya belum ada.
@@ -147,6 +157,29 @@ export default async function ActivityDetailPage({ params }: ActivityPageProps) 
                 </p>
               )}
             </div>
+
+            {/* Galeri dokumentasi - hanya untuk kunjungan perusahaan / pabrik */}
+            {activity.visit ? (
+              <section aria-labelledby="galeri-dokumentasi" className="mt-12 border-t border-line pt-10">
+                <h2
+                  id="galeri-dokumentasi"
+                  className="text-heading font-semibold text-brand-900"
+                >
+                  Galeri dokumentasi
+                </h2>
+                <p className="mt-2 max-w-content text-[0.9375rem] leading-relaxed text-ink-muted">
+                  Foto kegiatan {activity.visit.activityType.toLowerCase()} Artha Labs di{" "}
+                  {activity.visit.company}
+                  {/* Nama seperti "Co., Ltd." sudah diakhiri titik - jangan dobel. */}
+                  {activity.visit.company.endsWith(".") ? "" : "."}
+                </p>
+                <VisitGallery
+                  photos={activity.gallery ?? []}
+                  company={activity.visit.company}
+                  className="mt-6"
+                />
+              </section>
+            ) : null}
 
             {/* Catatan batas panduan - keselamatan dan kejujuran informasi */}
             {activity.category === "Panduan" ? (

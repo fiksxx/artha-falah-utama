@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ActivityCategoryIcon } from "@/components/sections/ActivityCategoryIcon";
 import { ActivityCover } from "@/components/sections/ActivityCover";
 import { ArrowRightIcon, MapPinIcon } from "@/components/ui/icons";
-import { isEventActivity, type ActivityListItem } from "@/lib/activity-meta";
+import { isEventActivity, isUndatedVisit, type ActivityListItem } from "@/lib/activity-meta";
 import { cn, formatDateID, formatDateRangeID } from "@/lib/utils";
 
 /**
@@ -47,10 +47,18 @@ export function ActivityCard({
   const isCompact = variant === "compact";
   const isEvent = isEventActivity(activity);
 
-  /** Kegiatan menampilkan rentang tanggal acara, artikel menampilkan tanggal terbit. */
-  const dateLabel = activity.endDate
-    ? formatDateRangeID(activity.date, activity.endDate)
-    : formatDateID(activity.date);
+  /**
+   * Kegiatan menampilkan rentang tanggal acara, artikel menampilkan tanggal terbit.
+   * Kunjungan memakai tanggal kunjungan bila sudah diisi; tanpa itu kartu
+   * menampilkan jenis kegiatannya, bukan tanggal terbit (lihat isUndatedVisit).
+   */
+  const visit = activity.visit;
+  const undatedVisit = isUndatedVisit(activity);
+  const eventDate = visit?.date ?? activity.date;
+  const eventEndDate = visit ? visit.endDate : activity.endDate;
+  const dateLabel = eventEndDate
+    ? formatDateRangeID(eventDate, eventEndDate)
+    : formatDateID(eventDate);
 
   /**
    * Chip penutup kartu: topik Panduan bila ada (paling berguna untuk memindai
@@ -122,9 +130,13 @@ export function ActivityCard({
             isCompact ? "text-[0.6875rem]" : "text-xs",
           )}
         >
-          <time dateTime={activity.date} className="font-medium text-brand-600">
-            {dateLabel}
-          </time>
+          {undatedVisit && visit ? (
+            <span className="font-medium text-brand-600">{visit.activityType}</span>
+          ) : (
+            <time dateTime={eventDate} className="font-medium text-brand-600">
+              {dateLabel}
+            </time>
+          )}
           {!isEvent ? (
             <>
               <span aria-hidden="true" className="h-1 w-1 rounded-full bg-accent-400" />
@@ -185,7 +197,7 @@ export function ActivityCard({
               ))}
             </ul>
             <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-brand-700 transition-colors duration-200 group-hover/card:text-brand-600">
-              {isEvent ? "Lihat detail" : "Baca artikel"}
+              {isEvent ? (visit ? "Lihat dokumentasi" : "Lihat detail") : "Baca artikel"}
               <ArrowRightIcon
                 aria-hidden="true"
                 className="transition-transform duration-200 ease-smooth group-hover/card:translate-x-1 motion-reduce:transform-none"

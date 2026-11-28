@@ -3,9 +3,9 @@ import Link from "next/link";
 
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/Section";
-import { activityImageForPosition } from "@/lib/activity-images";
+import { withActivityImages } from "@/lib/activity-images";
 import { activities } from "@/lib/data/activities";
-import { formatDateID } from "@/lib/utils";
+import { cn, formatDateID } from "@/lib/utils";
 
 /** Satu tulisan utama + daftar di sampingnya. */
 const LIST_SIZE = 4;
@@ -16,18 +16,19 @@ const LIST_SIZE = 4;
  * Isi sama dengan sebelumnya: tulisan terbaru kategori Insight dan Panduan,
  * sesuai urutan di lib/data/activities.ts. Bedanya bentuk: satu tulisan utama
  * dengan sampul, dan beberapa judul berikutnya sebagai daftar - tanpa gerak
- * otomatis. Sampul tulisan utama memakai gambar urutan ke-1 (activity-01.png),
- * sama seperti kartu pertama pada carousel lama.
+ * otomatis. Sampul tulisan utama adalah sampul tulisan itu sendiri (sama
+ * dengan kartunya di halaman Activity - lihat lib/activity-images.ts).
  */
 export function HomeGuides() {
-  const items = activities
+  const items = withActivityImages(activities)
     .filter((activity) => activity.category !== "Kegiatan")
     .slice(0, LIST_SIZE + 1);
 
   if (items.length === 0) return null;
 
   const [lead, ...rest] = items;
-  const leadImage = activityImageForPosition(1);
+  const leadImage = lead.image;
+  const leadContain = lead.imageFit === "contain";
 
   const meta = (item: (typeof items)[number]) =>
     [
@@ -56,13 +57,18 @@ export function HomeGuides() {
       <Reveal className="mt-8 grid gap-x-14 gap-y-10 lg:grid-cols-2">
         <article className="group/lead relative">
           {leadImage ? (
-            <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-surface-strong">
+            <div
+              className={cn(
+                "relative aspect-[16/9] overflow-hidden rounded-xl",
+                leadContain ? "border border-line bg-white" : "bg-surface-strong",
+              )}
+            >
               <Image
                 src={leadImage}
-                alt={`Dokumentasi: ${lead.title}`}
+                alt={lead.imageAlt ?? `Dokumentasi: ${lead.title}`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
+                className={leadContain ? "object-contain p-[5%]" : "object-cover"}
               />
             </div>
           ) : null}

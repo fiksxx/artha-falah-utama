@@ -1071,16 +1071,21 @@ Halaman `/artha-labs` sekarang menyediakan filter berikut:
 | Filter | Bentuk | Sumber opsi |
 | --- | --- | --- |
 | Pencarian | kolom teks | seluruh teks produk |
-| Kategori | chip, bisa pilih banyak | `categories.ts` |
-| Subkategori | dropdown, bisa pilih banyak | `categories.ts` |
+| Kategori | tab di panel kiri, satu pilihan | `categories.ts` |
+| Subkategori | chip di panel kiri, bisa pilih banyak | `categories.ts` |
 | Brand | dropdown, bisa pilih banyak | `brands.ts` |
 | Jenis produk | dropdown, bisa pilih banyak | kolom `productType` |
 | Aplikasi | dropdown, bisa pilih banyak | kolom `applications` |
-| Ketersediaan | chip, bisa pilih banyak | kolom `availability` |
+| Ketersediaan | dropdown, satu pilihan (atau Semua) | kolom `availability` |
 | Urutkan | dropdown | urutan katalog, nama, harga |
 
 Yang perlu Anda ketahui:
 
+- **Tidak ada halaman kategori/subkategori terpisah.** Kategori dan subkategori
+  hanyalah filter di katalog. Tautan ke kategori tertentu ditulis sebagai URL
+  katalog berfilter, mis. `/artha-labs?kategori=reagen#katalog` atau
+  `/artha-labs?kategori=alat-laboratorium&subkategori=sentrifugasi#katalog`.
+  Tautan lama `/artha-labs/kategori/...` dialihkan otomatis ke URL itu.
 - **Semua opsi filter dibuat otomatis dari data produk.** Anda tidak pernah
   perlu menyentuh kode komponen untuk menambah pilihan filter. Menambah produk
   dengan `productType: "Inkubator CO2"` otomatis menambah pilihan itu.

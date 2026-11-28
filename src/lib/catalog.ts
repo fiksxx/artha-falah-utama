@@ -20,6 +20,37 @@ import type { Product, ProductAvailability, ProductCategory } from "@/types";
 /** Lokasi indeks katalog (JSON statis, dibuat saat build). */
 export const CATALOG_INDEX_URL = "/data/katalog.json";
 
+/* ==========================================================================
+   URL KATALOG BERFILTER
+   ========================================================================== */
+
+/** Halaman katalog utama dan id section katalog di halaman itu. */
+export const CATALOG_PATH = "/artha-labs";
+export const CATALOG_ANCHOR = "katalog";
+
+/** Nama parameter URL filter katalog. Dipakai ProductGrid, tautan kategori, dan redirect. */
+export const CATALOG_PARAM = {
+  category: "kategori",
+  subcategory: "subkategori",
+} as const;
+
+/**
+ * Tautan ke katalog dengan filter kategori/subkategori terpasang, mis.
+ * /artha-labs?kategori=reagen&subkategori=reagen-analitik#katalog.
+ * Tanpa argumen: katalog tanpa filter (/artha-labs#katalog).
+ */
+export function catalogHref({
+  categorySlug,
+  subcategorySlug,
+}: { categorySlug?: string; subcategorySlug?: string } = {}) {
+  const params = new URLSearchParams();
+  if (categorySlug) params.set(CATALOG_PARAM.category, categorySlug);
+  if (subcategorySlug) params.set(CATALOG_PARAM.subcategory, subcategorySlug);
+  const query = params.toString();
+  return `${CATALOG_PATH}${query ? `?${query}` : ""}#${CATALOG_ANCHOR}`;
+}
+
+
 /**
  * Satu produk di indeks katalog: kolom yang dipakai kartu produk, filter, dan
  * urutan katalog. `searchText` = kata kunci + deskripsi produk (hanya untuk
@@ -59,20 +90,23 @@ export type CatalogFacets = {
 };
 
 /**
- * Navigasi kategori di atas katalog (Tahap 5F): kategori yang memiliki produk,
- * beserta subkategorinya. Dihitung di server dari data produk; `href` hanya
- * diisi bila halaman kategori/subkategori itu memang ada, sehingga tautannya
- * tetap ada di HTML awal dan bisa dirayapi mesin pencari.
+ * Navigasi kategori katalog: kategori yang memiliki produk, beserta
+ * subkategorinya. Dihitung di server dari data produk. `href` = URL katalog
+ * yang sudah tersaring (lihat catalogHref) sehingga setiap kategori dan
+ * subkategori punya tautan asli yang bisa dibagikan, dibuka di tab baru, dan
+ * dirayapi mesin pencari - tanpa halaman perantara.
  */
 export type CatalogCategoryNavItem = {
   /** Nilai kategori di data produk, mis. "Alat Lab". */
   category: ProductCategory;
-  /** Nama tampilan, sama dengan halaman kategori, mis. "Alat Laboratorium". */
+  /** Nilai parameter URL `kategori`, mis. "alat-laboratorium". */
+  slug: string;
+  /** Nama tampilan, mis. "Alat Laboratorium". */
   label: string;
   href: string;
   count: number;
-  /** Urut dari jumlah produk terbanyak. */
-  subcategories: Array<{ name: string; count: number; href?: string }>;
+  /** Urut dari jumlah produk terbanyak. `slug` = nilai parameter URL `subkategori`. */
+  subcategories: Array<{ name: string; slug: string; count: number; href: string }>;
 };
 
 /** Urutkan teks mengikuti aturan alfabet Indonesia. */
