@@ -1,4 +1,3 @@
-import { catalogHref } from "@/lib/catalog";
 import { products } from "@/lib/data/products";
 import { slugify } from "@/lib/utils";
 import type { Product, ProductCategory } from "@/types";
@@ -10,20 +9,23 @@ import type { Product, ProductCategory } from "@/types";
  * Sumber data kategori untuk katalog /artha-labs, kartu kategori di halaman
  * Tentang Kami, breadcrumb produk, dan blok produk terkait di artikel.
  *
- * TIDAK ADA LAGI HALAMAN KATEGORI/SUBKATEGORI TERPISAH. Seluruh penelusuran
- * produk terpusat di satu halaman katalog, dengan kategori & subkategori
- * sebagai FILTER yang dapat dibawa lewat URL:
+ * LANDING PAGE (November 2026). Setiap kategori & subkategori punya landing
+ * page yang LANGSUNG menampilkan produk (bukan halaman perantara), dengan
+ * paginasi yang bisa dirayapi - lihat lib/data/collections.ts:
  *
- *   /artha-labs?kategori=reagen#katalog
- *   /artha-labs?kategori=alat-laboratorium&subkategori=sentrifugasi#katalog
+ *   /alat-laboratorium
+ *   /alat-laboratorium/sentrifugasi
  *
- * Buat tautan seperti itu HANYA lewat `categoryHref` / `subcategoryHref` /
- * `catalogHref` di bawah. ProductGrid membaca parameter yang sama saat halaman
- * dibuka. URL lama /artha-labs/kategori/... dialihkan permanen ke URL ini
- * (lihat redirects() di next.config.mjs).
+ * Katalog interaktif /artha-labs tetap menjadi pusat pencarian & filter; ia
+ * juga menerima filter lewat URL (?kategori=...&subkategori=...&brand=...).
+ * Buat tautan ke landing page HANYA lewat `categoryHref` / `subcategoryHref`
+ * di bawah, dan ke katalog tersaring lewat `catalogHref` di lib/catalog.ts.
+ * URL lama /artha-labs/kategori/... dialihkan permanen ke landing page yang
+ * setara (lihat redirects() di next.config.mjs).
  *
- * `slug` kategori dan subkategori dipakai sebagai nilai parameter URL. Jangan
- * diubah agar tautan lama dan hasil pencarian Google tetap mengarah benar.
+ * `slug` kategori dan subkategori dipakai sebagai segmen URL landing page dan
+ * nilai parameter filter katalog. Jangan diubah agar tautan lama dan hasil
+ * pencarian Google tetap mengarah benar.
  *
  * Seluruh angka (jumlah produk, brand) dihitung otomatis dari lib/data/products.ts,
  * jadi tidak pernah perlu diperbarui manual. Teks pengantar di bawah hanya
@@ -172,17 +174,17 @@ function buildCategoryPages(): CategoryPage[] {
 /** Semua kategori katalog beserta subkategorinya - dihitung sekali saat modul dimuat. */
 export const categoryPages: CategoryPage[] = buildCategoryPages();
 
-/** Katalog yang langsung tersaring ke satu kategori. */
+/** Landing page satu kategori, mis. /alat-laboratorium. */
 export function categoryHref(category: Pick<CategoryPage, "slug">) {
-  return catalogHref({ categorySlug: category.slug });
+  return `/${category.slug}`;
 }
 
-/** Katalog yang langsung tersaring ke satu subkategori (beserta kategorinya). */
+/** Landing page satu subkategori, mis. /alat-laboratorium/sentrifugasi. */
 export function subcategoryHref(
   category: Pick<CategoryPage, "slug">,
   subcategory: Pick<SubcategoryEntry, "slug">,
 ) {
-  return catalogHref({ categorySlug: category.slug, subcategorySlug: subcategory.slug });
+  return `/${category.slug}/${subcategory.slug}`;
 }
 
 /** Kategori berdasarkan slug-nya (nilai parameter URL `kategori`). */

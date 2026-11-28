@@ -19,6 +19,7 @@ import {
   META_DESCRIPTION_MAX,
   ORGANIZATION_ID,
   createPageMetadata,
+  jsonLdScript,
   truncateAtWord,
 } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -67,7 +68,6 @@ export async function generateMetadata({ params }: ActivityPageProps): Promise<M
     description: truncateAtWord(activity.metaDescription ?? activity.excerpt, META_DESCRIPTION_MAX),
     path: `/activity/${activity.slug}`,
     image: activity.image,
-    keywords: activity.tags,
     type: "article",
     publishedTime: activity.date,
   });
@@ -96,6 +96,7 @@ export default async function ActivityDetailPage({ params }: ActivityPageProps) 
     headline: activity.title,
     description: activity.excerpt,
     datePublished: activity.date,
+    inLanguage: "id-ID",
     // Tanpa foto sampul, field image dihilangkan - lebih baik kosong daripada menunjuk ke berkas yang tidak ada.
     ...(activity.image ? { image: `${siteConfig.url}${activity.image}` } : {}),
     articleSection: activity.category,
@@ -137,7 +138,7 @@ export default async function ActivityDetailPage({ params }: ActivityPageProps) 
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(articleJsonLd) }}
       />
 
       {/* HEADER - teks di kiri, sampul di kanan; sampul tidak diulang di isi artikel */}

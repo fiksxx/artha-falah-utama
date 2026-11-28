@@ -3,22 +3,29 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 
+import { ProductViewTracker } from "@/components/analytics/ProductViewTracker";
+import { WhatsappLink } from "@/components/analytics/WhatsappLink";
 import { ProductCard } from "@/components/sections/ProductCard";
 import { ProductHeader } from "@/components/sections/ProductHeader";
 import { ProductTabs, type ProductTab } from "@/components/sections/ProductTabs";
 import { RelatedGuides } from "@/components/sections/RelatedGuides";
-import { Button } from "@/components/ui/Button";
+import { Button, buttonClasses } from "@/components/ui/Button";
 import { DetailTable } from "@/components/ui/DetailTable";
 import { Section, SectionHeading } from "@/components/ui/Section";
-import { BoxIcon, CheckIcon, MailIcon } from "@/components/ui/icons";
+import { BoxIcon, CheckIcon, MailIcon, WhatsappIcon } from "@/components/ui/icons";
 import { getGuidesForProduct } from "@/lib/data/article-catalog-links";
 import { getProductCategoryTrail } from "@/lib/data/category-pages";
 import { getSeriesSiblings } from "@/lib/data/product-series";
 import { getProductBySlug, getRelatedProducts, products } from "@/lib/data/products";
-import { quoteHref } from "@/lib/quote";
-import { META_DESCRIPTION_MAX, TITLE_BRAND, createPageMetadata, truncateAtWord } from "@/lib/seo";
+import { quoteHref, whatsappQuoteHref, whatsappQuoteMessage } from "@/lib/quote";
+import { absoluteUrl, createPageMetadata, jsonLdScript } from "@/lib/seo";
+import {
+  productJsonLd,
+  productMetaDescription,
+  productPath,
+  productTitle,
+} from "@/lib/seo-product";
 import { siteConfig } from "@/lib/site";
-import type { Product } from "@/types";
 
 type ProductPageProps = {
   params: Promise<{ slug: string }>;
@@ -32,27 +39,10 @@ export function generateStaticParams() {
 /** Slug produk yang tidak ada langsung dijawab halaman 404 global (Tahap 5E). */
 export const dynamicParams = false;
 
-/** Ajakan di akhir meta description produk (pilihan pemilik, Tahap 5C). */
-const QUOTE_CTA = `Minta penawaran di ${TITLE_BRAND}.`;
-
-/**
- * Meta description produk: paragraf pertama deskripsi produk (teks yang sama
- * dengan yang tampil di halaman dan di JSON-LD), dipendekkan di batas kata,
- * lalu ditutup ajakan minta penawaran. Totalnya tidak melebihi
- * META_DESCRIPTION_MAX. Produk tanpa deskripsi memakai kalimat ringkas dari
- * nama, brand, model, dan kategori.
+/*
+ * Title, meta description, dan JSON-LD produk dihasilkan di lib/seo-product.ts
+ * (satu sistem untuk ribuan produk - lihat docs/seo/SEO-GUIDE.md).
  */
-function productMetaDescription(product: Product) {
-  const intro = product.description?.[0]?.trim();
-
-  if (!intro) {
-    return `${product.name} dari ${product.brand}, model ${product.model}. Kategori ${product.category}. ${QUOTE_CTA}`;
-  }
-
-  const summary = truncateAtWord(intro, META_DESCRIPTION_MAX - QUOTE_CTA.length - 1);
-  const ended = /[.!?…]$/.test(summary) ? summary : `${summary}.`;
-  return `${ended} ${QUOTE_CTA}`;
-}
 
 export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
   const { slug } = await params;
@@ -67,11 +57,10 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   }
 
   return createPageMetadata({
-    title: product.name,
+    title: productTitle(product),
     description: productMetaDescription(product),
-    path: `/artha-labs/${product.slug}`,
+    path: productPath(product),
     image: product.image,
-    keywords: [product.name, product.brand, product.model, product.category],
   });
 }
 
@@ -92,35 +81,18 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
   /** Model/varian lain dari seri yang sama (Tahap S6). */
   const seriesSiblings = getSeriesSiblings(product);
 
-  /*
-   * Kategori untuk JSON-LD: jalur yang sama dengan yang tampil di halaman
-   * (label kategori di breadcrumb, lalu subkategori di rincian produk).
-   */
-  const categoryPath = [
-    getProductCategoryTrail(product).category?.label ?? product.category,
-    product.subcategory,
-  ]
-    .filter(Boolean)
-    .join(" > ");
-
-  /**
-   * JSON-LD produk: hanya field yang datanya benar-benar tersedia.
-   *
-   * Tahap S1: teks kolom "Model" dikirim sebagai `model` (bukan `sku`, karena
-   * bukan kode stok tunggal). `offers`, `review`, dan `aggregateRating` SENGAJA
-   * tidak ada: harga jual final, ulasan, dan rating nyata belum tersedia.
-   */
-  const productJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.name,
-    model: product.model,
-    category: categoryPath,
-    ...(paragraphs[0] ? { description: paragraphs[0] } : {}),
-    image: `${siteConfig.url}${product.image}`,
-    brand: { "@type": "Brand", name: product.brand },
-    url: `${siteConfig.url}/artha-labs/${product.slug}`,
-  };
+  const trail = getProductCategoryTrail(product);
+  const productUrl = absoluteUrl(productPath(product));
+  /** Pesan WhatsApp terisi otomatis: nama, brand, model, tautan produk (tanpa harga). */
+  const whatsappHref = whatsappQuoteHref(
+    siteConfig.contact.whatsappNumber,
+    whatsappQuoteMessage({
+      name: product.name,
+      brand: product.brand,
+      model: product.model,
+      productUrl,
+    }),
+  );
 
   /*
    * TAB 1 - Detail Produk: deskripsi, poin penting, dan tabel spesifikasi.
@@ -268,7 +240,19 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(productJsonLd(product)) }}
+      />
+
+      {/* GA4 view_item (tanpa harga). Tidak merender apa pun. */}
+      <ProductViewTracker
+        item={{
+          item_id: product.id,
+          item_name: product.name,
+          item_brand: product.brand,
+          item_category: trail.category?.label ?? product.category,
+          item_category2: product.subcategory,
+          item_category3: product.productType,
+        }}
       />
 
       <ProductHeader product={product} />
@@ -286,10 +270,22 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               Subjek dan pesan akan otomatis terisi sesuai produk yang Anda buka.
             </p>
           </div>
-          <Button href={quoteHref(product)} size="lg" className="shrink-0">
-            <MailIcon aria-hidden="true" width={18} height={18} />
-            Minta Penawaran
-          </Button>
+          <div className="flex shrink-0 flex-wrap gap-3">
+            <Button href={quoteHref(product)} size="lg">
+              <MailIcon aria-hidden="true" width={18} height={18} />
+              Minta Penawaran
+            </Button>
+            {/* Pesan WhatsApp sudah berisi nama, brand, model, dan tautan produk. */}
+            <WhatsappLink
+              href={whatsappHref}
+              location="product_cta"
+              itemId={product.id}
+              className={buttonClasses("secondary", "lg")}
+            >
+              <WhatsappIcon aria-hidden="true" width={18} height={18} />
+              Tanya via WhatsApp
+            </WhatsappLink>
+          </div>
         </div>
       </Section>
 

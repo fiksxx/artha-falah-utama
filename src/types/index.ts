@@ -90,12 +90,15 @@ export type Product = {
    */
   keywords?: string[];
   /**
-   * Harga dalam rupiah sebagai ANGKA, mis. 1250000 (tanpa titik, tanpa "Rp").
-   * Format tampilan diurus otomatis oleh formatRupiah() di lib/utils.ts.
-   * WAJIB diisi: setiap produk selalu menampilkan harga (saat ini Rp1 untuk
-   * semua produk lewat `DEFAULT_PRICE` di lib/data/products.ts).
+   * Harga publik dalam rupiah sebagai ANGKA, mis. 1250000 (tanpa titik, tanpa "Rp"),
+   * atau `null` bila harga hanya diberikan lewat penawaran (default saat ini:
+   * `DEFAULT_PRICE = null` di lib/data/products.ts).
+   *
+   * Tampilan, urutan harga, structured data, dan analytics semuanya membaca
+   * nilai ini lewat `publicPrice()` di lib/pricing.ts - angka placeholder
+   * (0 atau 1) otomatis diperlakukan sama dengan `null`.
    */
-  price: number;
+  price: number | null;
   /** Status stok. Dipakai filter ketersediaan dan badge di kartu produk. */
   availability: ProductAvailability;
   /**

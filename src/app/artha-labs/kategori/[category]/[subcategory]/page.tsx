@@ -1,17 +1,11 @@
 import { permanentRedirect } from "next/navigation";
 
-import { catalogHref } from "@/lib/catalog";
-
 /**
- * HALAMAN SUBKATEGORI SUDAH DIHAPUS.
+ * URL LAMA /artha-labs/kategori/<kategori>/<subkategori>.
  *
- * Penelusuran produk kini terpusat di katalog /artha-labs dengan subkategori
- * sebagai filter. Tautan lama /artha-labs/kategori/<kategori>/<subkategori>
- * dialihkan permanen oleh redirects() di next.config.mjs SEBELUM file ini
- * dijangkau; file ini hanya jaring pengaman dan tidak menampilkan halaman apa pun.
- *
- * Folder src/app/artha-labs/kategori/ boleh dihapus seluruhnya - redirect di
- * next.config.mjs tetap menangani tautan lama.
+ * Dialihkan permanen oleh redirects() di next.config.mjs ke landing page
+ * subkategori (/<kategori>/<subkategori>) SEBELUM file ini dijangkau. File ini
+ * hanya jaring pengaman dengan tujuan yang sama.
  */
 export default async function LegacySubcategoryRedirect({
   params,
@@ -19,5 +13,5 @@ export default async function LegacySubcategoryRedirect({
   params: Promise<{ category: string; subcategory: string }>;
 }) {
   const { category, subcategory } = await params;
-  permanentRedirect(catalogHref({ categorySlug: category, subcategorySlug: subcategory }));
+  permanentRedirect(`/${encodeURIComponent(category)}/${encodeURIComponent(subcategory)}`);
 }

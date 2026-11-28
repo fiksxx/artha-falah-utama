@@ -43,11 +43,13 @@ const nextConfig = {
       { source: "/artha-exp", destination: "/artha-labs", permanent: true },
       { source: "/artha-exp/:path*", destination: "/artha-labs", permanent: true },
       /**
-       * Halaman kategori & subkategori terpisah sudah DIHAPUS: semua penelusuran
-       * produk terpusat di katalog /artha-labs dengan filter. Tautan lama
-       * dialihkan permanen ke katalog yang sudah tersaring. Nama parameter
-       * (kategori, subkategori) harus sama dengan CATALOG_PARAM di lib/catalog.ts;
-       * slug lama = slug filter, jadi tidak perlu tabel pemetaan.
+       * URL kategori lama /artha-labs/kategori/... dialihkan permanen LANGSUNG
+       * ke landing page yang setara (November 2026):
+       *   /artha-labs/kategori/alat-laboratorium              -> /alat-laboratorium
+       *   /artha-labs/kategori/alat-laboratorium/sentrifugasi -> /alat-laboratorium/sentrifugasi
+       * Slug lama = slug landing page (lib/data/category-pages.ts), jadi tidak
+       * perlu tabel pemetaan. Hanya tiga slug kategori yang ada yang dicocokkan;
+       * yang lain jatuh ke /artha-labs (tidak pernah ke beranda).
        */
       { source: "/artha-labs/kategori", destination: "/artha-labs", permanent: true },
       // Nama perusahaan dikoreksi dari "Hermo" menjadi "Hermle".
@@ -57,15 +59,23 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/artha-labs/kategori/:category/:subcategory",
-        destination: "/artha-labs?kategori=:category&subkategori=:subcategory",
+        source: "/artha-labs/kategori/:category(reagen|alat-laboratorium|alat-kesehatan)/:subcategory",
+        destination: "/:category/:subcategory",
         permanent: true,
       },
       {
-        source: "/artha-labs/kategori/:category",
-        destination: "/artha-labs?kategori=:category",
+        source: "/artha-labs/kategori/:category(reagen|alat-laboratorium|alat-kesehatan)",
+        destination: "/:category",
         permanent: true,
       },
+      { source: "/artha-labs/kategori/:path*", destination: "/artha-labs", permanent: true },
+      /**
+       * Paginasi: halaman 1 tidak punya URL /halaman/1 - arahkan ke URL koleksi
+       * itu sendiri agar tidak ada dua URL untuk isi yang sama.
+       */
+      { source: "/brand/:brand/halaman/1", destination: "/brand/:brand", permanent: true },
+      { source: "/:category/:type/halaman/1", destination: "/:category/:type", permanent: true },
+      { source: "/:category/halaman/1", destination: "/:category", permanent: true },
     ];
   },
   async headers() {

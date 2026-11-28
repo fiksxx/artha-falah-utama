@@ -37,6 +37,44 @@ export function quoteHref(product: Pick<Product, "slug" | "category">) {
   return `/contact?${params.toString()}#${CONTACT_FORM_ANCHOR}`;
 }
 
+/**
+ * Pesan WhatsApp permintaan penawaran untuk satu produk.
+ *
+ * Hanya field yang terisi yang dicantumkan (tidak ada "undefined"/baris kosong)
+ * dan TIDAK ada harga - harga diberikan lewat penawaran. `productUrl` harus
+ * URL absolut halaman produk (canonical).
+ */
+export function whatsappQuoteMessage({
+  name,
+  brand,
+  model,
+  productUrl,
+}: {
+  name: string;
+  brand?: string;
+  model?: string;
+  productUrl: string;
+}) {
+  const clean = (value?: string) => (value ?? "").replace(/\s+/g, " ").trim();
+  const lines = [
+    "Halo Artha Labs, saya ingin meminta informasi dan penawaran harga untuk produk berikut:",
+    "",
+    `Nama Produk: ${clean(name)}`,
+    ...(clean(brand) ? [`Brand: ${clean(brand)}`] : []),
+    ...(clean(model) ? [`Model: ${clean(model)}`] : []),
+    `Link Produk: ${productUrl}`,
+    "",
+    "Mohon informasi ketersediaan dan penawaran harganya. Terima kasih.",
+  ];
+  return lines.join("\n");
+}
+
+/** Tautan wa.me dengan pesan penawaran yang sudah terisi (URL-encoded). */
+export function whatsappQuoteHref(whatsappNumber: string, message: string) {
+  const number = whatsappNumber.replace(/\D/g, "");
+  return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+}
+
 /** Susun subjek & pesan default permintaan penawaran. */
 export function buildQuotePrefill(productName: string, category?: string) {
   return {

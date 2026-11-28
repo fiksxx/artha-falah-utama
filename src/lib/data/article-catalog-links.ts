@@ -149,6 +149,8 @@ export type ArticleCatalogBlock = {
   /** Subkategori tujuan (kosong bila blok hanya menautkan kategori). */
   subcategory?: SubcategoryEntry;
   products: Product[];
+  /** Semua produk subkategori yang cocok dengan pola `productType` pasangan ini. */
+  matching: Product[];
 };
 
 /**
@@ -164,10 +166,10 @@ export function getArticleCatalogBlock(articleSlug: string): ArticleCatalogBlock
   const category = categoryPages.find((page) => page.category === link.category);
   if (!category) return undefined;
 
-  if (!link.subcategory) return { category, products: [] };
+  if (!link.subcategory) return { category, products: [], matching: [] };
 
   const subcategory = category.subcategories.find((entry) => entry.name === link.subcategory);
-  if (!subcategory) return { category, products: [] };
+  if (!subcategory) return { category, products: [], matching: [] };
 
   const pattern = link.productType;
   const matching = pattern
@@ -179,7 +181,7 @@ export function getArticleCatalogBlock(articleSlug: string): ArticleCatalogBlock
     ...pool.filter((product) => !product.featured),
   ].slice(0, PRODUCTS_PER_ARTICLE);
 
-  return { category, subcategory, products };
+  return { category, subcategory, products, matching: pattern ? matching : [] };
 }
 
 /** Slug seluruh artikel yang dipasangkan - dipakai untuk pemeriksaan data. */
@@ -224,6 +226,28 @@ export function getGuidesForProduct(
     .filter((activity) => {
       const link = articleCatalogLinks[activity.slug];
       return link ? linkMatchesProduct(link, product) : false;
+    })
+    .slice(0, limit);
+}
+
+/**
+ * Artikel panduan untuk sebuah landing page koleksi: artikel yang pasangannya
+ * cocok dengan MINIMAL SATU produk di koleksi itu (aturan yang sama dengan
+ * halaman produk). Urutan terbaru lebih dulu.
+ */
+export function getGuidesForProducts(
+  items: ReadonlyArray<Pick<Product, "category" | "subcategory" | "productType">>,
+  limit = 4,
+): Activity[] {
+  // Kombinasi unik dulu agar tidak memeriksa ribuan produk berulang kali.
+  const keys = new Map<string, Pick<Product, "category" | "subcategory" | "productType">>();
+  items.forEach((item) => keys.set(`${item.category}|${item.subcategory}|${item.productType}`, item));
+  const combos = [...keys.values()];
+
+  return activities
+    .filter((activity) => {
+      const link = articleCatalogLinks[activity.slug];
+      return link ? combos.some((item) => linkMatchesProduct(link, item)) : false;
     })
     .slice(0, limit);
 }

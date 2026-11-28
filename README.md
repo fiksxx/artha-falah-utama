@@ -182,9 +182,12 @@ Semua kombinasi teks/latar minimal 4.5:1 (WCAG AA): teks putih di atas `brand-70
 | Route | Isi |
 | --- | --- |
 | `/artha-labs` | Katalog (satu-satunya pusat penelusuran produk): brand marquee, search real-time, filter kategori, subkategori, brand, jenis, aplikasi, ketersediaan, grid product card |
-| `/artha-labs?kategori=<slug>&subkategori=<slug>#katalog` | Katalog yang langsung tersaring - dipakai kartu kategori Tentang Kami, breadcrumb produk, dan tautan artikel |
+| `/artha-labs?kategori=<slug>&subkategori=<slug>&brand=<slug>#katalog` | Katalog yang langsung tersaring (canonical tetap `/artha-labs`) |
+| `/alat-laboratorium`, `/reagen`, `/alat-kesehatan` | Landing page kategori (SEO) - langsung menampilkan produk, paginasi `/halaman/<n>` |
+| `/<kategori>/<subkategori-atau-jenis>` | Landing page subkategori (mis. `/alat-laboratorium/sentrifugasi`) dan jenis produk terkurasi (mis. `/alat-laboratorium/autoclave`) |
+| `/brand`, `/brand/<brand>` | Daftar brand dan landing page per brand |
 | `/artha-labs/[slug]` | Halaman detail produk (dibuat otomatis dari data, `generateStaticParams`) |
-| `/artha-labs/kategori/...` | **Sudah dihapus.** Dialihkan permanen (308) ke katalog berfilter lewat `redirects()` di `next.config.mjs` |
+| `/artha-labs/kategori/...` | URL lama. Dialihkan permanen (308) ke landing page yang setara lewat `redirects()` di `next.config.mjs` |
 | `/contact?product=<slug>&category=<kategori>#contact-form` | Contact Us dengan form terisi otomatis (RFQ) |
 
 ### Struktur data produk (`src/lib/data/products.ts`)
@@ -425,13 +428,12 @@ Ringkasan teknis. Panduan langkah demi langkah untuk pengelola konten ada di
 - **Subkategori diketik-aman.** `ProductSubcategory` diturunkan dari
   `categoryTree` dengan `as const satisfies`, jadi salah tulis subkategori
   menggagalkan build alih-alih diam-diam menghilangkan produk dari filter.
-- **Harga adalah data, bukan tampilan.** Komponen hanya memanggil
-  `formatRupiah(product.price)`; tidak ada string harga di JSX.
-  Field `price` wajib diisi, dan konstanta `DEFAULT_PRICE` di `products.ts`
-  bernilai `1`, sehingga semua produk yang belum diberi harga asli tampil
-  sebagai **"Rp1"** (tidak ada lagi teks "Harga atas permintaan"). Untuk mengisi
-  harga asli, ganti `price: DEFAULT_PRICE` pada produk terkait dengan angka
-  murni (`price: 1250000`, tanpa titik dan tanpa "Rp").
+- **Harga adalah data, bukan tampilan.** `price` berisi angka harga publik
+  atau `null` (konstanta `DEFAULT_PRICE` di `products.ts`) = harga berdasarkan
+  penawaran. Tampilan, urutan, JSON-LD, dan analytics membaca harga lewat
+  `src/lib/pricing.ts`; nilai placeholder `0`/`1` tidak pernah tampil. Untuk
+  mengisi harga asli, ganti `price: DEFAULT_PRICE` pada produk terkait dengan
+  angka murni (`price: 1250000`, tanpa titik dan tanpa "Rp").
 - **Pengacakan katalog memakai seeded PRNG (mulberry32).** Server merender
   dengan seed tetap agar tidak terjadi hydration mismatch, lalu browser
   mengambil seed sesi dari `sessionStorage`. Filter diterapkan SETELAH urutan
@@ -440,10 +442,12 @@ Ringkasan teknis. Panduan langkah demi langkah untuk pengelola konten ada di
 - **Tiga kartu teratas** dipaksa mewakili Reagen, Alat Lab, dan Alat Kesehatan;
   wakilnya diambil dari produk `featured: true` lebih dahulu.
 
-### Kategori & subkategori = filter, bukan halaman
+### Kategori & subkategori: filter katalog + landing page SEO
 
-Tidak ada halaman kategori/subkategori terpisah. Kategori dan subkategori
-dipilih di panel kiri katalog dan bisa dibawa lewat URL:
+Di katalog `/artha-labs`, kategori dan subkategori tetap berupa filter di
+panel kiri (klik biasa menyaring di tempat). Tautannya ber-`href` landing page
+(`/alat-laboratorium/sentrifugasi`) yang langsung menampilkan produk dengan
+paginasi - lihat `docs/seo/SEO-GUIDE.md`. Filter juga bisa dibawa lewat URL:
 
 ```
 /artha-labs?kategori=reagen#katalog
@@ -456,9 +460,11 @@ dipilih di panel kiri katalog dan bisa dibawa lewat URL:
   (`history.replaceState`) setiap kali kategori/subkategori berubah, jadi
   tampilan katalog yang tersaring dapat dibagikan.
 - Slug yang tidak dikenal diabaikan (katalog tampil tanpa filter, bukan 404).
-- URL lama `/artha-labs/kategori/<kategori>[/<subkategori>]` dialihkan ke URL
-  di atas oleh `next.config.mjs`. Folder `src/app/artha-labs/kategori/` kini
-  hanya berisi pengalihan cadangan dan boleh dihapus.
+- URL lama `/artha-labs/kategori/<kategori>[/<subkategori>]` dialihkan ke
+  landing page `/<kategori>[/<subkategori>]` oleh `next.config.mjs`. Folder
+  `src/app/artha-labs/kategori/` hanya berisi pengalihan cadangan.
+- SEO (metadata, sitemap, landing page, validator `npm run seo:audit`):
+  lihat folder `docs/seo/`.
 - Filter **Ketersediaan** berupa dropdown satu pilihan (Semua / Tersedia /
   Pre-Order / Indent).
 

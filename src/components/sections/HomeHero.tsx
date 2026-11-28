@@ -53,9 +53,11 @@ export function HomeHero() {
           </p>
 
           {/* Judul memakai skala `display-lg` yang sama dengan header halaman lain,
-              bukan ukuran lepas - supaya tipografi seluruh situs tetap satu sistem. */}
+              bukan ukuran lepas - supaya tipografi seluruh situs tetap satu sistem.
+              SEO (Nov 2026): H1 menyebut jenis bisnis secara langsung; kalimat
+              "Solusi terintegrasi ..." dipertahankan sebagai pembuka paragraf. */}
           <h1 className="mt-5 max-w-[50rem] animate-fade-up text-[clamp(1.75rem,1.15rem+1.95vw,2.75rem)] leading-[1.12] tracking-[-0.022em] text-white [animation-delay:90ms]">
-            Solusi Terintegrasi Kebutuhan <span className="text-brand-300">Alat, Reagen, dan Bahan Laboratorium Presisi</span>
+            Supplier <span className="text-brand-300">Alat Laboratorium, Reagen, dan Alat Kesehatan</span>
           </h1>
 
           <span
@@ -64,8 +66,9 @@ export function HomeHero() {
           />
 
           <p className="mt-6 max-w-[42rem] animate-fade-up text-base leading-[1.65] text-white/85 [animation-delay:200ms] lg:text-[1.0625rem]">
-            Melalui Artha Labs, kami menyediakan reagen, instrumen laboratorium, dan alat kesehatan
-            dari brand mitra, beserta dokumen pendukung, bantuan instalasi, dan layanan purna jual.
+            Solusi terintegrasi kebutuhan alat, reagen, dan bahan laboratorium presisi. Melalui
+            Artha Labs, kami menyediakan reagen, instrumen laboratorium, dan alat kesehatan dari
+            brand mitra, beserta dokumen pendukung, bantuan instalasi, dan layanan purna jual.
           </p>
 
           <div className="mt-8 flex animate-fade-up flex-wrap gap-3 [animation-delay:280ms]">

@@ -1,4 +1,5 @@
 import { productCategories } from "@/lib/data/categories";
+import { publicPrice } from "@/lib/pricing";
 import { compactText, normalizeText } from "@/lib/utils";
 import type { Product, ProductAvailability, ProductCategory } from "@/types";
 
@@ -32,6 +33,8 @@ export const CATALOG_ANCHOR = "katalog";
 export const CATALOG_PARAM = {
   category: "kategori",
   subcategory: "subkategori",
+  /** Slug brand, mis. ?brand=biobase atau ?brand=biobase,jeio-tech. */
+  brand: "brand",
 } as const;
 
 /**
@@ -42,10 +45,12 @@ export const CATALOG_PARAM = {
 export function catalogHref({
   categorySlug,
   subcategorySlug,
-}: { categorySlug?: string; subcategorySlug?: string } = {}) {
+  brandSlug,
+}: { categorySlug?: string; subcategorySlug?: string; brandSlug?: string } = {}) {
   const params = new URLSearchParams();
   if (categorySlug) params.set(CATALOG_PARAM.category, categorySlug);
   if (subcategorySlug) params.set(CATALOG_PARAM.subcategory, subcategorySlug);
+  if (brandSlug) params.set(CATALOG_PARAM.brand, brandSlug);
   const query = params.toString();
   return `${CATALOG_PATH}${query ? `?${query}` : ""}#${CATALOG_ANCHOR}`;
 }
@@ -67,12 +72,19 @@ export type CatalogItem = Pick<
   | "productType"
   | "applications"
   | "model"
-  | "price"
   | "availability"
   | "featured"
   | "image"
   | "imageAlt"
-> & { searchText?: string };
+> & {
+  /**
+   * Harga publik yang valid saja (lihat lib/pricing.ts). Tidak diisi untuk
+   * produk berbasis penawaran, sehingga angka placeholder tidak pernah ikut
+   * terkirim ke browser.
+   */
+  price?: number;
+  searchText?: string;
+};
 
 /**
  * Pilihan filter katalog - dihitung di server dari data produk dan dikirim
@@ -87,6 +99,11 @@ export type CatalogFacets = {
   brands: string[];
   types: string[];
   availabilities: ProductAvailability[];
+  /**
+   * true bila minimal satu produk punya harga publik. Selama false, pilihan
+   * urut "Harga terendah/tertinggi" disembunyikan karena tidak bermakna.
+   */
+  hasPublicPrices: boolean;
 };
 
 /**
@@ -231,6 +248,13 @@ export const catalogSortOptions = [
 
 export type CatalogSortId = (typeof catalogSortOptions)[number]["id"];
 
+/** Pilihan urutan yang relevan: urut harga hanya bila ada harga publik. */
+export function sortOptionsFor(facets: Pick<CatalogFacets, "hasPublicPrices">) {
+  return catalogSortOptions.filter(
+    (option) => facets.hasPublicPrices || !option.id.startsWith("harga-"),
+  );
+}
+
 export type CatalogCriteria = {
   query: string;
   categories: string[];
@@ -281,7 +305,14 @@ export function filterCatalog<T extends CatalogItem>(
     if (sort === "nama-asc") return a.name.localeCompare(b.name, "id");
     if (sort === "nama-desc") return b.name.localeCompare(a.name, "id");
 
-    return sort === "harga-asc" ? a.price - b.price : b.price - a.price;
+    // Produk tanpa harga publik selalu di akhir, berurutan nama.
+    const priceA = publicPrice(a.price);
+    const priceB = publicPrice(b.price);
+    if (priceA === null || priceB === null) {
+      if (priceA === priceB) return a.name.localeCompare(b.name, "id");
+      return priceA === null ? 1 : -1;
+    }
+    return sort === "harga-asc" ? priceA - priceB : priceB - priceA;
   });
 
   return sorted;

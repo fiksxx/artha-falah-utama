@@ -5,7 +5,8 @@ import {
   orderCatalog,
   searchTextOf,
 } from "@/lib/catalog";
-import { categoryHref, categoryPages, subcategoryHref } from "@/lib/data/category-pages";
+import { categoryPages } from "@/lib/data/category-pages";
+import { categoryCollectionPath, subcategoryCollectionPath } from "@/lib/data/collections";
 import { productCategories } from "@/lib/data/categories";
 import {
   productAvailabilities,
@@ -14,6 +15,7 @@ import {
   productTypes,
   products,
 } from "@/lib/data/products";
+import { publicPrice } from "@/lib/pricing";
 import type { Product } from "@/types";
 
 /**
@@ -48,12 +50,13 @@ export function toCatalogItem(product: Product, withSearch: boolean): CatalogIte
     subcategory: product.subcategory,
     productType: product.productType,
     model: product.model,
-    price: product.price,
     availability: product.availability,
     image: product.image,
     imageAlt: product.imageAlt,
   };
 
+  const price = publicPrice(product.price);
+  if (price !== null) item.price = price;
   if (product.applications) item.applications = product.applications;
   if (product.featured) item.featured = true;
 
@@ -92,26 +95,32 @@ export function getCatalogFacets(): CatalogFacets {
     brands: productBrands.map((brand) => brand.name),
     types: [...productTypes],
     availabilities: [...productAvailabilities],
+    hasPublicPrices: products.some((product) => publicPrice(product.price) !== null),
   };
 }
 
 /**
  * Navigasi kategori untuk katalog /artha-labs - kategori yang memiliki produk
  * beserta subkategorinya. Label, slug, dan jumlah produk diambil dari
- * lib/data/category-pages.ts; tautannya membuka katalog yang sudah tersaring.
+ * lib/data/category-pages.ts.
+ *
+ * `href` = landing page kategori/subkategori (mis. /alat-laboratorium/sentrifugasi),
+ * yaitu URL yang layak diindeks. Klik biasa di katalog tetap menyaring di
+ * tempat (ProductGrid mencegah navigasi); tautan ini dipakai mesin pencari,
+ * klik tengah, dan "buka di tab baru".
  */
 export function getCatalogCategoryNav(): CatalogCategoryNavItem[] {
   return categoryPages.map((page) => ({
     category: page.category,
     slug: page.slug,
     label: page.label,
-    href: categoryHref(page),
+    href: categoryCollectionPath(page.slug),
     count: page.products.length,
     subcategories: page.subcategories.map((entry) => ({
       name: entry.name,
       slug: entry.slug,
       count: entry.products.length,
-      href: subcategoryHref(page, entry),
+      href: subcategoryCollectionPath(page.slug, entry.slug),
     })),
   }));
 }

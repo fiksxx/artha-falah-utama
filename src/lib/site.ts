@@ -55,3 +55,9 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "";
+
+/**
+ * Kode verifikasi Google Search Console metode "Tag HTML" (opsional). Kosong =
+ * tidak ada meta tag (verifikasi DNS tetap berlaku). Jangan diisi kode palsu.
+ */
+export const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() ?? "";

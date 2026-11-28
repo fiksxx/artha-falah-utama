@@ -27,18 +27,20 @@ const INSTRUMENT_WARRANTY = {
 };
 
 /**
- * HARGA DEFAULT - Rp1 untuk seluruh produk.
+ * HARGA DEFAULT - `null` = harga berdasarkan penawaran.
  *
- * Kartu produk dan halaman detail selalu menampilkan harga dari field `price`
- * (tidak ada lagi teks "Harga atas permintaan"). Selama harga asli belum
- * dimasukkan, semua produk memakai konstanta ini sehingga tampil sebagai "Rp1".
+ * Sebelum November 2026 seluruh produk memakai angka placeholder `1`, sehingga
+ * website menampilkan "Rp1". Nilai itu bukan harga sungguhan, jadi kini diganti
+ * `null`: kartu produk tidak menampilkan angka, halaman detail menampilkan
+ * "Harga berdasarkan penawaran", dan angka tidak pernah masuk ke structured
+ * data maupun analytics (lihat lib/pricing.ts).
  *
  * MENGISI HARGA ASLI: ganti `price: DEFAULT_PRICE` pada produk yang
  * bersangkutan dengan angka murni, mis. `price: 1250000` (tanpa titik, tanpa
  * "Rp"). Format tampilannya diurus otomatis oleh `formatRupiah()`.
  * Mengubah nilai konstanta ini mengubah harga SEMUA produk yang memakainya.
  */
-const DEFAULT_PRICE = 1;
+const DEFAULT_PRICE = null;
 
 /* =========================================================================
  * Blok "additionalInformation" yang dipakai berulang oleh produk reagen Merck.
@@ -135,7 +137,7 @@ type ProductSeed = Omit<Product, "brand" | "slug" | "subcategory"> & {
  *   productType   -> jenis yang lebih sempit, teks bebas (jadi opsi filter otomatis)
  *   applications  -> bidang penggunaan, teks bebas (jadi opsi filter otomatis)
  *   keywords      -> sinonim/istilah Inggris agar tetap ditemukan pencarian
- *   price         -> angka murni (wajib). Default: DEFAULT_PRICE = Rp1
+ *   price         -> angka murni, atau DEFAULT_PRICE (null = harga berdasarkan penawaran)
  *   availability  -> "Tersedia" | "Pre-Order" | "Indent"
  *   featured      -> true untuk produk andalan tiap kategori (lihat catatan urutan katalog)
  *

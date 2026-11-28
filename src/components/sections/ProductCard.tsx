@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { publicPrice } from "@/lib/pricing";
 import { quoteHref } from "@/lib/quote";
 import { cn, formatRupiah } from "@/lib/utils";
 import type { Product } from "@/types";
@@ -50,11 +51,13 @@ export type ProductCardData = Pick<
   | "model"
   | "category"
   | "subcategory"
-  | "price"
   | "availability"
   | "image"
   | "imageAlt"
->;
+> & {
+  /** Harga publik (opsional). Tanpa harga publik, kartu hanya menampilkan status + CTA. */
+  price?: number | null;
+};
 
 type ProductCardProps = {
   product: ProductCardData;
@@ -79,6 +82,8 @@ export function ProductCard({
   className,
 }: ProductCardProps) {
   const safeImageSrc = getSafeImageUrl(product.image);
+  /** Hanya harga publik yang valid; placeholder (Rp0/Rp1) tidak pernah tampil. */
+  const price = publicPrice(product.price);
 
   return (
     <article
@@ -123,8 +128,12 @@ export function ProductCard({
         <div className="mt-auto pt-4">
           <div className="flex flex-wrap items-center justify-between gap-x-4 border-t border-brand-100 pt-1.5">
             <p className="flex items-center gap-3 text-sm">
-              {/* HARGA - selalu dari data produk (field `price`), tidak pernah ditulis di komponen */}
-              <span className="font-semibold text-ink">{formatRupiah(product.price)}</span>
+              {/* HARGA - hanya bila produk punya harga publik (lib/pricing.ts). Produk
+                  berbasis penawaran tidak menampilkan angka; CTA "Minta penawaran"
+                  di sebelah kanan menjadi jalur harganya. */}
+              {price !== null ? (
+                <span className="font-semibold text-ink">{formatRupiah(price)}</span>
+              ) : null}
               {/* Status stok - warna hanya pendukung, statusnya tetap tertulis sebagai teks */}
               <span className="inline-flex items-center gap-1.5 text-ink-muted">
                 <span

@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "seo:audit": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/audit.mts"
   },
   "dependencies": {
     "@next/third-parties": "^15.1.6",

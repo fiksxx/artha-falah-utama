@@ -37,11 +37,35 @@
  * - `contact_form_submit` : pesan berhasil terkirim. Dibandingkan dengan
  *                           `quote_request_start`, angkanya memperlihatkan
  *                           berapa banyak permintaan yang berhenti di tengah.
+ * - `generate_lead`       : (event rekomendasi GA4) dikirim BERSAMAAN dengan
+ *                           `contact_form_submit`, hanya setelah server
+ *                           menjawab berhasil. Tandai event ini sebagai Key
+ *                           Event di GA4. Tanpa `value`: belum ada nilai
+ *                           transaksi yang sah.
+ * - `view_item`           : (event rekomendasi GA4) halaman detail produk
+ *                           dibuka. Tanpa harga/nilai (harga berdasarkan
+ *                           penawaran).
+ * - `click_whatsapp`      : klik tombol WhatsApp. Ini KLIK, bukan lead yang
+ *                           pasti terkirim - jangan dijadikan konversi utama.
+ *
+ * Tidak ada data pribadi (nama, email, telepon, isi pesan) yang dikirim.
  */
+export type AnalyticsItem = {
+  item_id: string;
+  item_name: string;
+  item_brand?: string;
+  item_category?: string;
+  item_category2?: string;
+  item_category3?: string;
+};
+
 export type AnalyticsEventMap = {
   catalog_search: { search_term: string; result_count: number };
   quote_request_start: { product_slug: string; category?: string };
   contact_form_submit: { is_quote_request: boolean };
+  generate_lead: { lead_source: "contact_form"; is_quote_request: boolean };
+  view_item: { items: AnalyticsItem[] };
+  click_whatsapp: { link_location: string; item_id?: string };
 };
 
 type GtagFunction = (

@@ -16,17 +16,6 @@ export const metadata = createPageMetadata({
   title: "Panduan & Artikel Alat Laboratorium",
   description: PAGE_DESCRIPTION,
   path: "/activity",
-  keywords: [
-    "panduan alat laboratorium",
-    "cara menggunakan alat laboratorium",
-    "cara memilih alat laboratorium",
-    "perawatan alat lab",
-    "troubleshooting alat laboratorium",
-    "penyimpanan reagen",
-    "kegiatan perusahaan",
-    "factory visit",
-    "kunjungan pabrik alat laboratorium",
-  ],
 });
 
 /**
@@ -95,7 +84,6 @@ export default function ActivityPage() {
         <Section id="kunjungan" width="wide" spacing="md" className="pb-8 lg:pb-10">
           <SectionHeading
             title="Kunjungan ke Produsen Alat Laboratorium"
-            description="Dokumentasi company visit dan factory visit Artha Labs ke produsen alat laboratorium di China: mengenal produk dan fasilitas produksinya dari dekat, serta membangun hubungan kerja sama langsung dengan produsen."
           />
           <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {visits.map((visit, index) => (

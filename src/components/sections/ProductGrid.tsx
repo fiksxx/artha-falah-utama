@@ -14,9 +14,9 @@ import {
   CATALOG_PARAM,
   applicationOptionsOf,
   buildSearchIndex,
-  catalogSortOptions as sortOptions,
   filterCatalog,
   orderCatalog,
+  sortOptionsFor,
   subcategoriesFor,
   type CatalogCategoryNavItem,
   type CatalogFacets,
@@ -25,7 +25,7 @@ import {
   type CatalogSortId as SortId,
 } from "@/lib/catalog";
 import { DURATION, EASE_SMOOTH } from "@/lib/motion";
-import { cn } from "@/lib/utils";
+import { cn, slugify } from "@/lib/utils";
 
 /**
  * Jumlah kartu produk yang dirender per batch.
@@ -101,8 +101,18 @@ function opensLink(event: MouseEvent<HTMLAnchorElement>) {
  * langsung membuka katalog yang sudah tersaring. Slug yang tidak dikenal
  * diabaikan sehingga katalog tetap tampil tanpa filter, bukan kosong/error.
  */
-function filtersFromUrl(search: string, nav: readonly CatalogCategoryNavItem[]) {
+function filtersFromUrl(
+  search: string,
+  nav: readonly CatalogCategoryNavItem[],
+  brandOptions: readonly string[],
+) {
   const params = new URLSearchParams(search);
+  // ?brand=biobase,jeio-tech -> nama brand persis seperti di filter Brand.
+  const brandSlugs = (params.get(CATALOG_PARAM.brand) ?? "")
+    .split(",")
+    .map((value) => value.trim().toLowerCase())
+    .filter(Boolean);
+  const brands = brandOptions.filter((name) => brandSlugs.includes(slugify(name)));
   const categorySlug = params.get(CATALOG_PARAM.category)?.trim().toLowerCase() ?? "";
   const subcategorySlugs = (params.get(CATALOG_PARAM.subcategory) ?? "")
     .split(",")
@@ -125,6 +135,7 @@ function filtersFromUrl(search: string, nav: readonly CatalogCategoryNavItem[]) 
   return {
     categories,
     subcategories: [...new Set(matches.map((match) => match.name))],
+    brands,
   };
 }
 
@@ -132,6 +143,7 @@ function filtersFromUrl(search: string, nav: readonly CatalogCategoryNavItem[]) 
 function writeFiltersToUrl(
   categories: readonly string[],
   subcategories: readonly string[],
+  brands: readonly string[],
   nav: readonly CatalogCategoryNavItem[],
 ) {
   const url = new URL(window.location.href);
@@ -149,6 +161,8 @@ function writeFiltersToUrl(
   else url.searchParams.delete(CATALOG_PARAM.category);
   if (subcategorySlugs.length > 0) url.searchParams.set(CATALOG_PARAM.subcategory, subcategorySlugs.join(","));
   else url.searchParams.delete(CATALOG_PARAM.subcategory);
+  if (brands.length > 0) url.searchParams.set(CATALOG_PARAM.brand, brands.map(slugify).join(","));
+  else url.searchParams.delete(CATALOG_PARAM.brand);
 
   if (url.href !== window.location.href) {
     window.history.replaceState(window.history.state, "", url.href);
@@ -216,24 +230,28 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
 
   /** Pasang filter kategori/subkategori dari URL saat katalog pertama kali dibuka. */
   useEffect(() => {
-    const initial = filtersFromUrl(window.location.search, categoryNav);
+    const initial = filtersFromUrl(window.location.search, categoryNav, facets.brands);
     if (initial.categories.length > 0) setCategories(initial.categories);
     if (initial.subcategories.length > 0) setSubcategories(initial.subcategories);
+    if (initial.brands.length > 0) setBrandIds(initial.brands);
 
     // Datang dari tautan berfilter tanpa #katalog (mis. URL lama yang dialihkan):
     // langsung tampilkan katalognya, bukan hero halaman.
-    const hasFilter = initial.categories.length > 0 || initial.subcategories.length > 0;
+    const hasFilter =
+      initial.categories.length > 0 ||
+      initial.subcategories.length > 0 ||
+      initial.brands.length > 0;
     if (hasFilter && window.location.hash === "") {
       document.getElementById(CATALOG_ANCHOR)?.scrollIntoView({ block: "start" });
     }
     setUrlLoaded(true);
-  }, [categoryNav]);
+  }, [categoryNav, facets.brands]);
 
-  /** URL selalu mencerminkan kategori/subkategori aktif, jadi bisa dibagikan. */
+  /** URL selalu mencerminkan kategori/subkategori/brand aktif, jadi bisa dibagikan. */
   useEffect(() => {
     if (!urlLoaded) return;
-    writeFiltersToUrl(categories, subcategories, categoryNav);
-  }, [categories, subcategories, categoryNav, urlLoaded]);
+    writeFiltersToUrl(categories, subcategories, brandNames, categoryNav);
+  }, [categories, subcategories, brandNames, categoryNav, urlLoaded]);
 
   useEffect(() => {
     let next = SSR_SEED;
@@ -323,6 +341,8 @@ export function ProductGrid({ initialItems, facets, categoryNav, total }: Produc
   };
 
   const brandOptions = facets.brands;
+  /** Urut harga hanya ditawarkan bila ada produk dengan harga publik. */
+  const sortOptions = useMemo(() => sortOptionsFor(facets), [facets]);
   const applicationOptions = loaded?.applications ?? NO_OPTIONS;
 
   const keyword = query.trim();

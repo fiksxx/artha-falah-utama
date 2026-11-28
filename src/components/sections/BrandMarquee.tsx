@@ -1,8 +1,11 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
 
+import Link from "next/link";
+
 import { Container } from "@/components/layout/Container";
 import { brands } from "@/lib/data/brands";
+import { brandCollections } from "@/lib/data/collections";
 import { cn } from "@/lib/utils";
 
 type BrandMarqueeProps = {
@@ -32,6 +35,10 @@ type BrandMarqueeProps = {
  * - prefers-reduced-motion: animasi dimatikan otomatis di globals.css.
  *
  * Menambah/mengurangi brand cukup lewat array di `src/lib/data/brands.ts`.
+ *
+ * Logo brand yang punya produk di katalog menjadi tautan ke landing page
+ * brand (/brand/<slug>). Tautan di grup duplikat (aria-hidden) diberi
+ * tabIndex -1 agar tidak bisa difokus dua kali dengan keyboard.
  */
 export function BrandMarquee({
   durationSeconds = 45,
@@ -40,6 +47,9 @@ export function BrandMarquee({
   headingId = "brand-marquee-title",
   className,
 }: BrandMarqueeProps) {
+  /** Nama brand -> path landing page (hanya brand yang punya produk). */
+  const brandPaths = new Map(brandCollections.map((collection) => [collection.label, collection.path]));
+
   const group = (hidden = false) => (
     <ul
       className="flex shrink-0 items-center gap-10 pr-10 sm:gap-14 sm:pr-14"
@@ -47,16 +57,32 @@ export function BrandMarquee({
     >
       {brands.map((brand) => (
         <li key={`${hidden ? "dup-" : ""}${brand.id}`} className="shrink-0">
-          <Image
-            src={brand.logo}
-            alt={hidden ? "" : `Logo ${brand.name}`}
-            width={320}
-            height={160}
-            sizes="160px"
-            // Marquee berada di paruh atas halaman: muat lebih awal tanpa memblokir LCP
-            loading="lazy"
-            className="h-11 w-auto opacity-90 saturate-90 transition duration-300 hover:opacity-100 hover:saturate-150 sm:h-12"
-          />
+          {(() => {
+            const logo = (
+              <Image
+                src={brand.logo}
+                alt={hidden ? "" : `Logo ${brand.name}`}
+                width={320}
+                height={160}
+                sizes="160px"
+                // Marquee berada di paruh atas halaman: muat lebih awal tanpa memblokir LCP
+                loading="lazy"
+                className="h-11 w-auto opacity-90 saturate-90 transition duration-300 hover:opacity-100 hover:saturate-150 sm:h-12"
+              />
+            );
+            const path = brandPaths.get(brand.name);
+            if (!path) return logo;
+            return (
+              <Link
+                href={path}
+                tabIndex={hidden ? -1 : undefined}
+                aria-label={hidden ? undefined : `Produk ${brand.name}`}
+                className="block rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+              >
+                {logo}
+              </Link>
+            );
+          })()}
         </li>
       ))}
     </ul>

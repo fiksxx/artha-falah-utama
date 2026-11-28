@@ -5,6 +5,7 @@ import { ArrowRightIcon } from "@/components/ui/icons";
 import { Reveal, RevealItem } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { categoryHref, categoryPages } from "@/lib/data/category-pages";
+import { typeCollections } from "@/lib/data/collections";
 
 /**
  * Foto kartu per kategori (kunci = slug kategori). File lokal di
@@ -37,9 +38,8 @@ const PANEL_PHOTO: Record<string, { src: string; alt: string; position: string }
  * terbanyak lebih dulu. Statistik jumlah produk/subkategori sengaja tidak
  * ditampilkan.
  *
- * SELURUH KARTU DAPAT DIKLIK dan langsung membuka Katalog Artha Labs yang
- * sudah tersaring ke kategori itu (/artha-labs?kategori=<slug>#katalog) - tanpa
- * halaman perantara. Caranya sama dengan ActivityCard: tautan pada judul diberi
+ * SELURUH KARTU DAPAT DIKLIK dan membuka landing page kategori
+ * (/<slug>, mis. /alat-laboratorium) yang langsung menampilkan produk. Caranya sama dengan ActivityCard: tautan pada judul diberi
  * overlay `after:` yang menutupi kartu, sehingga hanya ada SATU tautan per
  * kartu (tanpa anchor bersarang). "Buka Katalog" hanya tampilan tombol.
  *
@@ -52,6 +52,11 @@ const PANEL_PHOTO: Record<string, { src: string; alt: string; position: string }
  */
 export function HomeCategories() {
   const pages = [...categoryPages].sort((a, b) => b.products.length - a.products.length);
+  /** 12 jenis produk dengan produk terbanyak. */
+  const popularTypes = typeCollections
+    .filter((item) => item.indexable)
+    .sort((a, b) => b.products.length - a.products.length)
+    .slice(0, 12);
 
   return (
     <Section id="lini-bisnis" spacing="md" width="wide">
@@ -118,6 +123,28 @@ export function HomeCategories() {
           );
         })}
       </Reveal>
+
+      {/* Jenis alat populer - tautan teks ringkas ke landing page jenis produk
+          (lib/data/collections.ts). Hanya jenis yang layak diindeks. */}
+      {popularTypes.length > 0 ? (
+        <nav aria-labelledby="jenis-populer" className="mt-8 border-t border-line pt-6">
+          <h3 id="jenis-populer" className="text-[0.9375rem] font-semibold text-ink">
+            Jenis alat populer
+          </h3>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {popularTypes.map((item) => (
+              <li key={item.path}>
+                <Link
+                  href={item.path}
+                  className="inline-flex min-h-[44px] items-center rounded-lg border border-line bg-surface px-3.5 text-sm font-medium text-ink-muted transition-colors duration-200 ease-smooth hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ) : null}
     </Section>
   );
 }

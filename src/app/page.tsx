@@ -8,11 +8,13 @@ import { TestimonialCarousel } from "@/components/sections/TestimonialCarousel";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { testimonials } from "@/lib/data/testimonials";
 import {
+  HOME_DESCRIPTION,
   HOME_TITLE,
   ORGANIZATION_ID,
   TITLE_BRAND,
   WEBSITE_ID,
   createPageMetadata,
+  jsonLdScript,
 } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -20,16 +22,8 @@ export const metadata = createPageMetadata({
   // Beranda memakai judul lengkap (sudah memuat brand) - lihat HOME_TITLE di lib/seo.ts.
   title: TITLE_BRAND,
   absoluteTitle: HOME_TITLE,
-  description:
-    "Profil CV Artha Falah Utama: pemasok reagen, alat laboratorium, dan alat kesehatan melalui Artha Labs untuk institusi, industri, dan fasilitas kesehatan.",
+  description: HOME_DESCRIPTION,
   path: "/",
-  keywords: [
-    "profil perusahaan",
-    "Artha Labs",
-    "distributor alat laboratorium",
-    "reagen",
-    "alat kesehatan",
-  ],
 });
 
 /**
@@ -73,7 +67,7 @@ export default function AboutPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(websiteJsonLd) }}
       />
 
       {/* 1. Hero / Company Introduction */}

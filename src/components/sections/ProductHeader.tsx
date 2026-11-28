@@ -5,13 +5,16 @@ import { Container } from "@/components/layout/Container";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { Button } from "@/components/ui/Button";
 import { ArrowLeftIcon, DownloadIcon, MailIcon } from "@/components/ui/icons";
+import { getProductCategoryTrail } from "@/lib/data/category-pages";
 import {
-  categoryHref,
-  getProductCategoryTrail,
-  subcategoryHref,
-} from "@/lib/data/category-pages";
+  brandCollectionPath,
+  categoryCollectionPath,
+  subcategoryCollectionPath,
+  typeCollectionForProduct,
+} from "@/lib/data/collections";
+import { priceLabel, publicPrice } from "@/lib/pricing";
 import { quoteHref } from "@/lib/quote";
-import { cn, formatRupiah } from "@/lib/utils";
+import { cn } from "@/lib/utils";
 import type { Product } from "@/types";
 
 /**
@@ -22,35 +25,46 @@ import type { Product } from "@/types";
  */
 export function ProductHeader({ product }: { product: Product }) {
   const trail = getProductCategoryTrail(product);
+  /** Landing page jenis produk (mis. /alat-laboratorium/autoclave) bila ada. */
+  const typeCollection = typeCollectionForProduct(product);
+  const subcategoryPath =
+    trail.category && trail.subcategory
+      ? subcategoryCollectionPath(trail.category.slug, trail.subcategory.slug)
+      : undefined;
 
   // Ringkasan spesifikasi kunci. Semuanya dari data produk, tidak ada teks tetap.
-  const meta = [
-    { label: "Brand", value: product.brand },
+  // `href` = tautan kontekstual ke landing page yang relevan (bila ada).
+  const meta: Array<{ label: string; value: string; mono?: boolean; href?: string }> = [
+    { label: "Brand", value: product.brand, href: brandCollectionPath(product.brand) },
     { label: "Model", value: product.model, mono: true },
-    { label: "Kategori", value: product.category },
-    { label: "Subkategori", value: product.subcategory },
-    { label: "Jenis Produk", value: product.productType },
+    {
+      label: "Kategori",
+      value: trail.category?.label ?? product.category,
+      href: trail.category ? categoryCollectionPath(trail.category.slug) : undefined,
+    },
+    { label: "Subkategori", value: product.subcategory, href: subcategoryPath },
+    { label: "Jenis Produk", value: product.productType, href: typeCollection?.path },
     { label: "Ketersediaan", value: product.availability },
   ];
 
   return (
     <section className="border-b border-line bg-surface">
       <Container width="wide" className="py-8 lg:py-12">
-        {/* Breadcrumb: Home / Artha Labs / Kategori / Subkategori / Produk.
-            Kategori & subkategori membuka katalog /artha-labs yang langsung
-            tersaring (lihat categoryHref di lib/data/category-pages.ts). */}
+        {/* Breadcrumb: Beranda / Artha Labs / Kategori / Subkategori / Produk.
+            Kategori & subkategori menuju landing page-nya (lib/data/collections.ts),
+            yang langsung menampilkan produk. */}
         <Breadcrumb
           items={[
             { label: "Beranda", href: "/" },
             { label: "Artha Labs", href: "/artha-labs" },
             ...(trail.category
-              ? [{ label: trail.category.label, href: categoryHref(trail.category) }]
+              ? [{ label: trail.category.label, href: categoryCollectionPath(trail.category.slug) }]
               : []),
             ...(trail.category && trail.subcategory
               ? [
                   {
                     label: trail.subcategory.name,
-                    href: subcategoryHref(trail.category, trail.subcategory),
+                    href: subcategoryCollectionPath(trail.category.slug, trail.subcategory.slug),
                   },
                 ]
               : []),
@@ -96,8 +110,16 @@ export function ProductHeader({ product }: { product: Product }) {
             </h1>
 
             <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-              {/* HARGA - bersumber dari field `price` di data produk, bukan ditulis di sini */}
-              <span className="text-2xl font-semibold text-ink">{formatRupiah(product.price)}</span>
+              {/* HARGA - harga publik (Rp...) atau "Harga berdasarkan penawaran" bila
+                  produk tidak punya harga publik. Logika di lib/pricing.ts. */}
+              <span
+                className={cn(
+                  "font-semibold text-ink",
+                  publicPrice(product.price) !== null ? "text-2xl" : "text-lg",
+                )}
+              >
+                {priceLabel(product.price)}
+              </span>
               {/* Status stok - warna hanya pendukung, statusnya tetap tertulis */}
               <span className="inline-flex items-center gap-2 text-[0.9375rem] text-ink-muted">
                 <span
@@ -164,7 +186,16 @@ export function ProductHeader({ product }: { product: Product }) {
                       item.mono && "font-mono font-normal",
                     )}
                   >
-                    {item.value}
+                    {item.href ? (
+                      <Link
+                        href={item.href}
+                        className="text-brand-700 underline-offset-4 transition-colors duration-200 hover:text-brand-600 hover:underline"
+                      >
+                        {item.value}
+                      </Link>
+                    ) : (
+                      item.value
+                    )}
                   </dd>
                 </div>
               ))}

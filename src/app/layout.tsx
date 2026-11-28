@@ -5,8 +5,9 @@ import { Analytics } from "@/components/analytics/Analytics";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
-import { HOME_TITLE, TITLE_TEMPLATE, organizationJsonLd } from "@/lib/seo";
-import { siteConfig } from "@/lib/site";
+import { BRAND_INDEX_PATH, categoryCollections } from "@/lib/data/collections";
+import { HOME_DESCRIPTION, HOME_TITLE, TITLE_TEMPLATE, jsonLdScript, organizationJsonLd } from "@/lib/seo";
+import { googleSiteVerification, siteConfig } from "@/lib/site";
 
 import "./globals.css";
 
@@ -36,19 +37,9 @@ export const metadata: Metadata = {
   // `default` dipakai bila sebuah route tidak menetapkan judulnya sendiri, dan
   // sama dengan judul beranda. Nilai keduanya diatur di satu tempat: lib/seo.ts.
   title: { default: HOME_TITLE, template: TITLE_TEMPLATE },
-  description: siteConfig.description,
+  description: HOME_DESCRIPTION,
   applicationName: siteConfig.name,
   generator: "Next.js",
-  keywords: [
-    "CV Artha Falah Utama",
-    "Artha Labs",
-    "distributor alat laboratorium",
-    "alat laboratorium",
-    "bahan laboratorium",
-    "reagen",
-    "alat kesehatan",
-    "pengadaan barang",
-  ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
@@ -60,7 +51,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     url: siteConfig.url,
     title: HOME_TITLE,
-    description: siteConfig.description,
+    description: HOME_DESCRIPTION,
     images: [
       {
         url: "/og-image.png",
@@ -73,7 +64,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: HOME_TITLE,
-    description: siteConfig.description,
+    description: HOME_DESCRIPTION,
     images: ["/og-image.png"],
   },
   robots: {
@@ -81,6 +72,8 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
+  // Meta google-site-verification hanya dicetak bila variabelnya diisi.
+  ...(googleSiteVerification ? { verification: { google: googleSiteVerification } } : {}),
 };
 
 export const viewport: Viewport = {
@@ -97,7 +90,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="id" className={`${fontSans.variable} ${fontMono.variable}`}>
       <body className="flex min-h-screen flex-col font-sans">
         <SkipLink />
-        <Navbar />
+        {/* Landing page kategori & brand termasuk menu katalog "Arthalabs". */}
+        <Navbar
+          sectionPaths={{
+            "/artha-labs": [...categoryCollections.map((item) => item.path), BRAND_INDEX_PATH],
+          }}
+        />
         <main id="main" className="flex-1">
           {children}
         </main>
@@ -107,7 +105,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           // Konten JSON-LD dibuat di server dari konfigurasi internal (bukan input user)
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(organizationJsonLd()) }}
         />
 
         {/* Seluruh script pengukuran dikumpulkan di satu komponen */}

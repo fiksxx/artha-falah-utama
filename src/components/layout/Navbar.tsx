@@ -13,13 +13,24 @@ import { DURATION, EASE_SMOOTH } from "@/lib/motion";
 import { navItems } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
-/** Aktif bila path persis sama; untuk sub-path (mis. /activity/xxx) tetap aktif. */
-function isActivePath(pathname: string, href: string) {
+/** Path persis sama atau sub-path (mis. /activity/xxx). */
+const matchesPath = (pathname: string, href: string) =>
+  pathname === href || pathname.startsWith(`${href}/`);
+
+/**
+ * Aktif bila path persis sama; untuk sub-path (mis. /activity/xxx) tetap aktif.
+ * `sectionPaths` = path tambahan yang termasuk bagian menu itu (mis. landing
+ * page kategori & brand termasuk menu katalog "/artha-labs").
+ */
+function isActivePath(pathname: string, href: string, sectionPaths: Record<string, string[]>) {
   if (href === "/") return pathname === "/";
-  return pathname === href || pathname.startsWith(`${href}/`);
+  return (
+    matchesPath(pathname, href) ||
+    (sectionPaths[href] ?? []).some((path) => matchesPath(pathname, path))
+  );
 }
 
-export function Navbar() {
+export function Navbar({ sectionPaths = {} }: { sectionPaths?: Record<string, string[]> }) {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -78,7 +89,7 @@ export function Navbar() {
           {/* Navigasi desktop */}
           <ul className="hidden items-center gap-1 lg:flex">
             {navItems.map((item) => {
-              const active = isActivePath(pathname, item.href);
+              const active = isActivePath(pathname, item.href, sectionPaths);
               return (
                 <li key={item.href}>
                   <Link
@@ -145,7 +156,7 @@ export function Navbar() {
             <Container width="wide" className="py-4">
               <ul className="flex flex-col gap-1">
                 {navItems.map((item) => {
-                  const active = isActivePath(pathname, item.href);
+                  const active = isActivePath(pathname, item.href, sectionPaths);
                   return (
                     <li key={item.href}>
                       <Link

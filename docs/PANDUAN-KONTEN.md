@@ -1028,7 +1028,7 @@ Arti setiap kolom:
 | `applications` | Tidak | Teks bebas. Otomatis jadi opsi filter "Aplikasi" |
 | `model` | Ya | Kode model, ikut dicari pencarian |
 | `keywords` | Tidak | Sinonim / istilah Inggris agar tetap ditemukan |
-| `price` | Ya | Angka murni. Default `DEFAULT_PRICE` = 1 (tampil "Rp1") |
+| `price` | Ya | Angka murni, atau `DEFAULT_PRICE` (= `null`, tampil "Harga berdasarkan penawaran") |
 | `availability` | Ya | `Tersedia`, `Pre-Order`, atau `Indent` |
 | `featured` | Tidak | `true` untuk produk andalan (lihat 11.5) |
 | `description` | Tidak | Array paragraf di tab "Detail Produk", tampil di atas tabel spesifikasi |
@@ -1049,8 +1049,11 @@ Aturan menulis harga:
 - Tulis ANGKA MURNI: `1250000`. Jangan `"Rp1.250.000"`, jangan pakai titik.
 - Website yang mengurus formatnya: `1250000` tampil sebagai `Rp1.250.000`.
 - Field `price` wajib ada di setiap produk. Produk yang belum punya harga asli
-  memakai `DEFAULT_PRICE` (bernilai `1`) sehingga tampil sebagai "Rp1". Tidak
-  ada lagi teks "Harga atas permintaan" di website.
+  memakai `DEFAULT_PRICE` (bernilai `null`): kartu produk tidak menampilkan
+  angka dan halaman detail menampilkan "Harga berdasarkan penawaran". Angka
+  `0` atau `1` juga dianggap placeholder dan tidak pernah ditampilkan
+  (lihat `src/lib/pricing.ts`). Urutan "Harga terendah/tertinggi" di katalog
+  baru muncul bila ada produk dengan harga publik.
 
 **Catatan penting soal format `Rp1.00`:** dalam penulisan angka Indonesia, titik
 adalah pemisah ribuan dan koma adalah pemisah desimal. Jadi `Rp1.00` bukan
@@ -1081,11 +1084,14 @@ Halaman `/artha-labs` sekarang menyediakan filter berikut:
 
 Yang perlu Anda ketahui:
 
-- **Tidak ada halaman kategori/subkategori terpisah.** Kategori dan subkategori
-  hanyalah filter di katalog. Tautan ke kategori tertentu ditulis sebagai URL
-  katalog berfilter, mis. `/artha-labs?kategori=reagen#katalog` atau
-  `/artha-labs?kategori=alat-laboratorium&subkategori=sentrifugasi#katalog`.
-  Tautan lama `/artha-labs/kategori/...` dialihkan otomatis ke URL itu.
+- **Kategori, subkategori, jenis produk, dan brand punya landing page** yang
+  langsung menampilkan produk (mis. `/alat-laboratorium/sentrifugasi`,
+  `/alat-laboratorium/autoclave`, `/brand/biobase`), dibuat otomatis dari data.
+  Di katalog `/artha-labs` keduanya tetap berupa filter, dan katalog berfilter
+  bisa dibuka lewat URL, mis. `/artha-labs?kategori=reagen#katalog` atau
+  `/artha-labs?kategori=alat-laboratorium&subkategori=sentrifugasi&brand=biobase#katalog`.
+  Tautan lama `/artha-labs/kategori/...` dialihkan otomatis ke landing page.
+  Menambah landing page jenis produk: lihat `docs/seo/SEO-GUIDE.md` §8.
 - **Semua opsi filter dibuat otomatis dari data produk.** Anda tidak pernah
   perlu menyentuh kode komponen untuk menambah pilihan filter. Menambah produk
   dengan `productType: "Inkubator CO2"` otomatis menambah pilihan itu.

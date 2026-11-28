@@ -17,11 +17,17 @@ const DEFAULT_OG_IMAGE = "/og-image.png";
  * lebih pendek dari nama badan usaha; nama "CV Artha Falah Utama" tetap muncul
  * di judul beranda, og:site_name, dan structured data Organization.
  *
- * Judul beranda sengaja tidak memuat lokasi atau klaim yang belum dikonfirmasi.
+ * Judul beranda (November 2026) menargetkan pencarian komersial utama
+ * ("jual alat laboratorium", "reagen") untuk pasar Indonesia. Nama badan usaha
+ * tetap muncul di og:site_name dan structured data Organization.
  */
 export const TITLE_BRAND = "Artha Labs";
 export const TITLE_TEMPLATE = `%s | ${TITLE_BRAND}`;
-export const HOME_TITLE = `${TITLE_BRAND} – Supplier Reagen & Alat Laboratorium | ${siteConfig.name}`;
+export const HOME_TITLE = `Jual Alat Laboratorium & Reagen Indonesia | ${TITLE_BRAND}`;
+
+/** Meta description beranda (≤ 160 karakter) - dipakai page.tsx dan layout default. */
+export const HOME_DESCRIPTION =
+  "Artha Labs menyediakan alat laboratorium, reagen, instrumen analitik, dan alat kesehatan untuk industri, universitas, rumah sakit, dan laboratorium pengujian.";
 
 /**
  * META DESCRIPTION
@@ -68,7 +74,23 @@ type PageMetadataInput = {
   type?: "website" | "article";
   /** Tanggal terbit (ISO) - hanya dipakai bila `type` bernilai "article". */
   publishedTime?: string;
+  /**
+   * true = `noindex, follow` (halaman tetap bisa dibuka & tautannya diikuti,
+   * tetapi tidak diindeks). Dipakai halaman tipis, mis. koleksi < 3 produk.
+   */
+  noindex?: boolean;
 };
+
+/**
+ * URL absolut dengan format yang sama seperti canonical & sitemap: beranda =
+ * siteConfig.url tanpa garis miring akhir, path lain = siteConfig.url + path.
+ * URL yang sudah absolut (http/https) dikembalikan apa adanya.
+ */
+export function absoluteUrl(path: string): string {
+  if (/^https?:\/\//.test(path)) return path;
+  if (path === "" || path === "/") return siteConfig.url;
+  return `${siteConfig.url}${path.startsWith("/") ? path : `/${path}`}`;
+}
 
 /**
  * Helper metadata per halaman: canonical URL, Open Graph, dan Twitter card konsisten.
@@ -83,8 +105,9 @@ export function createPageMetadata({
   keywords,
   type = "website",
   publishedTime,
+  noindex = false,
 }: PageMetadataInput): Metadata {
-  const url = path === "/" ? siteConfig.url : `${siteConfig.url}${path}`;
+  const url = absoluteUrl(path);
   /** Teks yang sama persis dengan <title> - dipakai juga untuk Open Graph & Twitter. */
   const fullTitle = absoluteTitle ?? TITLE_TEMPLATE.replace("%s", title);
 
@@ -114,6 +137,9 @@ export function createPageMetadata({
     description,
     keywords,
     alternates: { canonical: path },
+    ...(noindex
+      ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
+      : {}),
     // Dipisah dua cabang agar TypeScript dapat mencocokkan bentuk metadata
     // Open Graph yang berbeda antara "website" dan "article".
     openGraph:
@@ -213,7 +239,7 @@ export function pageJsonLd({
   name: string;
   description: string;
 }) {
-  const url = path === "/" ? siteConfig.url : `${siteConfig.url}${path}`;
+  const url = absoluteUrl(path);
 
   return {
     "@context": "https://schema.org",
@@ -226,6 +252,29 @@ export function pageJsonLd({
     publisher: { "@id": ORGANIZATION_ID },
     // Halaman Kontak membahas organisasi itu sendiri.
     ...(type === "ContactPage" ? { mainEntity: { "@id": ORGANIZATION_ID } } : {}),
+  };
+}
+
+/**
+ * ItemList untuk halaman daftar produk (landing page koleksi): urutan kartu
+ * yang SAMA dengan yang tampil di halaman. `offset` = jumlah item di halaman
+ * sebelumnya, sehingga posisi berlanjut di halaman 2, 3, dst.
+ */
+export function itemListJsonLd(
+  items: Array<{ name: string; path: string }>,
+  { name, offset = 0 }: { name: string; offset?: number },
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: offset + index + 1,
+      url: absoluteUrl(item.path),
+      name: item.name,
+    })),
   };
 }
 

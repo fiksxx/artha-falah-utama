@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { siteConfig } from "@/lib/site";
+import { absoluteUrl, jsonLdScript } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 export type BreadcrumbItem = {
@@ -21,12 +21,6 @@ export type BreadcrumbItem = {
  * - Bila ada item selain yang terakhir tanpa href, data tidak dibuat (Google
  *   mewajibkan URL untuk item-item tersebut).
  */
-function absoluteUrl(href: string) {
-  if (/^https?:\/\//.test(href)) return href;
-  if (href === "/") return siteConfig.url;
-  return `${siteConfig.url}${href.startsWith("/") ? href : `/${href}`}`;
-}
-
 function breadcrumbJsonLd(items: BreadcrumbItem[]) {
   if (items.length < 2) return null;
   const middleComplete = items.slice(0, -1).every((item) => Boolean(item.href));
@@ -67,7 +61,7 @@ export function Breadcrumb({
         <script
           type="application/ld+json"
           // "<" di-escape agar teks judul tidak pernah bisa menutup tag <script>.
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
         />
       ) : null}
       <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">

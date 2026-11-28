@@ -150,6 +150,8 @@ export function ContactForm() {
       setFeedback(data.message);
       setValues(initialValues);
       trackEvent("contact_form_submit", { is_quote_request: Boolean(quote) });
+      // Event rekomendasi GA4 untuk lead yang BENAR-BENAR terkirim (server ok).
+      trackEvent("generate_lead", { lead_source: "contact_form", is_quote_request: Boolean(quote) });
     } catch {
       setStatus("error");
       setFeedback("Tidak dapat terhubung ke server. Periksa koneksi internet Anda.");

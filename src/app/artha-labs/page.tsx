@@ -19,7 +19,6 @@ export const metadata = createPageMetadata({
   title: "Katalog Reagen & Alat Laboratorium",
   description: PAGE_DESCRIPTION,
   path: "/artha-labs",
-  keywords: ["reagen", "alat laboratorium", "alat kesehatan", "supplier lab"],
 });
 
 export default function ArthaLabsPage() {

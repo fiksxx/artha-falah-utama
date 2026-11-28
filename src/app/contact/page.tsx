@@ -18,7 +18,6 @@ export const metadata = createPageMetadata({
   title: "Hubungi Kami",
   description: PAGE_DESCRIPTION,
   path: "/contact",
-  keywords: ["kontak", "penawaran", "konsultasi", "whatsapp"],
 });
 
 export default function ContactPage() {

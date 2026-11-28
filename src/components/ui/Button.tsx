@@ -49,6 +49,14 @@ type ButtonAsLink = CommonProps &
 
 export type ButtonProps = ButtonAsButton | ButtonAsLink;
 
+/**
+ * Kelas tombol untuk elemen yang tidak bisa memakai komponen Button
+ * (mis. tautan klien yang mencatat event analytics). Tampilan identik.
+ */
+export function buttonClasses(variant: Variant = "primary", size: Size = "md", className?: string) {
+  return cn(base, variants[variant], sizes[size], className);
+}
+
 export function Button(props: ButtonProps) {
   const { children, variant = "primary", size = "md", className } = props;
   const classes = cn(base, variants[variant], sizes[size], className);
