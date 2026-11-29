@@ -38,3 +38,8 @@ yarn-error.log*
 *.tsbuildinfo
 # Playwright CLI output (may contain credentials)
 .playwright-cli/
+
+# Laporan SEO (npm run seo:crawl / seo:audit -- --json)
+/seo-crawl.csv
+/seo-crawl.json
+/seo-report.json

@@ -134,7 +134,8 @@ export function ProductHeader({ product }: { product: Product }) {
             </p>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              <Button href={quoteHref(product)} variant="primary" size="lg">
+              {/* nofollow: /contact?product=... adalah formulir ber-parameter (canonical /contact). */}
+              <Button href={quoteHref(product)} variant="primary" size="lg" rel="nofollow">
                 <MailIcon aria-hidden="true" width={18} height={18} />
                 Minta Penawaran
               </Button>

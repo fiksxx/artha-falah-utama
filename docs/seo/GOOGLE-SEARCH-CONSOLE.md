@@ -5,7 +5,7 @@ Langkah yang dilakukan pemilik situs setelah deploy. Tidak ada langkah di sini y
 ## 1. Setelah deploy (sekali)
 
 1. Buka <https://search.google.com/search-console/> dan pilih properti **Domain `arthalabs.id`** (atau properti URL `https://arthalabs.id/` yang sudah ada). Pastikan status verifikasi masih aktif. Verifikasi DNS tidak bergantung pada kode; bila memakai metode Tag HTML, isi `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` di Vercel.
-2. **Sitemap** → pastikan `https://arthalabs.id/sitemap.xml` terdaftar. Klik untuk memuat ulang; jumlah URL yang ditemukan seharusnya ±2.855 (sebelumnya ±2.787).
+2. **Sitemap** → pastikan `https://arthalabs.id/sitemap.xml` terdaftar. Klik untuk memuat ulang; jumlah URL yang ditemukan seharusnya ±3.197 (sebelum 29 Nov 2026: 2.855; sebelum November: 2.787). Status harus "Success".
 3. **URL Inspection** → uji URL berikut dengan **Test Live URL**, lalu periksa *Page fetch*, *Indexing allowed*, *User-declared canonical* = URL itu sendiri, dan tangkapan layar render:
    - `https://arthalabs.id/`
    - `https://arthalabs.id/alat-laboratorium`
@@ -38,6 +38,21 @@ Langkah yang dilakukan pemilik situs setelah deploy. Tidak ada langkah di sini y
 | Blocked by robots.txt | Diblokir | Seharusnya hanya `/api/*`. |
 
 Tidak semua URL yang dikecualikan adalah error.
+
+## 3a. Validate Fix
+
+Setelah perbaikan untuk satu alasan di laporan Pages (mis. "Not found (404)" atau "Server error") selesai dan ter-deploy, buka alasan itu → **Validate Fix**. Google akan merayapi ulang contoh URL secara bertahap (bisa beberapa minggu). Jangan menekan Validate Fix untuk status yang memang disengaja (noindex koleksi tipis, alternate canonical, redirect).
+
+## 3b. Data yang perlu diekspor untuk audit lanjutan
+
+Audit 29 Nov 2026 tidak memakai data Search Console (tidak ada akses). Untuk memeriksa status **terindeks** per URL, ekspor dan kirimkan:
+
+1. **Pages** (Indexing → Pages): ekspor "Why pages aren't indexed" per alasan (setiap baris → Export → CSV), terutama *Crawled – currently not indexed*, *Discovered – currently not indexed*, *Duplicate…*, *Soft 404*, *Not found*.
+2. **Pages → All known pages / All submitted pages**: jumlah Indexed vs Not indexed.
+3. **Sitemaps**: tangkapan status `sitemap.xml` (Discovered URLs, Last read).
+4. **Settings → Crawl stats**: ringkasan per response code dan per file type (90 hari).
+5. **Performance**: Pages dan Queries 3 bulan terakhir (Export).
+6. Hasil **URL Inspection** untuk 5–10 URL yang belum terindeks (Google-selected canonical, Last crawl, Crawl allowed, Page fetch).
 
 ## 4. Pemantauan rutin (bulanan)
 

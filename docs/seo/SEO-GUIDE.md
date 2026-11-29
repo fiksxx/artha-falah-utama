@@ -30,7 +30,7 @@ Dokumen ini menjelaskan cara kerja SEO di kode situs dan cara merawatnya. Lapora
 | Jenis produk terkurasi | `/alat-laboratorium/autoclave` | Ya (≥ 3 produk) | Ya |
 | Daftar brand | `/brand` | Ya | Ya |
 | Brand | `/brand/biobase` | Ya | Ya |
-| Paginasi koleksi | `…/halaman/2` | Ya, canonical ke dirinya sendiri | Tidak (ditemukan lewat tautan) |
+| Paginasi koleksi | `…/halaman/2` | Ya, canonical ke dirinya sendiri | Ya (sejak 29 Nov 2026) |
 | Detail produk | `/artha-labs/<slug>` (tidak berubah) | Ya | Ya |
 | Artikel | `/activity/<slug>` (tidak berubah) | Ya | Ya |
 | Data teknis | `/data/katalog.json`, `/data/nama-produk.json` | `X-Robots-Tag: noindex` | Tidak |
@@ -85,7 +85,8 @@ Sebelumnya URL kategori lama diarahkan ke `/artha-labs?kategori=…` yang canoni
 - Tautan kategori/subkategori di sidebar katalog kini ber-`href` landing page. Klik biasa tetap menyaring di tempat (tanpa pindah halaman); klik tengah/tab baru dan crawler membuka landing page.
 - Filter brand kini ikut tersimpan di URL (`?brand=biobase,jeio-tech`), sehingga tautan bisa dibagikan.
 - Urutan "Harga terendah/tertinggi" otomatis disembunyikan selama belum ada produk berharga publik; otomatis muncul lagi bila harga diisi.
-- Landing page menampilkan 24 produk per halaman dengan urutan stabil (bergiliran antar brand) dan paginasi `<a href>`. Setiap produk dapat dicapai crawler: Beranda → kategori → halaman n → produk.
+- Landing page menampilkan 24 produk per halaman dengan urutan stabil (bergiliran antar brand) dan paginasi `<a href>`. Paginasi menampilkan halaman pertama/terakhir, ±2 halaman di sekitar halaman aktif, dan untuk koleksi > 20 halaman beberapa lompatan (mis. 20, 40, 60, …). Hasil simulasi: setiap produk tercapai ≤ 5 klik dari beranda, setiap halaman paginasi ≤ 7 klik.
+- Tautan "Minta penawaran" ke `/contact?product=…` memakai `rel="nofollow"`: formulir ber-parameter itu canonical ke `/contact`, jadi tidak perlu dirayapi 2.731 kali.
 
 ## 6. Harga
 
@@ -125,17 +126,27 @@ Tidak ada data pribadi, isi pesan, atau harga yang dikirim. Unduhan PDF ditangka
 ## 9. Validator
 
 ```bash
-npm run seo:audit            # laporan di terminal, exit 1 bila ada CRITICAL/ERROR
+npm run seo:audit            # validator data & kode (tanpa server), exit 1 bila ada CRITICAL/ERROR
 npm run seo:audit -- --json seo-report.json
+
+npm run seo:crawl                                   # crawler HTTP ke https://arthalabs.id
+npm run seo:crawl -- --base http://localhost:3000   # setelah npm run build && npm start
+npm run seo:crawl -- --concurrency 4 --delay 150 --out seo-crawl
 ```
 
-Butuh Node.js ≥ 22.18. Validator hanya membaca data: ID/slug ganda, slug tidak valid, brand/subkategori tidak valid, gambar & brosur yang hilang di `/public`, harga placeholder, judul/meta kembar, koleksi tipis, productType salah ketik, produk yatim, isi sitemap, rantai/loop redirect, tautan artikel mati.
+Butuh Node.js ≥ 22.18, tanpa dependency tambahan.
+
+- **`seo:audit`** membaca data & kode: ID/slug ganda, slug tidak valid, brand/subkategori tidak valid, gambar & brosur yang hilang di `/public`, harga placeholder, judul/meta kembar, koleksi tipis, productType salah ketik, produk yatim, isi sitemap (URL tak dikenal, URL indexable yang belum masuk, URL noindex), rantai/loop redirect, tautan artikel mati. Hasil: CRITICAL / ERROR / WARNING / NOT TESTED / INFO / PASS.
+- **`seo:crawl`** memeriksa respons nyata situs: setiap URL dari inventaris data + `sitemap.xml` + tautan yang ditemukan (BFS), plus URL lama yang harus dialihkan, URL tidak ada yang harus 404, dan host www/http. Per URL: status HTTP, redirect, canonical, meta robots, X-Robots-Tag, title, description, H1, JSON-LD, tautan masuk, masuk sitemap, kelayakan indeks. Hasil: `seo-crawl.csv` dan `seo-crawl.json` (CRITICAL / ERROR / WARNING / PASS / NOT TESTED). Konkurensi dan jeda dapat diatur agar tidak membebani server.
+- `scripts/seo/browser-crawl.js`: versi crawler untuk konsol browser di `https://arthalabs.id` (dipakai audit 29 Nov 2026).
+
+Keduanya otomatis mengikuti produk baru; tidak ada daftar URL yang ditulis manual.
 
 ## 10. Checklist deploy
 
-1. `npm run typecheck`, `npm run lint`, `npm run seo:audit`, `npm run build` — semua lulus.
+1. `npm run typecheck`, `npm run lint`, `npm run seo:audit`, `npm run build` — semua lulus. Lalu `npm start` dan `npm run seo:crawl -- --base http://localhost:3000` (0 CRITICAL/ERROR).
 2. `npm start`, buka: `/`, `/artha-labs`, `/alat-laboratorium`, `/alat-laboratorium/sentrifugasi`, `/alat-laboratorium/sentrifugasi/halaman/2`, `/alat-laboratorium/autoclave`, `/brand`, `/brand/biobase`, satu produk, satu artikel, `/contact`.
-3. Cek `/sitemap.xml` (±2.855 URL), `/robots.txt`, dan redirect `/artha-labs/kategori/alat-laboratorium/sentrifugasi` → `/alat-laboratorium/sentrifugasi` (308).
+3. Cek `/sitemap.xml` (±3.197 URL), `/robots.txt`, dan redirect `/artha-labs/kategori/alat-laboratorium/sentrifugasi` → `/alat-laboratorium/sentrifugasi` (308).
 4. Cek tidak ada "Rp1" di kartu maupun halaman produk; filter, pencarian, urutan, "Tampilkan lebih banyak", tombol WhatsApp, dan formulir penawaran tetap berfungsi.
 5. Deploy, lalu ikuti `GOOGLE-SEARCH-CONSOLE.md`.
 

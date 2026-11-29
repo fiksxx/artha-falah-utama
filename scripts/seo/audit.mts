@@ -10,6 +10,7 @@
  *   ERROR     data yang membuat SEO keliru (judul/deskripsi kembar, referensi tak valid)
  *   WARNING   perlu ditinjau (deskripsi > 160 karakter, harga placeholder, koleksi tipis)
  *   INFO      catatan statistik
+ *   PASS      pemeriksaan tanpa temuan
  *
  * Kode keluar: 1 bila ada CRITICAL/ERROR, 0 bila tidak. Warning tidak
  * menggagalkan apa pun. Opsi: --json <file> untuk menyimpan laporan JSON.
@@ -28,9 +29,9 @@ import { categoryPages } from "@/lib/data/category-pages";
 import { categoryTree } from "@/lib/data/categories";
 import {
   MIN_INDEXABLE_PRODUCTS,
-  PAGINATION_SEGMENT,
   TYPE_COLLECTIONS,
   collectionPageCount,
+  collectionPagePath,
   collections,
 } from "@/lib/data/collections";
 import { products } from "@/lib/data/products";
@@ -39,7 +40,7 @@ import { META_DESCRIPTION_MAX, TITLE_BRAND } from "@/lib/seo";
 import { productMetaDescription, productPath, productTitle } from "@/lib/seo-product";
 import { navItems, siteConfig } from "@/lib/site";
 
-type Severity = "CRITICAL" | "ERROR" | "WARNING" | "INFO";
+type Severity = "CRITICAL" | "ERROR" | "WARNING" | "INFO" | "PASS" | "NOT TESTED";
 type Finding = { severity: Severity; check: string; message: string; samples?: string[] };
 
 const findings: Finding[] = [];
@@ -91,7 +92,8 @@ if (existsSync(PUBLIC_DIR)) {
     .map(([slug, url]) => `${slug}: ${url}`);
   if (missingDocs.length) add("ERROR", "product.documents", `${missingDocs.length} brosur/dokumen tidak ditemukan di /public`, missingDocs);
 } else {
-  add("INFO", "product.image", "Folder /public tidak ditemukan - pemeriksaan file gambar & brosur dilewati");
+  add("NOT TESTED", "product.image", "Folder /public tidak ditemukan - file gambar tidak diperiksa");
+  add("NOT TESTED", "product.documents", "Folder /public tidak ditemukan - file brosur/dokumen tidak diperiksa");
 }
 
 const placeholder = products.filter((p) => p.price !== null && publicPrice(p.price) === null).map((p) => `${p.slug}: ${p.price}`);
@@ -152,7 +154,7 @@ const sitemapUrls = sitemapEntries.map((entry) => entry.url);
 const known = new Set<string>([
   ...navItems.map((n) => n.href),
   "/brand",
-  ...collections.filter((c) => c.indexable).map((c) => c.path),
+  ...collections.filter((c) => c.indexable).flatMap((c) => Array.from({ length: collectionPageCount(c) }, (_, i) => collectionPagePath(c, i + 1))),
   ...products.map((p) => productPath(p)),
   ...activities.map((a) => `/activity/${a.slug}`),
 ]);
@@ -166,8 +168,11 @@ const withQuery = sitemapUrls.filter((url) => /[?#]/.test(url));
 if (withQuery.length) add("CRITICAL", "sitemap", "URL ber-parameter/fragmen di sitemap", withQuery);
 const unknownUrls = sitemapUrls.filter((url) => !known.has(url.slice(base.length) || "/"));
 if (unknownUrls.length) add("CRITICAL", "sitemap", "URL sitemap tidak cocok dengan rute yang ada / indexable", unknownUrls);
-const paged = sitemapUrls.filter((url) => url.includes(`/${PAGINATION_SEGMENT}/`));
-if (paged.length) add("WARNING", "sitemap", "Halaman paginasi tercantum di sitemap", paged);
+// Setiap URL indexable (termasuk paginasi) harus ada di sitemap.
+const missingFromSitemap = [...known].filter((path) => !sitemapUrls.includes(path === "/" ? base : `${base}${path}`));
+if (missingFromSitemap.length) add("ERROR", "sitemap", "URL layak indeks belum ada di sitemap", missingFromSitemap);
+const noindexInSitemap = collections.filter((c) => !c.indexable).map((c) => c.path).filter((path) => sitemapUrls.includes(`${base}${path}`));
+if (noindexInSitemap.length) add("CRITICAL", "sitemap", "URL noindex ada di sitemap", noindexInSitemap);
 const badDates = sitemapEntries.filter((e) => e.lastModified && Number.isNaN(new Date(e.lastModified).getTime())).map((e) => e.url);
 if (badDates.length) add("ERROR", "sitemap", "lastModified tidak valid", badDates);
 if (sitemapUrls.length > 45000) add("WARNING", "sitemap", `Sitemap ${sitemapUrls.length} URL: pecah dengan generateSitemaps() sebelum 50.000`);
@@ -211,7 +216,33 @@ if (articleNoMeta.length) add("ERROR", "article.meta", "Artikel tanpa ringkasan 
 
 /* --------------------------------------------------------------- LAPORAN */
 
-const order: Severity[] = ["CRITICAL", "ERROR", "WARNING", "INFO"];
+// Pemeriksaan yang tidak menghasilkan temuan apa pun dicatat sebagai PASS.
+const CHECKS: Record<string, string> = {
+  "product.id": "ID produk unik",
+  "product.slug": "Slug produk unik & valid",
+  "product.name": "Nama produk terisi",
+  "product.brand": "Brand produk valid",
+  "product.subcategory": "Subkategori cocok dengan kategori",
+  "product.image": "Gambar produk",
+  "product.documents": "Brosur & dokumen ada di /public",
+  "product.related": "Referensi produk terkait valid",
+  "meta.title": "Judul produk unik",
+  "meta.description": "Meta description produk unik & ≤ 160",
+  "collection.type": "Jenis produk terkurasi valid",
+  "collection.title": "Judul landing page unik",
+  "links.orphan": "Setiap produk tercantum di landing page kategori",
+  "sitemap": "Isi sitemap",
+  "redirect": "Redirect",
+  "article.links": "Tautan artikel -> katalog",
+  "article.slug": "Slug artikel unik",
+  "article.meta": "Ringkasan artikel terisi",
+};
+Object.entries(CHECKS).forEach(([check, label]) => {
+  if (!findings.some((f) => f.check === check && f.severity !== "INFO")) add("PASS", check, label);
+  // (NOT TESTED juga mencegah PASS - lihat kondisi di atas.)
+});
+
+const order: Severity[] = ["CRITICAL", "ERROR", "WARNING", "NOT TESTED", "INFO", "PASS"];
 const counts = Object.fromEntries(order.map((s) => [s, findings.filter((f) => f.severity === s).length]));
 
 console.log("\nAudit SEO Artha Labs");

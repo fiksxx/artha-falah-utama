@@ -149,6 +149,9 @@ export function ProductCard({
             {/* CTA tetap ada & tetap bisa diklik di atas overlay kartu */}
             <Link
               href={quoteHref(product)}
+              // URL formulir ber-parameter (canonical /contact): nofollow agar
+              // crawler tidak merayapi ribuan variasi /contact?product=...
+              rel="nofollow"
               aria-label={`Minta penawaran untuk ${product.name}`}
               className="relative z-10 inline-flex min-h-[44px] items-center text-sm font-semibold text-brand-700 underline-offset-4 transition-colors duration-200 hover:text-brand-600 hover:underline"
             >

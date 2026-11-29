@@ -271,7 +271,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-3">
-            <Button href={quoteHref(product)} size="lg">
+            <Button href={quoteHref(product)} size="lg" rel="nofollow">
               <MailIcon aria-hidden="true" width={18} height={18} />
               Minta Penawaran
             </Button>

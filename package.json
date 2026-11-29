@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "seo:audit": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/audit.mts"
+    "seo:audit": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/audit.mts",
+    "seo:crawl": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/crawl.mts"
   },
   "dependencies": {
     "@next/third-parties": "^15.1.6",
