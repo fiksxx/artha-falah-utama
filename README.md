@@ -464,7 +464,8 @@ paginasi - lihat `docs/seo/SEO-GUIDE.md`. Filter juga bisa dibawa lewat URL:
   landing page `/<kategori>[/<subkategori>]` oleh `next.config.mjs`. Folder
   `src/app/artha-labs/kategori/` hanya berisi pengalihan cadangan.
 - SEO (metadata, sitemap, landing page, validator `npm run seo:audit`):
-  lihat folder `docs/seo/`.
+  lihat folder `docs/seo/`. Phase 2: `docs/seo/ADVANCED-SEO-AUDIT.md`,
+  tooling Search Console `npm run seo:gsc` (panduan `docs/seo/GSC-API-SETUP.md`).
 - Filter **Ketersediaan** berupa dropdown satu pilihan (Semua / Tersedia /
   Pre-Order / Indent).
 
@@ -474,3 +475,5 @@ Antar filter bersifat DAN, di dalam satu filter bersifat ATAU. Pencarian
 membaca nama, model, brand, kategori, subkategori, jenis produk, aplikasi,
 `keywords`, dan deskripsi singkat; pencocokan kedua dilakukan pada teks yang
 dipadatkan (`compactText`) sehingga `Z 216 M`, `z216m`, dan `Z-216-M` setara.
+Kata kunci juga dicoba dengan sinonim Indonesia/Inggris dari
+`src/lib/search-synonyms.ts` (mis. "sentrifus" = "centrifuge").

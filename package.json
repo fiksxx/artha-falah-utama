@@ -10,7 +10,11 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "seo:audit": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/audit.mts",
-    "seo:crawl": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/crawl.mts"
+    "seo:crawl": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/crawl.mts",
+    "seo:gsc": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/gsc.mts",
+    "seo:content": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/content-audit.mts",
+    "seo:links": "node --no-warnings --import ./scripts/seo/register.mjs scripts/seo/link-graph.mts",
+    "seo:test": "node --no-warnings --import ./scripts/seo/register.mjs --test scripts/seo/gsc.test.mts"
   },
   "dependencies": {
     "@next/third-parties": "^15.1.6",

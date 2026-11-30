@@ -14,9 +14,19 @@ Dokumen ini menjelaskan cara kerja SEO di kode situs dan cara merawatnya. Lapora
 | `src/lib/collection-route.ts` | Metadata & validasi nomor halaman untuk route koleksi |
 | `src/components/sections/CollectionView.tsx` | Tampilan landing page (server component) |
 | `src/components/ui/Pagination.tsx` | Paginasi `<a href>` asli |
-| `src/app/sitemap.ts`, `src/app/robots.ts` | Sitemap & robots |
+| `src/lib/sitemap-entries.ts` | Sumber tunggal isi sitemap (dipakai `/sitemap.xml` dan sitemap segmen) |
+| `src/app/sitemap.ts`, `src/app/robots.ts` | Sitemap utama & robots |
+| `src/app/sitemaps/[file]/route.ts` | Sitemap segmen untuk pemantauan GSC: `/sitemaps/index.xml`, `halaman`, `landing`, `paginasi`, `produk-<brand>`, `artikel` |
+| `src/lib/search-synonyms.ts` | Sinonim ID↔EN pencarian katalog (hanya pencarian di browser) |
+| `src/lib/catalog-number.ts` | Penulisan lain nomor katalog (MERCK `1.00030` → `100030`) |
+| `src/lib/seo-pilot.ts` | Pilot judul produk + baseline-nya (Phase 2) |
+| `src/lib/data/product-series.ts` | Kelompok seri + tabel perbandingan seri dari spesifikasi yang ada |
 | `next.config.mjs` | Redirect permanen URL lama |
 | `scripts/seo/audit.mts` | Validator (`npm run seo:audit`) |
+| `scripts/seo/gsc.mts` + `scripts/seo/lib/*` | Tooling Search Console read-only (`npm run seo:gsc`), lihat `GSC-API-SETUP.md` |
+| `scripts/seo/content-audit.mts` | Skor konten & near-duplicate produk (`npm run seo:content`) |
+| `scripts/seo/link-graph.mts` | Model tautan internal (`npm run seo:links`) |
+| `scripts/seo/gsc.test.mts` | Uji tooling (`npm run seo:test`) |
 
 ## 2. Struktur URL
 
@@ -141,6 +151,15 @@ Butuh Node.js ≥ 22.18, tanpa dependency tambahan.
 - `scripts/seo/browser-crawl.js`: versi crawler untuk konsol browser di `https://arthalabs.id` (dipakai audit 29 Nov 2026).
 
 Keduanya otomatis mengikuti produk baru; tidak ada daftar URL yang ditulis manual.
+
+Phase 2 (laporan: `ADVANCED-SEO-AUDIT.md`):
+
+```bash
+npm run seo:test                                    # 13 uji tooling, tanpa jaringan
+npm run seo:content -- --gsc docs/seo/data/gsc-export-YYYY-MM-DD.json --out docs/seo
+npm run seo:links -- --gsc docs/seo/data/gsc-export-YYYY-MM-DD.json --out docs/seo/laporan/internal-link-model.csv
+npm run seo:gsc -- help                             # import, baseline, performance, sitemaps, inspect, inventory
+```
 
 ## 10. Checklist deploy
 

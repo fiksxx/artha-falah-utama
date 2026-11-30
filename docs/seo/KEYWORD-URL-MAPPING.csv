@@ -1,0 +1,92 @@
+keyword,cluster,intent,bahasa,sumber_bukti,gsc_tayangan_90h,gsc_posisi,volume_pencarian,url_target,tipe_url,aksi,catatan
+artha labs,Brand Artha Labs,navigasi,id,GSC 7 Sep-27 Nov 2026,2,1,TIDAK TERSEDIA,https://arthalabs.id/,beranda,KEEP,Posisi 1. Pastikan Google Business Profile & nama entitas konsisten.
+arthalabs,Brand Artha Labs,navigasi,id,GSC 7 Sep-27 Nov 2026,1,1,TIDAK TERSEDIA,https://arthalabs.id/,beranda,KEEP,Posisi 1.
+falah,Brand Artha Labs,navigasi,id,GSC 7 Sep-27 Nov 2026,1,2,TIDAK TERSEDIA,https://arthalabs.id/,beranda,MONITOR,"Kueri satu kata, bukan target."
+cv,Brand Artha Labs,navigasi,id,GSC 7 Sep-27 Nov 2026,2,10.5,TIDAK TERSEDIA,https://arthalabs.id/,beranda,MONITOR,Kueri ambigu.
+life science equipment indonesia,Brand Artha Labs,komersial,en,GSC 7 Sep-27 Nov 2026,1,15,TIDAK TERSEDIA,https://arthalabs.id/,beranda,MONITOR,Satu tayangan; pantau.
+harga,Umum,komersial,id,GSC 7 Sep-27 Nov 2026,2,1.5,TIDAK TERSEDIA,,tidak-diketahui,MONITOR,Halaman tujuan tidak tercatat di ekspor (butuh dimensi halaman+kueri via API).
+100030 مرک,MERCK nomor katalog,model-katalog,fa,GSC 7 Sep-27 Nov 2026,26,94.62,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/acetonitrile-merck-1-00030,produk,MONITOR,Pasar Iran (posisi 95) bukan target. Alias 100030 kini tampil di halaman (Phase 2).
+101512 مرک,MERCK nomor katalog,model-katalog,fa,GSC 7 Sep-27 Nov 2026,10,86.8,TIDAK TERSEDIA,,tidak-ada,OWNER DECISION,Merck 1.01512 tidak ada di katalog. Tambah produk hanya bila memang dijual.
+100573 مرک,MERCK nomor katalog,model-katalog,fa,GSC 7 Sep-27 Nov 2026,3,75.33,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/orthophosphoric-acid-merck-1-00573,produk,MONITOR,Alias 100573 kini tampil.
+silver nitrate merck,Reagen MERCK,produk,en,GSC 7 Sep-27 Nov 2026,1,11,TIDAK TERSEDIA,https://arthalabs.id/brand/merck,brand,OWNER DECISION,Silver nitrate MERCK tidak ada di katalog.
+acetonitrile merck,Reagen MERCK,produk,en,GSC 7 Sep-27 Nov 2026,1,45,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/acetonitrile-merck-1-00030,produk,EXPAND,Deskripsi 19 kata: lengkapi dari CoA/spesifikasi resmi Merck (antrean enrichment #1).
+ethyl acetate merck,Reagen MERCK,produk,en,GSC 7 Sep-27 Nov 2026,1,99,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/ethyl-acetate-merck-1-09623,produk,EXPAND,Posisi 99. Deskripsi MERCK rata-rata 17 kata.
+merck,Reagen MERCK,navigasi-brand,en,GSC 7 Sep-27 Nov 2026,1,59,TIDAK TERSEDIA,https://arthalabs.id/brand/merck,brand,MONITOR,Kueri brand pabrikan sangat kompetitif (situs resmi Merck).
+"""merck""",Reagen MERCK,navigasi-brand,en,GSC 7 Sep-27 Nov 2026,1,57,TIDAK TERSEDIA,https://arthalabs.id/brand/merck,brand,MONITOR,
+jual microwave digestion system dengan kontrol tekanan dan suhu.,Microwave digestion,komersial,id,GSC 7 Sep-27 Nov 2026,5,3.6,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/microwave-digestion-system,landing-jenis,CREATE (SELESAI),Landing jenis baru Phase 2: 12 produk Infitek & Metash.
+prinsip kerja mikroskop cahaya,Mikroskop - informasional,informasional,id,GSC 7 Sep-27 Nov 2026,3,24,TIDAK TERSEDIA,https://arthalabs.id/activity/fungsi-mikroskop-cahaya,artikel,OPTIMIZE (PILOT),"seoTitle/metaDescription pilot memakai ""prinsip kerja""."
+mikroskop cahaya,Mikroskop - informasional,informasional,id,GSC 7 Sep-27 Nov 2026,1,9,TIDAK TERSEDIA,https://arthalabs.id/activity/fungsi-mikroskop-cahaya,artikel,OPTIMIZE (PILOT),
+mikroskop cahaya dan fungsinya,Mikroskop - informasional,informasional,id,GSC 7 Sep-27 Nov 2026,1,70,TIDAK TERSEDIA,https://arthalabs.id/activity/fungsi-mikroskop-cahaya,artikel,OPTIMIZE (PILOT),
+fungsi sumber cahaya pada mikroskop,Mikroskop - informasional,informasional,id,GSC 7 Sep-27 Nov 2026,1,77,TIDAK TERSEDIA,https://arthalabs.id/activity/fungsi-mikroskop-cahaya,artikel,EXPAND,"Bagian ""sumber cahaya/kondensor"" bisa ditambah bila tim teknis menulisnya."
+cara pakai mikroskop,Mikroskop - cara pakai,informasional,id,GSC 7 Sep-27 Nov 2026,1,19,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-mikroskop-cahaya,artikel,MONITOR,
+penggunaan mikroskop cahaya,Mikroskop - cara pakai,informasional,id,GSC 7 Sep-27 Nov 2026,1,78,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-mikroskop-cahaya,artikel,MONITOR,
+p20m,Model Infitek,model-katalog,id,GSC 7 Sep-27 Nov 2026,1,174,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-polarizing-microscope-msc-p20m,produk,KEEP,
+satuan ph meter,pH meter - informasional,informasional,id,GSC 7 Sep-27 Nov 2026,1,5,TIDAK TERSEDIA,https://arthalabs.id/activity/fungsi-dan-prinsip-kerja-ph-meter,artikel,OPTIMIZE (PILOT),
+cara kerja,Umum,informasional,id,GSC 7 Sep-27 Nov 2026,1,3,TIDAK TERSEDIA,,tidak-diketahui,MONITOR,Terlalu umum.
+toppette dlab,Mikropipet DLAB,model-katalog,id,GSC 7 Sep-27 Nov 2026,2,3.5,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/dlab-toppette-mechanical-pipette-100-1000-l,produk,OPTIMIZE (PILOT),Judul pilot + tabel perbandingan seri (9 varian).
+toppette pipettor,Mikropipet DLAB,model-katalog,en,GSC 7 Sep-27 Nov 2026,2,5.5,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/dlab-toppette-mechanical-pipette-100-1000-l,produk,OPTIMIZE (PILOT),
+toppette,Mikropipet DLAB,model-katalog,en,GSC 7 Sep-27 Nov 2026,1,6,TIDAK TERSEDIA,https://arthalabs.id/brand/dlab-scientific,brand,KEEP,
+1000 ul pipette,Mikropipet,produk,en,GSC 7 Sep-27 Nov 2026,1,11,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/micropipette,landing-jenis,OPTIMIZE,Intro landing bisa menyebut rentang volume umum (data dari produk).
+1000 ul,Mikropipet,produk,en,GSC 7 Sep-27 Nov 2026,1,68,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/micropipette,landing-jenis,MONITOR,
+380p,Model Infitek,model-katalog,id,GSC 7 Sep-27 Nov 2026,2,10,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-lcd-hot-plate-with-ceramic-coating-hpt-380p,produk,KEEP,
+large hot plate,Hot plate,produk,en,GSC 7 Sep-27 Nov 2026,1,1,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-large-area-aluminum-graphite-hot-plate-hpt-series,produk,KEEP,Posisi 1.
+p20l,Model Infitek,model-katalog,id,GSC 7 Sep-27 Nov 2026,1,2,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-pocket-ph-tester-long-reach-electrode-ph-p20l,produk,MONITOR,Ambigu: PH-P20L atau KJD-P20L.
+tb1400,Model Infitek,model-katalog,id,GSC 7 Sep-27 Nov 2026,1,4,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-1400-c-high-temperature-tube-furnace-fnc-tb1400-series,produk,KEEP,
+1400 c,Model Infitek,model-katalog,id,GSC 7 Sep-27 Nov 2026,1,7,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-1400-c-high-temperature-tube-furnace-fnc-tb1400-series,produk,MONITOR,
+doi e,Oven/inkubator,model-katalog,id,GSC 7 Sep-27 Nov 2026,1,10,TIDAK TERSEDIA,https://arthalabs.id/artha-labs/infitek-dual-purpose-oven-and-incubator-doi-e-series,produk,OPTIMIZE (PILOT),
+rotary evaporator 5l,Rotary evaporator,produk,en,GSC 7 Sep-27 Nov 2026,1,10,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/rotary-evaporator,landing-jenis,OPTIMIZE,Pastikan kapasitas labu tertulis di kartu/judul produk.
+hs code berapa,Impor/regulasi,informasional,id,GSC 7 Sep-27 Nov 2026,1,2,TIDAK TERSEDIA,,tidak-ada,OWNER DECISION,Butuh sumber resmi (BTKI/INSW); jangan menulis kode HS tanpa verifikasi.
+if h,Noise,tidak-jelas,id,GSC 7 Sep-27 Nov 2026,1,10,TIDAK TERSEDIA,,tidak-diketahui,MONITOR,"Kueri tidak jelas, 1 tayangan."
+1wc,Noise,tidak-jelas,id,GSC 7 Sep-27 Nov 2026,1,7,TIDAK TERSEDIA,,tidak-diketahui,MONITOR,"Kueri tidak jelas, 1 tayangan."
+hdoan oven,Noise,tidak-jelas,id,GSC 7 Sep-27 Nov 2026,1,66,TIDAK TERSEDIA,,tidak-diketahui,MONITOR,"Kueri tidak jelas, 1 tayangan."
+harganya berpaan,Noise,tidak-jelas,id,GSC 7 Sep-27 Nov 2026,1,2,TIDAK TERSEDIA,,tidak-diketahui,MONITOR,"Kueri tidak jelas, 1 tayangan."
+jual alat laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium,landing-kategori,OPTIMIZE,"Didominasi marketplace (Indotrading). Kuatkan intro, tautan jenis populer, bukti kepercayaan."
+supplier alat laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/,beranda,OPTIMIZE,H1 beranda sudah memakai istilah ini.
+jual reagen laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/reagen,landing-kategori,EXPAND,Kategori reagen 110 produk; deskripsi MERCK tipis.
+jual reagen merck,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/brand/merck,brand,EXPAND,"Pesaing menulis nomor katalog tanpa titik (mis. ""MERCK 106076"")."
+jual alat kesehatan,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-kesehatan,landing-kategori,KEEP,
+jual autoclave,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/autoclave,landing-jenis,KEEP,"Ejaan ""autoklaf/autoclaf"" kini ditangani pencarian katalog."
+harga autoclave,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/autoclave,landing-jenis,MONITOR,Pesaing (Tokopedia) menampilkan harga; Artha Labs harga via penawaran.
+jual mikropipet,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/micropipette,landing-jenis,KEEP,
+harga mikropipet dlab,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/brand/dlab-scientific,brand,MONITOR,Monotaro/Tokopedia menampilkan harga publik.
+jual centrifuge,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/sentrifugasi,landing-subkategori,KEEP,
+sentrifus laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/sentrifugasi,landing-subkategori,KEEP,Sinonim pencarian ditambahkan.
+refrigerated centrifuge,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/refrigerated-centrifuge,landing-jenis,KEEP,
+jual inkubator laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/inkubator,landing-subkategori,KEEP,
+jual oven laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/oven-laboratorium,landing-jenis,KEEP,
+jual spektrofotometer uv vis,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/spektrofotometer-uv-vis,landing-jenis,KEEP,
+jual ph meter,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/ph-meter,landing-jenis,KEEP,
+jual hotplate magnetic stirrer,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/hotplate-magnetic-stirrer,landing-jenis,KEEP,
+jual biosafety cabinet,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/biosafety-laminar-flow,landing-subkategori,KEEP,
+jual laminar air flow,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/biosafety-laminar-flow,landing-subkategori,MONITOR,Satu landing untuk BSC/LAF/fume hood; pecah hanya bila data GSC menunjukkan kueri terpisah.
+jual timbangan analitik,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/alat-timbang,landing-subkategori,MONITOR,Hanya 30 produk timbangan.
+jual mikroskop laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/mikroskopi,landing-subkategori,KEEP,
+jual water bath,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/water-bath,landing-subkategori,KEEP,
+jual rotary evaporator,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/rotary-evaporator,landing-jenis,KEEP,
+jual thermal cycler pcr,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/thermal-cycler-pcr,landing-jenis,KEEP,
+jual muffle furnace,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/muffle-furnace,landing-jenis,KEEP,
+jual kulkas laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/pendinginan-penyimpanan,landing-subkategori,MONITOR,"Hanya 16 produk; ULT freezer tidak ada di katalog (gap produk, bukan konten)."
+jual sistem pemurnian air laboratorium,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/pemurnian-air,landing-subkategori,KEEP,32 Water Purification System.
+jual kjeldahl analyzer,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/instrumen-analitik,landing-subkategori,CREATE (KANDIDAT),15 Kjeldahl Analyzer + 6 Kjeldahl Digester tanpa landing jenis; buat bila data GSC menunjukkan permintaan.
+jual dissolution tester,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/alat-laboratorium/pengujian-farmasi,landing-subkategori,CREATE (KANDIDAT),16 produk.
+distributor biobase indonesia,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/brand/biobase,brand,OWNER DECISION,"JANGAN klaim ""distributor resmi"" tanpa bukti tertulis dari BIOBASE."
+distributor infitek indonesia,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/brand/infitek,brand,OWNER DECISION,Sama: klaim harus terverifikasi.
+hermle centrifuge indonesia,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/brand/hermle,brand,KEEP,DKSH tercantum sebagai penyalur Hermle; jangan menyiratkan status resmi.
+eppendorf indonesia,Komersial inti,komersial,id,SERP 30 Nov 2026 + taksonomi katalog,,,TIDAK TERSEDIA,https://arthalabs.id/brand/eppendorf,brand,MONITOR,"Situs Eppendorf mencantumkan distributor lokal resmi (PT ITS Science Indonesia, dll.)."
+fungsi autoklaf,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/jenis-autoklaf-dan-fungsinya,artikel,KEEP,
+cara menggunakan autoklaf,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-autoklaf,artikel,KEEP,
+jenis centrifuge,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/jenis-jenis-centrifuge-dan-fungsinya,artikel,KEEP,
+cara menggunakan centrifuge,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-centrifuge,artikel,KEEP,
+cara menggunakan mikropipet,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-micropipette-dengan-benar,artikel,OPTIMIZE,
+cara kalibrasi mikropipet,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/merawat-micropipette,artikel,EXPAND,
+cara menggunakan ph meter,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-ph-meter,artikel,KEEP,
+cara kalibrasi ph meter,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-ph-meter,artikel,MONITOR,
+fungsi spektrofotometer uv vis,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/fungsi-spektrofotometer-uv-vis,artikel,KEEP,
+cara menggunakan timbangan analitik,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/cara-menggunakan-timbangan-analitik,artikel,KEEP,
+perbedaan aquades dan aquabidest,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/air-untuk-laboratorium,artikel,KEEP,
+grade reagen pro analisa,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/tips-memilih-reagen-laboratorium-berdasarkan-grade,artikel,KEEP,
+akreditasi iso 17025 peralatan,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,https://arthalabs.id/activity/menyiapkan-peralatan-untuk-akreditasi-iso-iec-17025,artikel,KEEP,
+perbedaan oven dan inkubator,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,,belum-ada,CREATE (KANDIDAT),Topik baru hanya bila ditulis tim teknis dengan data nyata.
+cara memilih autoklaf,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,,belum-ada,CREATE (KANDIDAT),Topik baru hanya bila ditulis tim teknis dengan data nyata.
+perbedaan biosafety cabinet dan laminar air flow,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,,belum-ada,CREATE (KANDIDAT),Topik baru hanya bila ditulis tim teknis dengan data nyata.
+cara memilih spektrofotometer,Panduan,informasional,id,Taksonomi artikel + celah topik (tanpa data volume),,,TIDAK TERSEDIA,,belum-ada,CREATE (KANDIDAT),Topik baru hanya bila ditulis tim teknis dengan data nyata.

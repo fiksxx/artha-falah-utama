@@ -10,8 +10,8 @@
  * Tiga aturan yang dipegang file ini:
  *
  * 1. AMAN SAAT GA TIDAK AKTIF. Bila `NEXT_PUBLIC_GA_MEASUREMENT_ID` kosong,
- *    `window.gtag` tidak pernah ada dan seluruh pemanggilan di bawah berhenti
- *    diam-diam. Tidak ada error di console, tidak ada permintaan jaringan.
+ *    seluruh pemanggilan di bawah berhenti diam-diam. Tidak ada error di
+ *    console, tidak ada permintaan jaringan.
  *
  * 2. DAFTAR PERISTIWA TERTUTUP. Nama dan parameter peristiwa didefinisikan
  *    sebagai union di bawah, sehingga salah ketik nama peristiwa menggagalkan
@@ -80,6 +80,30 @@ declare global {
   }
 }
 
+/** GA aktif bila ID diisi saat build (nilai NEXT_PUBLIC_* ditanam ke bundle). */
+const GA_ENABLED = Boolean(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID);
+
+/**
+ * Antrean singkat untuk peristiwa yang terjadi SEBELUM gtag siap.
+ *
+ * gtag dipasang `@next/third-parties` setelah halaman interaktif, sedangkan
+ * efek React (mis. `view_item` di ProductViewTracker) berjalan saat hidrasi -
+ * lebih dulu. Uji live 30 Nov 2026: `view_item` tidak pernah masuk dataLayer
+ * karena alasan ini. Peristiwa ditahan maks. 10 detik lalu dikirim begitu gtag
+ * ada (saat itu perintah `config` GA sudah lebih dulu terpasang).
+ */
+const MAX_PENDING = 20;
+const RETRY_MS = 250;
+const MAX_RETRIES = 40;
+const pending: Array<[string, unknown]> = [];
+let retryTimer: number | undefined;
+
+function flushPending(): boolean {
+  if (typeof window.gtag !== "function") return false;
+  for (const [name, params] of pending.splice(0)) window.gtag("event", name, params as Record<string, unknown>);
+  return true;
+}
+
 /**
  * Kirim satu peristiwa ke Google Analytics.
  * Tidak melakukan apa-apa di server maupun saat GA tidak dipasang.
@@ -88,6 +112,23 @@ export function trackEvent<K extends keyof AnalyticsEventMap>(
   name: K,
   params: AnalyticsEventMap[K],
 ): void {
-  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
-  window.gtag("event", name, params);
+  if (typeof window === "undefined" || !GA_ENABLED) return;
+  if (typeof window.gtag === "function") {
+    flushPending(); // peristiwa yang tertahan dikirim lebih dulu agar urutannya tetap
+    window.gtag("event", name, params);
+    return;
+  }
+  if (pending.length >= MAX_PENDING) return;
+  pending.push([name, params]);
+  if (retryTimer !== undefined) return;
+
+  let attempts = 0;
+  retryTimer = window.setInterval(() => {
+    attempts += 1;
+    if (flushPending() || attempts >= MAX_RETRIES) {
+      window.clearInterval(retryTimer);
+      retryTimer = undefined;
+      pending.length = 0;
+    }
+  }, RETRY_MS);
 }

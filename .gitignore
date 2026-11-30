@@ -43,3 +43,11 @@ yarn-error.log*
 /seo-crawl.csv
 /seo-crawl.json
 /seo-report.json
+# Tooling Search Console (npm run seo:gsc): cache API, checkpoint inspeksi,
+# inventaris kerja. Kredensial service account JANGAN disimpan di folder ini.
+/.seo-cache/
+/seo-inventory.csv
+/seo-inventory.json
+/seo-inventory.md
+*service-account*.json
+*gsc-credentials*.json

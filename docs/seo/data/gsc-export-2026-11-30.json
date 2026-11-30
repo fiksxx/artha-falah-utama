@@ -1,0 +1,3812 @@
+{
+  "importedAt": "2026-11-29T18:02:21.514Z",
+  "siteUrl": "sc-domain:arthalabs.id",
+  "performance": {
+    "file": "9d97dde2-arthalabs.id-Performance-on-Search-2026-11-30.xlsx",
+    "filters": {
+      "Jenis penelusuran": "Web (berbasis teks)",
+      "Tanggal": "3 bulan terakhir"
+    },
+    "repairedPositionCells": 65,
+    "daily": [
+      {
+        "date": "2026-09-07",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-08",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-09",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-10",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-11",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-12",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-13",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-14",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-15",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-09-16",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-17",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 2
+      },
+      {
+        "date": "2026-09-18",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-19",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-20",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-21",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-22",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-23",
+        "clicks": 2,
+        "impressions": 2,
+        "ctr": 1,
+        "position": 1.5
+      },
+      {
+        "date": "2026-09-24",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-09-25",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-09-26",
+        "clicks": 2,
+        "impressions": 4,
+        "ctr": 0.5,
+        "position": 2
+      },
+      {
+        "date": "2026-09-27",
+        "clicks": 5,
+        "impressions": 13,
+        "ctr": 0.3846,
+        "position": 11.2
+      },
+      {
+        "date": "2026-09-28",
+        "clicks": 4,
+        "impressions": 14,
+        "ctr": 0.2857,
+        "position": 5.8
+      },
+      {
+        "date": "2026-09-29",
+        "clicks": 2,
+        "impressions": 13,
+        "ctr": 0.1538,
+        "position": 5.3
+      },
+      {
+        "date": "2026-09-30",
+        "clicks": 1,
+        "impressions": 32,
+        "ctr": 0.0312,
+        "position": 4.5
+      },
+      {
+        "date": "2026-10-01",
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-10-02",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 6.9
+      },
+      {
+        "date": "2026-10-03",
+        "clicks": 2,
+        "impressions": 20,
+        "ctr": 0.1,
+        "position": 8.2
+      },
+      {
+        "date": "2026-10-04",
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 4.7
+      },
+      {
+        "date": "2026-10-05",
+        "clicks": 2,
+        "impressions": 32,
+        "ctr": 0.0625,
+        "position": 5.7
+      },
+      {
+        "date": "2026-10-06",
+        "clicks": 1,
+        "impressions": 43,
+        "ctr": 0.0233,
+        "position": 5.6
+      },
+      {
+        "date": "2026-10-07",
+        "clicks": 2,
+        "impressions": 36,
+        "ctr": 0.0556,
+        "position": 5.7
+      },
+      {
+        "date": "2026-10-08",
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 10.6
+      },
+      {
+        "date": "2026-10-09",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "date": "2026-10-10",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 10.8
+      },
+      {
+        "date": "2026-10-11",
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 0.0435,
+        "position": 13
+      },
+      {
+        "date": "2026-10-12",
+        "clicks": 2,
+        "impressions": 51,
+        "ctr": 0.0392,
+        "position": 8.7
+      },
+      {
+        "date": "2026-10-13",
+        "clicks": 1,
+        "impressions": 42,
+        "ctr": 0.0238,
+        "position": 16.4
+      },
+      {
+        "date": "2026-10-14",
+        "clicks": 1,
+        "impressions": 53,
+        "ctr": 0.0189,
+        "position": 12.3
+      },
+      {
+        "date": "2026-10-15",
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": 0,
+        "position": 15.9
+      },
+      {
+        "date": "2026-10-16",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "date": "2026-10-17",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 97.5
+      },
+      {
+        "date": "2026-10-18",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 70.8
+      },
+      {
+        "date": "2026-10-19",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 51.5
+      },
+      {
+        "date": "2026-10-20",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 95.8
+      },
+      {
+        "date": "2026-10-21",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 65.7
+      },
+      {
+        "date": "2026-10-22",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 56.2
+      },
+      {
+        "date": "2026-10-23",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 42.8
+      },
+      {
+        "date": "2026-10-24",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 98.5
+      },
+      {
+        "date": "2026-10-25",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-10-26",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 99
+      },
+      {
+        "date": "2026-10-27",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-10-28",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-10-29",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "date": "2026-10-30",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-10-31",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-01",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 1
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 3
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333,
+        "position": 4.7
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 51
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 2.4
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.1667,
+        "position": 3.3
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "position": null
+      }
+    ],
+    "queries": [
+      {
+        "query": "artha labs",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1
+      },
+      {
+        "query": "harga",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1.5
+      },
+      {
+        "query": "arthalabs",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "query": "100030 مرک",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 94.62
+      },
+      {
+        "query": "101512 مرک",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 86.8
+      },
+      {
+        "query": "jual microwave digestion system dengan kontrol tekanan dan suhu.",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.6
+      },
+      {
+        "query": "prinsip kerja mikroskop cahaya",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "query": "100573 مرک",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 75.33
+      },
+      {
+        "query": "toppette dlab",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "query": "toppette pipettor",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "query": "380p",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "cv",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "query": "large hot plate",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "query": "falah",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "harganya berpaan",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "hs code berapa",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "p20l",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "cara kerja",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "tb1400",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "query": "satuan ph meter",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "query": "toppette",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "query": "1400 c",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "query": "1wc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "query": "mikroskop cahaya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "doi e",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "if h",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "rotary evaporator 5l",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "1000 ul pipette",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "query": "silver nitrate merck",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "query": "life science equipment indonesia",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "query": "cara pakai mikroskop",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "query": "acetonitrile merck",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45
+      },
+      {
+        "query": "\"merck\"",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 57
+      },
+      {
+        "query": "merck",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "query": "hdoan oven",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 66
+      },
+      {
+        "query": "1000 ul",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 68
+      },
+      {
+        "query": "mikroskop cahaya dan fungsinya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 70
+      },
+      {
+        "query": "fungsi sumber cahaya pada mikroskop",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "query": "penggunaan mikroskop cahaya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 78
+      },
+      {
+        "query": "ethyl acetate merck",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 99
+      },
+      {
+        "query": "p20m",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 174
+      }
+    ],
+    "pages": [
+      {
+        "page": "https://www.arthalabs.id/",
+        "clicks": 7,
+        "impressions": 36,
+        "ctr": 0.1944,
+        "position": 5.47
+      },
+      {
+        "page": "https://arthalabs.id/",
+        "clicks": 5,
+        "impressions": 43,
+        "ctr": 0.1163,
+        "position": 4.49
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs",
+        "clicks": 4,
+        "impressions": 26,
+        "ctr": 0.1538,
+        "position": 13.46
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-large-area-aluminum-graphite-hot-plate-hpt-series",
+        "clicks": 2,
+        "impressions": 12,
+        "ctr": 0.1667,
+        "position": 3.75
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-temperature-thermogravimetric-analyzer-tga-1550",
+        "clicks": 2,
+        "impressions": 2,
+        "ctr": 1,
+        "position": 19.5
+      },
+      {
+        "page": "https://arthalabs.id/activity/fungsi-mikroskop-cahaya",
+        "clicks": 1,
+        "impressions": 26,
+        "ctr": 0.0385,
+        "position": 16.58
+      },
+      {
+        "page": "https://arthalabs.id/contact",
+        "clicks": 1,
+        "impressions": 11,
+        "ctr": 0.0909,
+        "position": 3.55
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-electronic-control-heating-mantle-hma-series",
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111,
+        "position": 3.56
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-precision-touchscreen-vacuum-drying-oven-dov-p-series",
+        "clicks": 1,
+        "impressions": 8,
+        "ctr": 0.125,
+        "position": 2.62
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-waterproof-portable-digital-refractometer-rft-pd-f-series",
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.1667,
+        "position": 4.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1200-c-high-temperature-tube-furnace-fnc-tb1200-series",
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.1667,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-blood-gel-card-centrifuge-cfg-4y-series",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333,
+        "position": 7.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-inverter-medicine-stability-testing-chamber-icb-ms-hl-series",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 0.3333,
+        "position": 7.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-fully-automatic-biochemistry-analyzer-ba-a-160",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 2.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-polarimeter-pol-series",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/dlab-toppette-mechanical-pipette-0-1-2-5-l",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 28
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-extended-range-digital-viscometer-vsc-e-series",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-veterinary-3-part-hematology-analyzer-hema-v6190",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/acetonitrile-merck-1-00030",
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 77.41
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/dlab-toppette-mechanical-pipette-100-1000-l",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "page": "https://arthalabs.id/activity/fungsi-dan-prinsip-kerja-ph-meter",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 5.39
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-purpose-oven-and-incubator-doi-e-series",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 6.67
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-micropipette-dengan-benar",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.55
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/silver-nitrate-merck-1-01510",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 79.91
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-0001g-analytical-balance-ba-e-series",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 4.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-exponential-probe-ultrasonic-cell-disruptor-uscg-f-series",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1200-c-box-muffle-furnace-fnc-bx1200-series",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 3.38
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-atmosphere-muffle-furnace-fnc-as1200-series",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 4.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-microwave-digestion-system-mds-610-t-series",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 4.62
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/spektroskopi",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dry-type-plasma-thawer-ptm-1dy",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.38
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-centrifuge",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.38
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/uji-kualitas-air",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.62
+      },
+      {
+        "page": "https://arthalabs.id/activity/hasil-pengukuran-tidak-stabil-atau-berbeda-jauh",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.43
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-capacity-0-01g-precision-balance-bp-c-series",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.57
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-power-adjustable-ultrasonic-cleaner-usc-dp-series",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.43
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-illumination-chamber-icb-l-b-series",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 8.43
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-8-vessel-microwave-digestion-system-mds-100-r8",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 3.83
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-filter-based-absorbance-microplate-reader-mpr-100-series",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 3.83
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-heating-bacteriological-incubator-icb-e-series",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 5.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-2d-3d-probe-ultrasonic-homogenizer-uscg-series",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-industrial-ultrasonic-cleaner-usc2840-i-series",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automated-nitrogen-evaporator-80-position-nec90-r80w",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.83
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-heating-incubator-icb-f-series",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.83
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-portable-residual-total-chlorine-meter-rctc-y1030",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 1.2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-mini-dry-bath-block-heater-dbi-1-series",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-20-hole-kjeldahl-digester-kjd-p20l",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 4.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-compact-benchtop-shaking-incubator-icb-sy-series",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-flocculation-tester-jar-tester-ft-m-series",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5.6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-mini-ultrasonic-cleaner-for-glasses-usc-1500e",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5.6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-professional-polarizing-microscope-msc-p41m",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-temperature-industrial-oven-dof-a-series",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-circulating-water-bath-plasma-thawer-ptm-1wc",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-purpose-oven-and-incubator-doi-50z",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-benchtop-centrifuge-cfg-16d",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 8.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1700-c-high-temperature-muffle-furnace-fnc-bx1700-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 1.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-centrifuge-cfg-21sy",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-4-sides-shelf-heating-vacuum-oven-dov-s-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 3.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-digital-magnetic-stirring-heating-mantle-hmsd-series-single-multi",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-multifunctional-ultrasonic-cleaner-usc-m-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1400-c-high-temperature-atmosphere-furnace-fnc-as1400-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-nir-spectrophotometer-ingaas-detector-sp-lif450",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 4.75
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-01g-precision-balance-bp-2c-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-economic-1200-c-muffle-furnace-fnc-bx1200e-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.75
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-fully-automatic-high-throughput-cell-counter-facc-venus",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-plant-climate-chamber-icb-cc-y-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.75
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/ammonium-chloride-merck-1-01145",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-manifolds-vacuum-filtration-mfa-series",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9.75
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/orthophosphoric-acid-merck-1-00573",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 57.75
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-multi-row-magnetic-stirring-heating-mantle-hmsd-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-multiplex-real-time-pcr-system-pcr-q96-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-multi-capacity-rotary-evaporator-rev-ax-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-graphite-furnace-system-grd-3202",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-ultra-compact-micro-dry-bath-dbi-mini100-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-3-branch-glass-funnel-vacuum-filtration-manifold-mfa-3g-mfa-3ptfe",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.33
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1700-c-high-temperature-tube-furnace-fnc-tb1700-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-standard-portable-digital-refractometer-rft-pd-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.67
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-conductivity-meter",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-compact-ultra-pure-water-purifier-lwp-s3-10vf",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-economic-ceramic-fiber-muffle-furnace-fnc-bx1200-es-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-ultra-quiet-microcentrifuge-cfg-mini7e",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-fully-automatic-fat-analyzer-fta206",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.33
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-portable-real-time-pcr-system-pcr-q16-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.33
+      },
+      {
+        "page": "https://arthalabs.id/activity/memilih-sentrifus-rcf-jenis-rotor-dan-kapasitas",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-digital-video-microscope-msc-v208",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.33
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-fully-automated-rotary-microtome-rmt-fa398",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-swing-type-plasma-thawing-box-ptm-1sk",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-laser-embedding-cassette-printer-cap-c1",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/reagen/reagen-analitik",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/methyl-orange-merck-1-01322",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-refrigerated-centrifuge-cfgr-16by",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-lcd-hot-plate-with-ceramic-coating-hpt-380p",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.33
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-classic-horizontal-laminar-flow-cabinet-lcb-hf-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-kjeldahl-nitrogen-analyzer-kja-p2800",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-digital-ultrasonic-sonicator-uscg-n-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.33
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-portable-platelet-incubator-poi-3",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-single-sided-clarification-tester-clrt-1",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-horizontal-natural-convection-drying-oven-don-h-series",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 24.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-polarizing-microscope-msc-p20m",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 62
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-snowflake-ice-maker-20-30kg-24h-im-fk-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-slide-dryer-with-wax-sealing-table-tsw-1",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-visible-dry-block-nitrogen-evaporator-nec160-1c",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/activity/di-luar-lembar-spesifikasi",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-portable-multi-parameter-water-quality-meter-bep-m900p",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-semiconductor-dry-bath-with-heating-lid-dbi-100vi",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-compact-anti-corrosion-diaphragm-vacuum-pump-vacp-d31",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-economical-pocket-tds-tester-low-range-tds-p10l",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-precision-desktop-glass-fermenter-bioreactor-gf-j-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-veterinary-semi-auto-biochemistry-analyzer-ba-sa-100vet",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-compact-ultra-pure-water-purifier-lwp-s2-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-handheld-ultrasonic-processor-uscg-p150n",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-led-hot-plate-550-c-hpt-550",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-fully-automatic-biochemistry-analyzer-ba-a-120",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-benchtop-freeze-dryer-lyo60b-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-economical-potential-titrator-titr-a20",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-heating-cooling-dry-bath-dbi-r110iii",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-heavy-duty-water-oscillation-plasma-thawer-ptm-2p-ws",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-industrial-grade-spray-laser-particle-size-analyzer-psa-si319a",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-zeta-potential-nano-particle-size-analyzer-psa-ls901",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-6-vessel-in-line-electric-lift-dissolution-tester-dist-6",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-compact-class-ii-type-a2-biosafety-cabinet-bsc-iia2-700",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-horizontal-natural-convection-drying-oven-don-18-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-hydrostatic-precision-balance-hb-k-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-vortex-nitrogen-evaporator-with-endpoint-sensor-nec60-r12e",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-comprehensive-multimode-microplate-reader-mpr-a500",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-emergency-shower-eye-wash-room-enclosure-eews-211",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-purpose-diaphragm-vacuum-pressure-pump-vacp-d-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-purpose-oven-and-incubator-doi-z-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-temperature-dry-bath-incubator-dbi-160-130-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-trinocular-stereo-zoom-microscope-with-track-stand-msc-st7045t",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-refrigerated-centrifuge-cfgr-b21b",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-digital-vacuum-controller-vacc-y1",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-orally-disintegrating-tablet-disintegration-tester-ditt-k1",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-infrared-fast-heating-drying-oven-don-if-h-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-multi-row-digital-heating-mantle-hmd-series",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-pilot-scale-rotary-evaporator-5l-rev-1005ii",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/alat-pemanas",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 53
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/ethyl-acetate-merck-1-09623",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 53.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-4-function-medicine-stability-testing-chamber-icb-ms-hll-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-5-gear-fixed-temperature-dry-bath-dbi-60",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-handheld-cooking-oil-quality-tester-coa-h200",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-rotary-seed-counter-bsct-1",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-oil-free-silent-laboratory-air-compressor-ac-j-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-single-beam-visible-spectrophotometer-sp-lv723s",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-standard-halogen-moisture-analyzer-mca-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-touchscreen-program-kjeldahl-digester-kjd-s-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-001g-precision-analytical-balance-ba-n-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-anti-corrosion-diaphragm-vacuum-pressure-pump-vacp-d51",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-bullet-ice-maker-50-80kg-24h-im-bt-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-single-channel-semi-auto-coagulation-analyzer-bca-sa-1-6s",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/alat-timbang",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-12-channel-adjustable-volume-micropipette-pipe-t12",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-fully-automatic-enclosed-vacuum-tissue-processor-tsp-cv1",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-large-platelet-oscillating-incubator-200-260-bags-poi-80",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-low-speed-benchtop-centrifuge-cfg-5bl",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-standard-block-heater-dbi-120",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1400-c-high-temperature-tube-furnace-fnc-tb1400-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-2-plate-microplate-thermo-shaker-incubator-dbi-pr80-2",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-co2-incubator-icb-co2-series-air-water-jacketed",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-gradient-thermal-cycler-pcr-machine-pcr-96s",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-refrigerated-centrifuge-cfgr-b18b",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-modular-dry-bath-heater-cooler-dbi-100-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-digital-portable-steam-sterilizer-stp-e-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-electric-lift-rotary-evaporator-rev-3000ac",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-capacity-recirculating-chiller-recl-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-mini-centrifuge-cfg-mini15d",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-large-capacity-portable-steam-sterilizer-stp-39lm",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-low-speed-benchtop-centrifuge-cfg-6bc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-magnetic-stirrer-mgs-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-variable-speed-double-drum-tablet-friability-tester-frat-1",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/peralatan-keselamatan-kerja",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-40-vessel-high-capacity-microwave-digestion-system-mds-800-t40",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automated-tissue-slide-stainer-tsst-36",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-cost-effective-3-part-hematology-analyzer-hema-d6031",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-digital-rotational-viscometer-vsc-n-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-floor-freeze-dryer-lyo60v-1-lyo80v-1-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-large-capacity-paraffin-dispenser-prdp-bmr",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-microplate-vial-nitrogen-evaporator-nec100-r24m",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-stackable-3-layer-co2-shaking-incubator-icb-co2-2s202",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-touchscreen-bod-incubator-icb-bp-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-1g-compact-precision-balance-bp-b-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-advanced-vacuum-centrifugal-concentrator-vcc-ar1",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-semi-auto-fat-analyzer-fta406",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-001g-precision-analytical-balance-ba-w-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-glassware-washer-and-dryer-lwd-200",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-handheld-chlorophyll-leaf-temperature-meter-bchl-b",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-clarity-pmma-anaerobic-jar-anj-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-benchtop-centrifuge-cfg-16-5b",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-magnetic-stirring-heating-mantle-hmsa-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-manual-tablet-hardness-tester-thdt-1",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-microprocessor-dry-bath-incubator-dbi-100-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-rotary-shaking-water-bath-wb-s300a",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-rotary-vane-mechanical-vacuum-pump-vacp-t-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-single-vessel-dissolution-tester-dist-1e",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/alat-pendingin-pengering-beku",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1700-c-high-temperature-atmosphere-furnace-fnc-as1700-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-lift-rotary-evaporator-rev100-p",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-snowflake-ice-maker-100-150kg-24h-im-fk-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-constant-temperature-humidity-chamber-icb-h-yh-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-double-beam-uv-vis-spectrophotometer-sp-luv7600",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-handheld-ultrasonic-cell-disruptor-uscg-p-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-heavy-duty-glassware-washer-and-dryer-lwd-320",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-palm-size-vehicle-12v-dry-bath-dbi-100v-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-stainless-steel-anaerobic-jar-anj-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-convection-oven-dof-hz-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-automatic-fat-analyzer-fta606",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-thermostat-water-bath-5l-gabled-lid-wb-1r1h-5r",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 16
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-programmable-recirculating-chiller-rchl-l-series",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-medical-single-person-horizontal-laminar-flow-cabinet-lcb-h800j",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-speed-compact-orbital-shaker-shk-o0204",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 50
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-accuracy-flat-surface-pocket-ph-tester-ph-p30f",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 52
+      }
+    ],
+    "countries": [
+      {
+        "country": "Indonesia",
+        "clicks": 31,
+        "impressions": 474,
+        "ctr": 0.0654,
+        "position": 6.62
+      },
+      {
+        "country": "Singapura",
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
+        "position": 8.2
+      },
+      {
+        "country": "Hong Kong",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 5.5
+      },
+      {
+        "country": "Iran",
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 91.13
+      },
+      {
+        "country": "Amerika Serikat",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 12.11
+      },
+      {
+        "country": "China",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 6.7
+      },
+      {
+        "country": "India",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "country": "Thailand",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "country": "Uni Emirat Arab",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.67
+      },
+      {
+        "country": "Portugal",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "country": "Malaysia",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "country": "Filipina",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "country": "Arab Saudi",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "country": "Sri Lanka",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "country": "Armenia",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "country": "Peru",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "country": "Yunani",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "country": "Kazakhstan",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "country": "Uzbekistan",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "country": "Italia",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "country": "Rusia",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 49.5
+      },
+      {
+        "country": "Azerbaijan",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "country": "Bangladesh",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "country": "Aljazair",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "country": "Serbia",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "country": "Jepang",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "country": "Vietnam",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "country": "Ekuador",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "country": "Kroasia",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "country": "Prancis",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "country": "Oman",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "country": "Pakistan",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "country": "Zimbabwe",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "country": "Yordania",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "country": "Rumania",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "country": "Hungaria",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "country": "Cili",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13
+      },
+      {
+        "country": "Belarus",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 50
+      },
+      {
+        "country": "Brasil",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 51
+      },
+      {
+        "country": "Meksiko",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      }
+    ],
+    "devices": [
+      {
+        "device": "Desktop",
+        "clicks": 28,
+        "impressions": 368,
+        "ctr": 0.0761,
+        "position": 12.46
+      },
+      {
+        "device": "Mobile",
+        "clicks": 5,
+        "impressions": 235,
+        "ctr": 0.0213,
+        "position": 13.87
+      },
+      {
+        "device": "Tablet",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.33
+      }
+    ],
+    "searchAppearance": [
+      {
+        "appearance": "Cuplikan produk",
+        "clicks": 10,
+        "impressions": 363,
+        "ctr": 0.0275,
+        "position": 7.44
+      }
+    ]
+  },
+  "coverage": {
+    "file": "30b0c317-arthalabs.id-Coverage-2026-11-30.xlsx",
+    "metadata": {
+      "Peta Situs": "Semua halaman yang diketahui"
+    },
+    "latest": {
+      "date": "2026-11-23",
+      "notIndexed": 755,
+      "indexed": 238,
+      "impressions": 1
+    },
+    "daily": [
+      {
+        "date": "2026-09-07",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-08",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-09",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-10",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-11",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-12",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-13",
+        "notIndexed": null,
+        "indexed": null,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-14",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-15",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 1
+      },
+      {
+        "date": "2026-09-16",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-17",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 2
+      },
+      {
+        "date": "2026-09-18",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-19",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-20",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-21",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-22",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-23",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 2
+      },
+      {
+        "date": "2026-09-24",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 2
+      },
+      {
+        "date": "2026-09-25",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-26",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 4
+      },
+      {
+        "date": "2026-09-27",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 13
+      },
+      {
+        "date": "2026-09-28",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 14
+      },
+      {
+        "date": "2026-09-29",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 13
+      },
+      {
+        "date": "2026-09-30",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 32
+      },
+      {
+        "date": "2026-10-01",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 30
+      },
+      {
+        "date": "2026-10-02",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 22
+      },
+      {
+        "date": "2026-10-03",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 20
+      },
+      {
+        "date": "2026-10-04",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 16
+      },
+      {
+        "date": "2026-10-05",
+        "notIndexed": 629,
+        "indexed": 324,
+        "impressions": 32
+      },
+      {
+        "date": "2026-10-06",
+        "notIndexed": 629,
+        "indexed": 324,
+        "impressions": 43
+      },
+      {
+        "date": "2026-10-07",
+        "notIndexed": 629,
+        "indexed": 324,
+        "impressions": 36
+      },
+      {
+        "date": "2026-10-08",
+        "notIndexed": 629,
+        "indexed": 324,
+        "impressions": 37
+      },
+      {
+        "date": "2026-10-09",
+        "notIndexed": 629,
+        "indexed": 324,
+        "impressions": 12
+      },
+      {
+        "date": "2026-10-10",
+        "notIndexed": 611,
+        "indexed": 382,
+        "impressions": 12
+      },
+      {
+        "date": "2026-10-11",
+        "notIndexed": 611,
+        "indexed": 382,
+        "impressions": 23
+      },
+      {
+        "date": "2026-10-12",
+        "notIndexed": 611,
+        "indexed": 382,
+        "impressions": 51
+      },
+      {
+        "date": "2026-10-13",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 42
+      },
+      {
+        "date": "2026-10-14",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 53
+      },
+      {
+        "date": "2026-10-15",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 31
+      },
+      {
+        "date": "2026-10-16",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 5
+      },
+      {
+        "date": "2026-10-17",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 4
+      },
+      {
+        "date": "2026-10-18",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 4
+      },
+      {
+        "date": "2026-10-19",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 2
+      },
+      {
+        "date": "2026-10-20",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 5
+      },
+      {
+        "date": "2026-10-21",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 3
+      },
+      {
+        "date": "2026-10-22",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 5
+      },
+      {
+        "date": "2026-10-23",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 8
+      },
+      {
+        "date": "2026-10-24",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 2
+      },
+      {
+        "date": "2026-10-25",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-10-26",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 1
+      },
+      {
+        "date": "2026-10-27",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-10-28",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-10-29",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 1
+      },
+      {
+        "date": "2026-10-30",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 1
+      },
+      {
+        "date": "2026-10-31",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-01",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-02",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-03",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 4
+      },
+      {
+        "date": "2026-11-04",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 2
+      },
+      {
+        "date": "2026-11-05",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 3
+      },
+      {
+        "date": "2026-11-06",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-07",
+        "notIndexed": 734,
+        "indexed": 259,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-08",
+        "notIndexed": 734,
+        "indexed": 259,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-09",
+        "notIndexed": 734,
+        "indexed": 259,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-10",
+        "notIndexed": 746,
+        "indexed": 247,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-11",
+        "notIndexed": 746,
+        "indexed": 247,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-12",
+        "notIndexed": 746,
+        "indexed": 247,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-13",
+        "notIndexed": 746,
+        "indexed": 247,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-14",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-15",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-16",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-17",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-18",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-19",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-20",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-21",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-22",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 6
+      },
+      {
+        "date": "2026-11-23",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 1
+      }
+    ],
+    "critical": [
+      {
+        "reason": "Ditemukan - saat ini tidak diindeks",
+        "source": "Sistem Google",
+        "validation": "Belum Dimulai",
+        "pages": 472
+      },
+      {
+        "reason": "Di-crawl - saat ini tidak diindeks",
+        "source": "Sistem Google",
+        "validation": "Belum Dimulai",
+        "pages": 281
+      },
+      {
+        "reason": "Halaman dengan pengalihan",
+        "source": "Situs web",
+        "validation": "Dimulai",
+        "pages": 2
+      },
+      {
+        "reason": "Halaman alternatif dengan tag kanonis yang tepat",
+        "source": "Situs web",
+        "validation": "T/A",
+        "pages": 0
+      }
+    ],
+    "nonCritical": []
+  },
+  "crawl": {
+    "file": "2a169cd3-arthalabs.id-Crawl-stats-2026-11-30.xlsx",
+    "totalRequests": 19702,
+    "activeDays": 68,
+    "avgResponseMs": 174,
+    "daily": [
+      {
+        "date": "2026-09-07",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-08",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-09",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-10",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-11",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-12",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-13",
+        "requests": 68,
+        "downloadBytes": 4425104,
+        "avgResponseMs": 130
+      },
+      {
+        "date": "2026-09-14",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-15",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-16",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-17",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-18",
+        "requests": 1,
+        "downloadBytes": 7947,
+        "avgResponseMs": 172
+      },
+      {
+        "date": "2026-09-19",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-20",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-21",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-22",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-23",
+        "requests": 0,
+        "downloadBytes": 0,
+        "avgResponseMs": 0
+      },
+      {
+        "date": "2026-09-24",
+        "requests": 3,
+        "downloadBytes": 19565,
+        "avgResponseMs": 38
+      },
+      {
+        "date": "2026-09-25",
+        "requests": 32,
+        "downloadBytes": 409692,
+        "avgResponseMs": 296
+      },
+      {
+        "date": "2026-09-26",
+        "requests": 389,
+        "downloadBytes": 16890796,
+        "avgResponseMs": 191
+      },
+      {
+        "date": "2026-09-27",
+        "requests": 2773,
+        "downloadBytes": 39790356,
+        "avgResponseMs": 155
+      },
+      {
+        "date": "2026-09-28",
+        "requests": 508,
+        "downloadBytes": 9524849,
+        "avgResponseMs": 167
+      },
+      {
+        "date": "2026-09-29",
+        "requests": 417,
+        "downloadBytes": 9377530,
+        "avgResponseMs": 489
+      },
+      {
+        "date": "2026-09-30",
+        "requests": 161,
+        "downloadBytes": 4901263,
+        "avgResponseMs": 158
+      },
+      {
+        "date": "2026-10-01",
+        "requests": 417,
+        "downloadBytes": 9330752,
+        "avgResponseMs": 144
+      },
+      {
+        "date": "2026-10-02",
+        "requests": 88,
+        "downloadBytes": 4051968,
+        "avgResponseMs": 107
+      },
+      {
+        "date": "2026-10-03",
+        "requests": 253,
+        "downloadBytes": 6231096,
+        "avgResponseMs": 91
+      },
+      {
+        "date": "2026-10-04",
+        "requests": 87,
+        "downloadBytes": 3837282,
+        "avgResponseMs": 133
+      },
+      {
+        "date": "2026-10-05",
+        "requests": 317,
+        "downloadBytes": 6414478,
+        "avgResponseMs": 158
+      },
+      {
+        "date": "2026-10-06",
+        "requests": 168,
+        "downloadBytes": 10424277,
+        "avgResponseMs": 220
+      },
+      {
+        "date": "2026-10-07",
+        "requests": 297,
+        "downloadBytes": 6748878,
+        "avgResponseMs": 189
+      },
+      {
+        "date": "2026-10-08",
+        "requests": 204,
+        "downloadBytes": 10911777,
+        "avgResponseMs": 150
+      },
+      {
+        "date": "2026-10-09",
+        "requests": 287,
+        "downloadBytes": 6734246,
+        "avgResponseMs": 95
+      },
+      {
+        "date": "2026-10-10",
+        "requests": 169,
+        "downloadBytes": 10356084,
+        "avgResponseMs": 104
+      },
+      {
+        "date": "2026-10-11",
+        "requests": 930,
+        "downloadBytes": 34352219,
+        "avgResponseMs": 183
+      },
+      {
+        "date": "2026-10-12",
+        "requests": 863,
+        "downloadBytes": 35080013,
+        "avgResponseMs": 196
+      },
+      {
+        "date": "2026-10-13",
+        "requests": 436,
+        "downloadBytes": 10574804,
+        "avgResponseMs": 138
+      },
+      {
+        "date": "2026-10-14",
+        "requests": 211,
+        "downloadBytes": 10610286,
+        "avgResponseMs": 169
+      },
+      {
+        "date": "2026-10-15",
+        "requests": 163,
+        "downloadBytes": 7366518,
+        "avgResponseMs": 194
+      },
+      {
+        "date": "2026-10-16",
+        "requests": 177,
+        "downloadBytes": 10197119,
+        "avgResponseMs": 170
+      },
+      {
+        "date": "2026-10-17",
+        "requests": 145,
+        "downloadBytes": 7113476,
+        "avgResponseMs": 122
+      },
+      {
+        "date": "2026-10-18",
+        "requests": 182,
+        "downloadBytes": 10298416,
+        "avgResponseMs": 121
+      },
+      {
+        "date": "2026-10-19",
+        "requests": 149,
+        "downloadBytes": 7194762,
+        "avgResponseMs": 146
+      },
+      {
+        "date": "2026-10-20",
+        "requests": 171,
+        "downloadBytes": 10068490,
+        "avgResponseMs": 115
+      },
+      {
+        "date": "2026-10-21",
+        "requests": 146,
+        "downloadBytes": 7160045,
+        "avgResponseMs": 103
+      },
+      {
+        "date": "2026-10-22",
+        "requests": 282,
+        "downloadBytes": 13131354,
+        "avgResponseMs": 175
+      },
+      {
+        "date": "2026-10-23",
+        "requests": 181,
+        "downloadBytes": 8381045,
+        "avgResponseMs": 154
+      },
+      {
+        "date": "2026-10-24",
+        "requests": 303,
+        "downloadBytes": 14747323,
+        "avgResponseMs": 93
+      },
+      {
+        "date": "2026-10-25",
+        "requests": 209,
+        "downloadBytes": 8697674,
+        "avgResponseMs": 109
+      },
+      {
+        "date": "2026-10-26",
+        "requests": 307,
+        "downloadBytes": 14802171,
+        "avgResponseMs": 136
+      },
+      {
+        "date": "2026-10-27",
+        "requests": 180,
+        "downloadBytes": 8313596,
+        "avgResponseMs": 136
+      },
+      {
+        "date": "2026-10-28",
+        "requests": 315,
+        "downloadBytes": 15049702,
+        "avgResponseMs": 112
+      },
+      {
+        "date": "2026-10-29",
+        "requests": 148,
+        "downloadBytes": 7524484,
+        "avgResponseMs": 181
+      },
+      {
+        "date": "2026-10-30",
+        "requests": 328,
+        "downloadBytes": 15393988,
+        "avgResponseMs": 171
+      },
+      {
+        "date": "2026-10-31",
+        "requests": 150,
+        "downloadBytes": 7644940,
+        "avgResponseMs": 122
+      },
+      {
+        "date": "2026-11-01",
+        "requests": 319,
+        "downloadBytes": 15198363,
+        "avgResponseMs": 125
+      },
+      {
+        "date": "2026-11-02",
+        "requests": 159,
+        "downloadBytes": 6815897,
+        "avgResponseMs": 177
+      },
+      {
+        "date": "2026-11-03",
+        "requests": 307,
+        "downloadBytes": 14905664,
+        "avgResponseMs": 179
+      },
+      {
+        "date": "2026-11-04",
+        "requests": 145,
+        "downloadBytes": 7452231,
+        "avgResponseMs": 185
+      },
+      {
+        "date": "2026-11-05",
+        "requests": 257,
+        "downloadBytes": 12322919,
+        "avgResponseMs": 172
+      },
+      {
+        "date": "2026-11-06",
+        "requests": 56,
+        "downloadBytes": 2420283,
+        "avgResponseMs": 172
+      },
+      {
+        "date": "2026-11-07",
+        "requests": 331,
+        "downloadBytes": 15492535,
+        "avgResponseMs": 100
+      },
+      {
+        "date": "2026-11-08",
+        "requests": 65,
+        "downloadBytes": 3202128,
+        "avgResponseMs": 135
+      },
+      {
+        "date": "2026-11-09",
+        "requests": 418,
+        "downloadBytes": 19800665,
+        "avgResponseMs": 129
+      },
+      {
+        "date": "2026-11-10",
+        "requests": 116,
+        "downloadBytes": 3846134,
+        "avgResponseMs": 288
+      },
+      {
+        "date": "2026-11-11",
+        "requests": 487,
+        "downloadBytes": 20505514,
+        "avgResponseMs": 211
+      },
+      {
+        "date": "2026-11-12",
+        "requests": 61,
+        "downloadBytes": 3121675,
+        "avgResponseMs": 124
+      },
+      {
+        "date": "2026-11-13",
+        "requests": 450,
+        "downloadBytes": 20199491,
+        "avgResponseMs": 179
+      },
+      {
+        "date": "2026-11-14",
+        "requests": 117,
+        "downloadBytes": 3782098,
+        "avgResponseMs": 294
+      },
+      {
+        "date": "2026-11-15",
+        "requests": 414,
+        "downloadBytes": 19766754,
+        "avgResponseMs": 96
+      },
+      {
+        "date": "2026-11-16",
+        "requests": 122,
+        "downloadBytes": 4037622,
+        "avgResponseMs": 156
+      },
+      {
+        "date": "2026-11-17",
+        "requests": 422,
+        "downloadBytes": 16071887,
+        "avgResponseMs": 120
+      },
+      {
+        "date": "2026-11-18",
+        "requests": 75,
+        "downloadBytes": 3269015,
+        "avgResponseMs": 215
+      },
+      {
+        "date": "2026-11-19",
+        "requests": 405,
+        "downloadBytes": 15737145,
+        "avgResponseMs": 240
+      },
+      {
+        "date": "2026-11-20",
+        "requests": 62,
+        "downloadBytes": 3148098,
+        "avgResponseMs": 212
+      },
+      {
+        "date": "2026-11-21",
+        "requests": 407,
+        "downloadBytes": 15785072,
+        "avgResponseMs": 107
+      },
+      {
+        "date": "2026-11-22",
+        "requests": 199,
+        "downloadBytes": 4816171,
+        "avgResponseMs": 371
+      },
+      {
+        "date": "2026-11-23",
+        "requests": 464,
+        "downloadBytes": 16836761,
+        "avgResponseMs": 246
+      },
+      {
+        "date": "2026-11-24",
+        "requests": 67,
+        "downloadBytes": 3229359,
+        "avgResponseMs": 205
+      },
+      {
+        "date": "2026-11-25",
+        "requests": 499,
+        "downloadBytes": 17221406,
+        "avgResponseMs": 415
+      },
+      {
+        "date": "2026-11-26",
+        "requests": 142,
+        "downloadBytes": 4088430,
+        "avgResponseMs": 326
+      },
+      {
+        "date": "2026-11-27",
+        "requests": 452,
+        "downloadBytes": 18855879,
+        "avgResponseMs": 101
+      },
+      {
+        "date": "2026-11-28",
+        "requests": 69,
+        "downloadBytes": 3288372,
+        "avgResponseMs": 287
+      }
+    ],
+    "hosts": [
+      {
+        "host": "arthalabs.id",
+        "requests": 19393,
+        "status": "Tidak ada masalah"
+      },
+      {
+        "host": "www.arthalabs.id",
+        "requests": 309,
+        "status": "Tidak ada masalah"
+      }
+    ],
+    "responses": [
+      {
+        "label": "Oke (200)",
+        "percent": 99.13,
+        "estimatedRequests": 19531
+      },
+      {
+        "label": "Dipindahkan secara permanen (301)",
+        "percent": 0.78,
+        "estimatedRequests": 154
+      },
+      {
+        "label": "Tidak ditemukan (404)",
+        "percent": 0.08,
+        "estimatedRequests": 16
+      },
+      {
+        "label": "Halaman tidak dapat dijangkau",
+        "percent": 0.01,
+        "estimatedRequests": 2
+      },
+      {
+        "label": "robots.txt tidak tersedia",
+        "percent": 0.01,
+        "estimatedRequests": 2
+      }
+    ],
+    "fileTypes": [
+      {
+        "label": "Gambar",
+        "percent": 73.36,
+        "estimatedRequests": 14453
+      },
+      {
+        "label": "Jenis file lainnya",
+        "percent": 14,
+        "estimatedRequests": 2758
+      },
+      {
+        "label": "HTML",
+        "percent": 7.54,
+        "estimatedRequests": 1486
+      },
+      {
+        "label": "JavaScript",
+        "percent": 4.61,
+        "estimatedRequests": 908
+      },
+      {
+        "label": "CSS",
+        "percent": 0.32,
+        "estimatedRequests": 63
+      },
+      {
+        "label": "JSON",
+        "percent": 0.07,
+        "estimatedRequests": 14
+      },
+      {
+        "label": "Tidak dikenal (permintaan gagal)",
+        "percent": 0.1,
+        "estimatedRequests": 20
+      }
+    ],
+    "purposes": [
+      {
+        "label": "Penemuan",
+        "percent": 73.23,
+        "estimatedRequests": 14428
+      },
+      {
+        "label": "Refresh",
+        "percent": 26.77,
+        "estimatedRequests": 5274
+      }
+    ],
+    "googlebotTypes": [
+      {
+        "label": "Gambar",
+        "percent": 73.55,
+        "estimatedRequests": 14491
+      },
+      {
+        "label": "Desktop",
+        "percent": 14.63,
+        "estimatedRequests": 2882
+      },
+      {
+        "label": "Jenis agen lainnya",
+        "percent": 6.87,
+        "estimatedRequests": 1354
+      },
+      {
+        "label": "Ponsel cerdas",
+        "percent": 2.71,
+        "estimatedRequests": 534
+      },
+      {
+        "label": "Pemuatan aset halaman",
+        "percent": 2.13,
+        "estimatedRequests": 420
+      },
+      {
+        "label": "AdsBot",
+        "percent": 0.11,
+        "estimatedRequests": 22
+      }
+    ]
+  }
+}

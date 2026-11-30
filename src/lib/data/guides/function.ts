@@ -60,6 +60,10 @@ export const functionGuides: ActivitySeed[] = [
     id: "guide-fungsi-mikroskop",
     slug: "fungsi-mikroskop-cahaya",
     title: "Mikroskop cahaya: fungsi, cara kerja, dan istilah yang perlu dipahami sebelum membeli",
+    // Pilot metadata Phase 2 (baseline di lib/seo-pilot.ts). Judul artikel di halaman tidak berubah.
+    seoTitle: "Fungsi, Prinsip Kerja, dan Jenis Mikroskop Cahaya",
+    metaDescription:
+      "Fungsi mikroskop cahaya, prinsip kerja lensa objektif dan okuler, beda perbesaran dan resolusi, jenis mikroskop yang umum, serta parameter sebelum membeli.",
     category: "Panduan",
     topic: "Fungsi & Prinsip Kerja",
     date: "2026-08-25",
@@ -106,6 +110,10 @@ export const functionGuides: ActivitySeed[] = [
     id: "guide-fungsi-ph-meter",
     slug: "fungsi-dan-prinsip-kerja-ph-meter",
     title: "pH meter: fungsi, prinsip kerja elektroda gelas, dan mengapa suhu memengaruhi hasil",
+    // Pilot metadata Phase 2 (baseline di lib/seo-pilot.ts). Judul artikel di halaman tidak berubah.
+    seoTitle: "Fungsi dan Prinsip Kerja pH Meter (Elektroda Gelas)",
+    metaDescription:
+      "pH meter mengukur tegangan elektroda gelas (sekitar 59 mV per satuan pH pada 25 °C) lalu mengubahnya menjadi angka pH. Pahami fungsi, kalibrasi, dan efek suhu.",
     category: "Panduan",
     topic: "Fungsi & Prinsip Kerja",
     date: "2026-08-23",

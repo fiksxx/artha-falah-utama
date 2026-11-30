@@ -15,7 +15,7 @@ import { Section, SectionHeading } from "@/components/ui/Section";
 import { BoxIcon, CheckIcon, MailIcon, WhatsappIcon } from "@/components/ui/icons";
 import { getGuidesForProduct } from "@/lib/data/article-catalog-links";
 import { getProductCategoryTrail } from "@/lib/data/category-pages";
-import { getSeriesSiblings } from "@/lib/data/product-series";
+import { getSeriesComparison, getSeriesSiblings } from "@/lib/data/product-series";
 import { getProductBySlug, getRelatedProducts, products } from "@/lib/data/products";
 import { quoteHref, whatsappQuoteHref, whatsappQuoteMessage } from "@/lib/quote";
 import { absoluteUrl, createPageMetadata, jsonLdScript } from "@/lib/seo";
@@ -80,6 +80,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
   const guides = getGuidesForProduct(product);
   /** Model/varian lain dari seri yang sama (Tahap S6). */
   const seriesSiblings = getSeriesSiblings(product);
+  /** Perbedaan spesifikasi antaranggota seri (null bila tidak ada kolom pembeda). */
+  const seriesComparison = getSeriesComparison(product);
 
   const trail = getProductCategoryTrail(product);
   const productUrl = absoluteUrl(productPath(product));
@@ -293,21 +295,25 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       {seriesSiblings.length > 0 ? (
         <Section width="wide" spacing="sm" className="border-t border-line">
           <SectionHeading title="Model lain dalam seri ini" />
-          <ul className="mt-6 max-w-4xl border-t border-line-strong">
-            {seriesSiblings.map((item) => (
-              <li key={item.id} className="border-b border-line-strong">
-                <Link
-                  href={`/artha-labs/${item.slug}`}
-                  className="group/item flex min-h-[56px] flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4"
-                >
-                  <span className="text-lg font-semibold leading-snug text-ink transition-colors duration-200 group-hover/item:text-brand-700">
-                    {item.name}
-                  </span>
-                  <span className="break-words font-mono text-sm text-ink-subtle">{item.model}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {seriesComparison ? (
+            <SeriesComparisonTable comparison={seriesComparison} seriesName={product.name} />
+          ) : (
+            <ul className="mt-6 max-w-4xl border-t border-line-strong">
+              {seriesSiblings.map((item) => (
+                <li key={item.id} className="border-b border-line-strong">
+                  <Link
+                    href={`/artha-labs/${item.slug}`}
+                    className="group/item flex min-h-[56px] flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4"
+                  >
+                    <span className="text-lg font-semibold leading-snug text-ink transition-colors duration-200 group-hover/item:text-brand-700">
+                      {item.name}
+                    </span>
+                    <span className="break-words font-mono text-sm text-ink-subtle">{item.model}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </Section>
       ) : null}
 
@@ -333,6 +339,73 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
         </Section>
       ) : null}
     </>
+  );
+}
+
+/**
+ * Tabel perbandingan seri: nama model + maks. 3 spesifikasi yang berbeda
+ * antaranggota (diambil dari tabel spesifikasi masing-masing produk). Baris
+ * produk yang sedang dibuka ditandai, baris lain menaut ke halamannya.
+ * Gaya mengikuti DetailTable agar tetap satu design system.
+ */
+function SeriesComparisonTable({
+  comparison,
+  seriesName,
+}: {
+  comparison: NonNullable<ReturnType<typeof getSeriesComparison>>;
+  seriesName: string;
+}) {
+  return (
+    <div className="scrollbar-soft mt-6 max-w-5xl overflow-x-auto overflow-y-hidden rounded-xl border border-line bg-surface">
+      <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+        <caption className="sr-only">Perbandingan {seriesName} dengan model lain dalam seri yang sama</caption>
+        <thead>
+          <tr className="bg-surface-muted text-ink">
+            <th scope="col" className="px-4 py-3 text-sm font-semibold sm:px-5">
+              Model
+            </th>
+            {comparison.columns.map((column) => (
+              <th key={column} scope="col" className="px-4 py-3 text-sm font-semibold sm:px-5">
+                {column}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {comparison.rows.map((row) => (
+            <tr
+              key={row.product.id}
+              aria-current={row.current ? "page" : undefined}
+              className={row.current ? "bg-brand-50/60" : "transition-colors duration-200 hover:bg-brand-50/60"}
+            >
+              <th scope="row" className="break-words border-t border-line px-4 py-3 align-top font-semibold text-ink sm:px-5">
+                {row.current ? (
+                  <span>
+                    {row.product.name}
+                    <span className="mt-0.5 block text-xs font-normal text-ink-subtle">Produk ini</span>
+                  </span>
+                ) : (
+                  <Link
+                    href={`/artha-labs/${row.product.slug}`}
+                    className="text-ink underline-offset-4 transition-colors duration-200 hover:text-brand-700 hover:underline"
+                  >
+                    {row.product.name}
+                  </Link>
+                )}
+              </th>
+              {row.values.map((value, index) => (
+                <td
+                  key={comparison.columns[index]}
+                  className="break-words border-t border-line px-4 py-3 align-top leading-relaxed text-ink-muted sm:px-5"
+                >
+                  {value}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }
 

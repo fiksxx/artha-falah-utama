@@ -14,6 +14,7 @@ import {
 } from "@/lib/data/collections";
 import { priceLabel, publicPrice } from "@/lib/pricing";
 import { quoteHref } from "@/lib/quote";
+import { catalogNumberAliases } from "@/lib/catalog-number";
 import { cn } from "@/lib/utils";
 import type { Product } from "@/types";
 
@@ -36,7 +37,13 @@ export function ProductHeader({ product }: { product: Product }) {
   // `href` = tautan kontekstual ke landing page yang relevan (bila ada).
   const meta: Array<{ label: string; value: string; mono?: boolean; href?: string }> = [
     { label: "Brand", value: product.brand, href: brandCollectionPath(product.brand) },
-    { label: "Model", value: product.model, mono: true },
+    {
+      label: "Model",
+      // Nomor katalog Merck juga ditampilkan dalam penulisan tanpa titik
+      // (1.00030 -> 100030) yang lazim dipakai pembeli; nilai aslinya tidak diubah.
+      value: [product.model, ...catalogNumberAliases(product)].join(" / "),
+      mono: true,
+    },
     {
       label: "Kategori",
       value: trail.category?.label ?? product.category,

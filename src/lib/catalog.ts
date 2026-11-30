@@ -1,5 +1,6 @@
 import { productCategories } from "@/lib/data/categories";
 import { publicPrice } from "@/lib/pricing";
+import { expandSearchQuery } from "@/lib/search-synonyms";
 import { compactText, normalizeText } from "@/lib/utils";
 import type { Product, ProductAvailability, ProductCategory } from "@/types";
 
@@ -273,7 +274,11 @@ export function filterCatalog<T extends CatalogItem>(
   searchIndex: CatalogSearchIndex,
 ): T[] {
   const needle = normalizeText(criteria.query);
-  const needleCompact = compactText(criteria.query);
+  // Kata kunci asli + sinonimnya (mis. "sentrifuge" juga mencari "centrifuge").
+  const needles = expandSearchQuery(needle).map((variant) => ({
+    normalized: variant,
+    compact: compactText(variant),
+  }));
   const { categories, subcategories, brands, types, applications, availabilities, sort } =
     criteria;
 
@@ -295,7 +300,9 @@ export function filterCatalog<T extends CatalogItem>(
     const indexed = searchIndex.get(product.id);
     if (!indexed) return false;
 
-    return indexed.normalized.includes(needle) || indexed.compact.includes(needleCompact);
+    return needles.some(
+      (variant) => indexed.normalized.includes(variant.normalized) || indexed.compact.includes(variant.compact),
+    );
   });
 
   if (sort === "katalog") return result;

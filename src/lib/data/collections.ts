@@ -294,6 +294,17 @@ export const TYPE_COLLECTIONS: TypeCollectionSeed[] = [
       "Rotary evaporator menguapkan pelarut pada tekanan rendah dengan labu yang berputar di dalam bath pemanas, dari skala laboratorium hingga skala industri.",
   },
   {
+    // Ditambahkan Phase 2 (30 Nov 2026): ada kueri Search Console "jual microwave
+    // digestion system ..." (posisi 3,6) dan 12 produk dari 2 brand, tetapi
+    // belum ada landing page jenisnya.
+    slug: "microwave-digestion-system",
+    label: "Microwave Digestion System",
+    category: "Alat Lab",
+    productTypes: ["Microwave Digestion System"],
+    intro:
+      "Microwave digestion system mendestruksi sampel dengan asam di dalam bejana tertutup yang dipanaskan gelombang mikro, sebagai persiapan analisis unsur seperti AAS atau ICP.",
+  },
+  {
     slug: "recirculating-chiller",
     label: "Recirculating Chiller",
     category: "Alat Lab",

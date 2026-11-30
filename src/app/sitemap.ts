@@ -1,16 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { activities } from "@/lib/data/activities";
-import {
-  BRAND_INDEX_PATH,
-  collectionPageCount,
-  collectionPagePath,
-  collections,
-} from "@/lib/data/collections";
-import { products } from "@/lib/data/products";
-import { absoluteUrl } from "@/lib/seo";
-import { productPath } from "@/lib/seo-product";
-import { navItems } from "@/lib/site";
+import { allSitemapEntries } from "@/lib/sitemap-entries";
 
 /**
  * SITEMAP OTOMATIS (/sitemap.xml)
@@ -27,6 +17,9 @@ import { navItems } from "@/lib/site";
  *   3. Seluruh halaman detail produk.
  *   4. Seluruh tulisan Activity.
  *
+ * Daftar URL-nya dibangun di lib/sitemap-entries.ts - sumber yang sama dengan
+ * sitemap per segmen /sitemaps/index.xml (khusus pemantauan Search Console).
+ *
  * TIDAK dicantumkan: URL ber-parameter (?kategori=, ?brand=, pencarian,
  * urutan), redirect, 404, /api, /data/*.json.
  *
@@ -36,37 +29,8 @@ import { navItems } from "@/lib/site";
  * `changeFrequency` tidak dipakai Google untuk peringkat, jadi tidak diisi.
  *
  * SKALA: satu file sitemap memuat maks. 50.000 URL / 50 MB. Katalog saat ini
- * ±3.200 URL. Bila mendekati 40.000, pecah dengan `generateSitemaps()`
- * (lihat docs/seo/SEO-GUIDE.md).
+ * ±3.200 URL.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const seen = new Set<string>();
-  const entries: MetadataRoute.Sitemap = [];
-
-  const add = (path: string, lastModified?: Date) => {
-    const url = absoluteUrl(path);
-    if (seen.has(url)) return;
-    seen.add(url);
-    entries.push(lastModified ? { url, lastModified } : { url });
-  };
-
-  navItems.forEach((item) => add(item.href));
-  add(BRAND_INDEX_PATH);
-
-  collections
-    .filter((collection) => collection.indexable)
-    .forEach((collection) => {
-      for (let page = 1; page <= collectionPageCount(collection); page += 1) {
-        add(collectionPagePath(collection, page));
-      }
-    });
-
-  products.forEach((product) => add(productPath(product)));
-
-  // Tanggal terbit dipakai sebagai lastModified agar lebih akurat daripada tanggal build.
-  activities.forEach((activity) =>
-    add(`/activity/${activity.slug}`, new Date(`${activity.date}T00:00:00+07:00`)),
-  );
-
-  return entries;
+  return allSitemapEntries();
 }

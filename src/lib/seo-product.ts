@@ -1,6 +1,8 @@
 import { getProductCategoryTrail } from "@/lib/data/category-pages";
 import { products } from "@/lib/data/products";
 import { META_DESCRIPTION_MAX, TITLE_BRAND, absoluteUrl, truncateAtWord } from "@/lib/seo";
+import { catalogNumberAliases } from "@/lib/catalog-number";
+import { PRODUCT_TITLE_PILOT } from "@/lib/seo-pilot";
 import { compactText } from "@/lib/utils";
 import type { Product } from "@/types";
 
@@ -39,7 +41,11 @@ const SIMPLE_MODEL = /^[A-Za-z0-9][A-Za-z0-9.\-]{1,22}$/;
  * - Diawali "Jual " bila totalnya tetap ≤ 57 karakter; nama panjang tidak
  *   dipotong agar model/pembeda penting tetap utuh.
  */
-export function productTitle(product: Pick<Product, "name" | "model">): string {
+export function productTitle(product: Pick<Product, "name" | "model"> & { slug?: string }): string {
+  // Pilot metadata (lib/seo-pilot.ts) - hanya beberapa produk, terdokumentasi.
+  const pilot = product.slug ? PRODUCT_TITLE_PILOT[product.slug] : undefined;
+  if (pilot) return pilot;
+
   let base = product.name.replace(/\s+/g, " ").trim();
   const model = product.model.trim();
 
@@ -112,11 +118,14 @@ export function productCategoryPath(product: Product): string {
 /**
  * JSON-LD Product - hanya field yang datanya benar-benar tersedia.
  *
- * SENGAJA TANPA `offers`, `review`, `aggregateRating`, `sku`, `mpn`, `gtin`:
+ * SENGAJA TANPA `offers`, `review`, `aggregateRating`, `sku`, `gtin`:
  * - Harga publik belum ada (lib/pricing.ts); Offer berisi harga placeholder
  *   melanggar pedoman structured data Google.
  * - Ulasan/rating nyata belum ada.
- * - Kolom `model` bukan SKU/MPN tunggal (sering berisi beberapa model).
+ * - Kolom `model` umumnya bukan SKU/MPN tunggal (sering berisi beberapa model).
+ *   PENGECUALIAN: reagen MERCK yang `model`-nya tepat satu nomor katalog
+ *   (pola 1.xxxxx) - nilai itu adalah nomor part pabrikan, jadi dipakai
+ *   sebagai `mpn`.
  * Akibatnya halaman produk TIDAK memenuhi syarat rich result Product snippet /
  * merchant listing (Search Console dapat melaporkannya sebagai "perlu
  * perbaikan"). Itu konsekuensi yang disengaja: akurasi lebih penting daripada
@@ -134,6 +143,7 @@ export function productJsonLd(product: Product) {
     "@id": `${url}#product`,
     name: product.name,
     ...(model ? { model } : {}),
+    ...(catalogNumberAliases(product).length > 0 ? { mpn: model } : {}),
     category: productCategoryPath(product),
     ...(description ? { description } : {}),
     image: absoluteUrl(product.image),

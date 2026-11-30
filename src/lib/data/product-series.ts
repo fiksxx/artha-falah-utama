@@ -42,3 +42,56 @@ export function getSeriesSiblings(product: Product): Product[] {
   const group = seriesByKey.get(seriesKey(product)) ?? [];
   return group.length > 1 ? group.filter((item) => item.id !== product.id) : [];
 }
+
+/**
+ * TABEL PERBANDINGAN SERI
+ * =======================
+ *
+ * Produk satu seri sering hanya berbeda di beberapa angka (volume, kapasitas,
+ * rentang). Tabel ini menampilkan PERBEDAAN itu di setiap halaman anggota seri,
+ * sehingga tiap halaman punya informasi pembeda yang nyata dan pengunjung
+ * langsung melihat varian mana yang sesuai.
+ *
+ * Kolom diambil OTOMATIS dari tabel spesifikasi yang sudah ada (tidak ada data
+ * baru): label spesifikasi yang dimiliki SEMUA anggota seri, nilainya berbeda
+ * antaranggota, dan cukup ringkas untuk sel tabel (<= 60 karakter). Maks. 3
+ * kolom, mengikuti urutan spesifikasi produk yang sedang dibuka. Bila tidak ada
+ * kolom yang memenuhi syarat, halaman tetap menampilkan daftar model biasa.
+ */
+const MAX_COMPARISON_COLUMNS = 3;
+const MAX_CELL_LENGTH = 60;
+
+export type SeriesComparison = {
+  columns: string[];
+  rows: { product: Product; current: boolean; values: string[] }[];
+};
+
+export function getSeriesComparison(product: Product): SeriesComparison | null {
+  const siblings = getSeriesSiblings(product);
+  if (siblings.length === 0) return null;
+
+  const group = seriesByKey.get(seriesKey(product)) ?? [];
+  const valueOf = (item: Product, label: string) =>
+    item.specifications?.find((spec) => spec.label === label)?.value.trim();
+
+  const columns = (product.specifications ?? [])
+    .map((spec) => spec.label)
+    .filter((label, index, labels) => labels.indexOf(label) === index)
+    .filter((label) => {
+      const values = group.map((item) => valueOf(item, label));
+      if (values.some((value) => !value || value.length > MAX_CELL_LENGTH)) return false;
+      return new Set(values).size > 1;
+    })
+    .slice(0, MAX_COMPARISON_COLUMNS);
+
+  if (columns.length === 0) return null;
+
+  return {
+    columns,
+    rows: group.map((item) => ({
+      product: item,
+      current: item.id === product.id,
+      values: columns.map((label) => valueOf(item, label) ?? ""),
+    })),
+  };
+}

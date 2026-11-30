@@ -5,7 +5,9 @@ Langkah yang dilakukan pemilik situs setelah deploy. Tidak ada langkah di sini y
 ## 1. Setelah deploy (sekali)
 
 1. Buka <https://search.google.com/search-console/> dan pilih properti **Domain `arthalabs.id`** (atau properti URL `https://arthalabs.id/` yang sudah ada). Pastikan status verifikasi masih aktif. Verifikasi DNS tidak bergantung pada kode; bila memakai metode Tag HTML, isi `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` di Vercel.
-2. **Sitemap** → pastikan `https://arthalabs.id/sitemap.xml` terdaftar. Klik untuk memuat ulang; jumlah URL yang ditemukan seharusnya ±3.197 (sebelum 29 Nov 2026: 2.855; sebelum November: 2.787). Status harus "Success".
+2. **Sitemap** → pastikan `https://arthalabs.id/sitemap.xml` terdaftar (host **apex**, bukan `www`). Klik untuk memuat ulang; jumlah URL yang ditemukan seharusnya ±3.198 (sejak Phase 2; 29 Nov 2026: 3.197; sebelum 29 Nov: 2.855; sebelum November: 2.787). Status harus "Success".
+   - Per 30 Nov 2026 yang terdaftar adalah `https://www.arthalabs.id/sitemap.xml`. Tambahkan versi apex, lalu hapus entri `www` — **sekali saja**, jangan hapus-kirim berulang.
+   - Tambahkan juga **`https://arthalabs.id/sitemaps/index.xml`** (sitemap index per segmen: halaman, landing, paginasi, produk per brand, artikel). Isinya sama dengan `sitemap.xml`; gunanya agar laporan Pengindeksan bisa difilter per segmen.
 3. **URL Inspection** → uji URL berikut dengan **Test Live URL**, lalu periksa *Page fetch*, *Indexing allowed*, *User-declared canonical* = URL itu sendiri, dan tangkapan layar render:
    - `https://arthalabs.id/`
    - `https://arthalabs.id/alat-laboratorium`

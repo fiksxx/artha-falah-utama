@@ -1,0 +1,1137 @@
+{
+  "$schema": "Baseline performa organik Artha Labs. Angka dari ekspor GSC; jangan diedit manual - jalankan ulang `npm run seo:gsc -- baseline`.",
+  "generatedAt": "2026-11-29T18:02:22.213Z",
+  "property": "sc-domain:arthalabs.id",
+  "source": {
+    "performance": "9d97dde2-arthalabs.id-Performance-on-Search-2026-11-30.xlsx",
+    "coverage": "30b0c317-arthalabs.id-Coverage-2026-11-30.xlsx",
+    "crawl": "2a169cd3-arthalabs.id-Crawl-stats-2026-11-30.xlsx",
+    "filters": {
+      "Jenis penelusuran": "Web (berbasis teks)",
+      "Tanggal": "3 bulan terakhir"
+    },
+    "caveats": [
+      "Ekspor UI GSC memuat maks. 1.000 baris per tabel dan menyembunyikan kueri anonim; total tabel kueri < total grafik.",
+      "Baris posisi yang berubah menjadi tanggal (format d.m) dipulihkan sebagai hari.bulan; presisi 2 desimal bisa hilang (5.10 -> 5.1).",
+      "Rasio di tabel crawl (respons, jenis file, tujuan, Googlebot) adalah basis poin; estimasi jumlah = rasio x total permintaan host.",
+      "Core Web Vitals: GSC melaporkan tidak ada data penggunaan (CrUX) 90 hari terakhir - LCP/INP/CLS lapangan belum bisa diukur."
+    ]
+  },
+  "performance": {
+    "range": {
+      "start": "2026-09-07",
+      "end": "2026-11-27"
+    },
+    "total90d": {
+      "clicks": 33,
+      "impressions": 609,
+      "ctr": 0.0542,
+      "position": 12.97
+    },
+    "last28d": {
+      "start": "2026-10-31",
+      "end": "2026-11-27",
+      "days": 28,
+      "clicks": 4,
+      "impressions": 25,
+      "ctr": 0.16,
+      "activeDays": 10
+    },
+    "previous28d": {
+      "start": "2026-10-03",
+      "end": "2026-10-30",
+      "clicks": 12,
+      "impressions": 449,
+      "ctr": 0.0267
+    },
+    "monthly": {
+      "2026-09": {
+        "rows": 24,
+        "clicks": 17,
+        "impressions": 83,
+        "ctr": 0.2048,
+        "position": 5.61
+      },
+      "2026-10": {
+        "rows": 31,
+        "clicks": 12,
+        "impressions": 501,
+        "ctr": 0.024,
+        "position": 14.47
+      },
+      "2026-11": {
+        "rows": 27,
+        "clicks": 4,
+        "impressions": 25,
+        "ctr": 0.16,
+        "position": 7.32
+      }
+    },
+    "tableRows": {
+      "queries": 41,
+      "pages": 212
+    },
+    "tableTotals": {
+      "queries": {
+        "clicks": 3,
+        "impressions": 89,
+        "ctr": 0.0337
+      },
+      "pages": {
+        "clicks": 33,
+        "impressions": 813,
+        "ctr": 0.0406
+      }
+    },
+    "queriesBySegment": {
+      "arthalabsBranded": {
+        "branded": {
+          "rows": 2,
+          "clicks": 2,
+          "impressions": 3,
+          "ctr": 0.6667,
+          "position": 1
+        },
+        "non-branded": {
+          "rows": 39,
+          "clicks": 1,
+          "impressions": 86,
+          "ctr": 0.0116,
+          "position": 53.9
+        }
+      },
+      "manufacturer": {
+        "tanpa-brand-pabrikan": {
+          "rows": 30,
+          "clicks": 3,
+          "impressions": 40,
+          "ctr": 0.075,
+          "position": 19.73
+        },
+        "MERCK": {
+          "rows": 8,
+          "clicks": 0,
+          "impressions": 44,
+          "ctr": 0,
+          "position": 86.93
+        },
+        "DLAB": {
+          "rows": 3,
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 4.8
+        }
+      },
+      "intent": {
+        "navigasi-arthalabs": {
+          "rows": 2,
+          "clicks": 2,
+          "impressions": 3,
+          "ctr": 0.6667,
+          "position": 1
+        },
+        "komersial": {
+          "rows": 2,
+          "clicks": 1,
+          "impressions": 7,
+          "ctr": 0.1429,
+          "position": 3
+        },
+        "model-katalog": {
+          "rows": 12,
+          "clicks": 0,
+          "impressions": 49,
+          "ctr": 0,
+          "position": 78.72
+        },
+        "informasional": {
+          "rows": 4,
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 28.5
+        },
+        "produk-umum": {
+          "rows": 21,
+          "clicks": 0,
+          "impressions": 24,
+          "ctr": 0,
+          "position": 24.42
+        }
+      },
+      "script": {
+        "latin": {
+          "rows": 38,
+          "clicks": 3,
+          "impressions": 50,
+          "ctr": 0.06,
+          "position": 21.68
+        },
+        "arab-persia": {
+          "rows": 3,
+          "clicks": 0,
+          "impressions": 39,
+          "ctr": 0,
+          "position": 91.13
+        }
+      }
+    },
+    "pagesBySegment": {
+      "type": {
+        "beranda": {
+          "rows": 2,
+          "clicks": 12,
+          "impressions": 79,
+          "ctr": 0.1519,
+          "position": 4.94
+        },
+        "katalog": {
+          "rows": 1,
+          "clicks": 4,
+          "impressions": 26,
+          "ctr": 0.1538,
+          "position": 13.46
+        },
+        "produk": {
+          "rows": 200,
+          "clicks": 15,
+          "impressions": 619,
+          "ctr": 0.0242,
+          "position": 12.4
+        },
+        "artikel": {
+          "rows": 8,
+          "clicks": 1,
+          "impressions": 78,
+          "ctr": 0.0128,
+          "position": 9.27
+        },
+        "kontak": {
+          "rows": 1,
+          "clicks": 1,
+          "impressions": 11,
+          "ctr": 0.0909,
+          "position": 3.55
+        }
+      },
+      "host": {
+        "www.arthalabs.id": {
+          "rows": 1,
+          "clicks": 7,
+          "impressions": 36,
+          "ctr": 0.1944,
+          "position": 5.47
+        },
+        "arthalabs.id": {
+          "rows": 211,
+          "clicks": 26,
+          "impressions": 777,
+          "ctr": 0.0335,
+          "position": 11.56
+        }
+      }
+    },
+    "countries": [
+      {
+        "country": "Indonesia",
+        "clicks": 31,
+        "impressions": 474,
+        "ctr": 0.0654,
+        "position": 6.62
+      },
+      {
+        "country": "Singapura",
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
+        "position": 8.2
+      },
+      {
+        "country": "Hong Kong",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 5.5
+      },
+      {
+        "country": "Iran",
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 91.13
+      },
+      {
+        "country": "Amerika Serikat",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 12.11
+      },
+      {
+        "country": "China",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 6.7
+      },
+      {
+        "country": "India",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "country": "Thailand",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 55
+      },
+      {
+        "country": "Uni Emirat Arab",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.67
+      },
+      {
+        "country": "Portugal",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8
+      }
+    ],
+    "devices": [
+      {
+        "device": "Desktop",
+        "clicks": 28,
+        "impressions": 368,
+        "ctr": 0.0761,
+        "position": 12.46
+      },
+      {
+        "device": "Mobile",
+        "clicks": 5,
+        "impressions": 235,
+        "ctr": 0.0213,
+        "position": 13.87
+      },
+      {
+        "device": "Tablet",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.33
+      }
+    ],
+    "searchAppearance": [
+      {
+        "appearance": "Cuplikan produk",
+        "clicks": 10,
+        "impressions": 363,
+        "ctr": 0.0275,
+        "position": 7.44
+      }
+    ],
+    "topQueries": [
+      {
+        "query": "100030 مرک",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 94.62
+      },
+      {
+        "query": "101512 مرک",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 86.8
+      },
+      {
+        "query": "jual microwave digestion system dengan kontrol tekanan dan suhu.",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.6
+      },
+      {
+        "query": "prinsip kerja mikroskop cahaya",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "query": "100573 مرک",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 75.33
+      },
+      {
+        "query": "artha labs",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1
+      },
+      {
+        "query": "harga",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1.5
+      },
+      {
+        "query": "toppette dlab",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "query": "toppette pipettor",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "query": "380p",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "cv",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "query": "arthalabs",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "query": "large hot plate",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "query": "falah",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "harganya berpaan",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "hs code berapa",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "p20l",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "cara kerja",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "tb1400",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "query": "satuan ph meter",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "query": "toppette",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "query": "1400 c",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "query": "1wc",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "query": "mikroskop cahaya",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "doi e",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      }
+    ],
+    "topPages": [
+      {
+        "page": "https://arthalabs.id/",
+        "clicks": 5,
+        "impressions": 43,
+        "ctr": 0.1163,
+        "position": 4.49
+      },
+      {
+        "page": "https://www.arthalabs.id/",
+        "clicks": 7,
+        "impressions": 36,
+        "ctr": 0.1944,
+        "position": 5.47
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/acetonitrile-merck-1-00030",
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 77.41
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/dlab-toppette-mechanical-pipette-100-1000-l",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs",
+        "clicks": 4,
+        "impressions": 26,
+        "ctr": 0.1538,
+        "position": 13.46
+      },
+      {
+        "page": "https://arthalabs.id/activity/fungsi-mikroskop-cahaya",
+        "clicks": 1,
+        "impressions": 26,
+        "ctr": 0.0385,
+        "position": 16.58
+      },
+      {
+        "page": "https://arthalabs.id/activity/fungsi-dan-prinsip-kerja-ph-meter",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 5.39
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-purpose-oven-and-incubator-doi-e-series",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 6.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-large-area-aluminum-graphite-hot-plate-hpt-series",
+        "clicks": 2,
+        "impressions": 12,
+        "ctr": 0.1667,
+        "position": 3.75
+      },
+      {
+        "page": "https://arthalabs.id/contact",
+        "clicks": 1,
+        "impressions": 11,
+        "ctr": 0.0909,
+        "position": 3.55
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-micropipette-dengan-benar",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.55
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/silver-nitrate-merck-1-01510",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 79.91
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-electronic-control-heating-mantle-hma-series",
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111,
+        "position": 3.56
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-0001g-analytical-balance-ba-e-series",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 4.67
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-exponential-probe-ultrasonic-cell-disruptor-uscg-f-series",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-precision-touchscreen-vacuum-drying-oven-dov-p-series",
+        "clicks": 1,
+        "impressions": 8,
+        "ctr": 0.125,
+        "position": 2.62
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1200-c-box-muffle-furnace-fnc-bx1200-series",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 3.38
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-atmosphere-muffle-furnace-fnc-as1200-series",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 4.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-microwave-digestion-system-mds-610-t-series",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 4.62
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/spektroskopi",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dry-type-plasma-thawer-ptm-1dy",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.38
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-centrifuge",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.38
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/uji-kualitas-air",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.62
+      },
+      {
+        "page": "https://arthalabs.id/activity/hasil-pengukuran-tidak-stabil-atau-berbeda-jauh",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.43
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-capacity-0-01g-precision-balance-bp-c-series",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 5.57
+      }
+    ],
+    "opportunities": [
+      {
+        "page": "https://arthalabs.id/",
+        "impressions": 43,
+        "clicks": 5,
+        "ctr": 0.1163,
+        "position": 4.49,
+        "score": 49.4
+      },
+      {
+        "page": "https://www.arthalabs.id/",
+        "impressions": 36,
+        "clicks": 7,
+        "ctr": 0.1944,
+        "position": 5.47,
+        "score": 37.7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/dlab-toppette-mechanical-pipette-100-1000-l",
+        "impressions": 28,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.5,
+        "score": 36.4
+      },
+      {
+        "page": "https://arthalabs.id/activity/fungsi-mikroskop-cahaya",
+        "impressions": 26,
+        "clicks": 1,
+        "ctr": 0.0385,
+        "position": 16.58,
+        "score": 26
+      },
+      {
+        "page": "https://arthalabs.id/activity/fungsi-dan-prinsip-kerja-ph-meter",
+        "impressions": 18,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.39,
+        "score": 23.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs",
+        "impressions": 26,
+        "clicks": 4,
+        "ctr": 0.1538,
+        "position": 13.46,
+        "score": 22.9
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dual-purpose-oven-and-incubator-doi-e-series",
+        "impressions": 15,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.67,
+        "score": 19.5
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-micropipette-dengan-benar",
+        "impressions": 11,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.55,
+        "score": 14.3
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-large-area-aluminum-graphite-hot-plate-hpt-series",
+        "impressions": 12,
+        "clicks": 2,
+        "ctr": 0.1667,
+        "position": 3.75,
+        "score": 13
+      },
+      {
+        "page": "https://arthalabs.id/contact",
+        "impressions": 11,
+        "clicks": 1,
+        "ctr": 0.0909,
+        "position": 3.55,
+        "score": 13
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-0-0001g-analytical-balance-ba-e-series",
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.67,
+        "score": 11.7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-exponential-probe-ultrasonic-cell-disruptor-uscg-f-series",
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6,
+        "score": 11.7
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-electronic-control-heating-mantle-hma-series",
+        "impressions": 9,
+        "clicks": 1,
+        "ctr": 0.1111,
+        "position": 3.56,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-1200-c-box-muffle-furnace-fnc-bx1200-series",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3.38,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-atmosphere-muffle-furnace-fnc-as1200-series",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.25,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-microwave-digestion-system-mds-610-t-series",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.62,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/spektroskopi",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.25,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-dry-type-plasma-thawer-ptm-1dy",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.38,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/activity/cara-menggunakan-centrifuge",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.38,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/kategori/alat-laboratorium/uji-kualitas-air",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.62,
+        "score": 10.4
+      },
+      {
+        "page": "https://arthalabs.id/activity/hasil-pengukuran-tidak-stabil-atau-berbeda-jauh",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.43,
+        "score": 9.1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-high-capacity-0-01g-precision-balance-bp-c-series",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.57,
+        "score": 9.1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-power-adjustable-ultrasonic-cleaner-usc-dp-series",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.43,
+        "score": 9.1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-illumination-chamber-icb-l-b-series",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.43,
+        "score": 9.1
+      },
+      {
+        "page": "https://arthalabs.id/artha-labs/infitek-8-vessel-microwave-digestion-system-mds-100-r8",
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3.83,
+        "score": 7.8
+      }
+    ]
+  },
+  "indexing": {
+    "latest": {
+      "date": "2026-11-23",
+      "notIndexed": 755,
+      "indexed": 238,
+      "impressions": 1
+    },
+    "sitemapFilter": {
+      "Peta Situs": "Semua halaman yang diketahui"
+    },
+    "trend": [
+      {
+        "date": "2026-09-14",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-21",
+        "notIndexed": 1,
+        "indexed": 1,
+        "impressions": 0
+      },
+      {
+        "date": "2026-09-28",
+        "notIndexed": 631,
+        "indexed": 322,
+        "impressions": 14
+      },
+      {
+        "date": "2026-10-05",
+        "notIndexed": 629,
+        "indexed": 324,
+        "impressions": 32
+      },
+      {
+        "date": "2026-10-12",
+        "notIndexed": 611,
+        "indexed": 382,
+        "impressions": 51
+      },
+      {
+        "date": "2026-10-19",
+        "notIndexed": 555,
+        "indexed": 438,
+        "impressions": 2
+      },
+      {
+        "date": "2026-10-26",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-02",
+        "notIndexed": 702,
+        "indexed": 291,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-09",
+        "notIndexed": 734,
+        "indexed": 259,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-16",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-23",
+        "notIndexed": 755,
+        "indexed": 238,
+        "impressions": 1
+      }
+    ],
+    "peakIndexed": 438,
+    "reasons": [
+      {
+        "reason": "Ditemukan - saat ini tidak diindeks",
+        "source": "Sistem Google",
+        "validation": "Belum Dimulai",
+        "pages": 472
+      },
+      {
+        "reason": "Di-crawl - saat ini tidak diindeks",
+        "source": "Sistem Google",
+        "validation": "Belum Dimulai",
+        "pages": 281
+      },
+      {
+        "reason": "Halaman dengan pengalihan",
+        "source": "Situs web",
+        "validation": "Dimulai",
+        "pages": 2
+      },
+      {
+        "reason": "Halaman alternatif dengan tag kanonis yang tepat",
+        "source": "Situs web",
+        "validation": "T/A",
+        "pages": 0
+      }
+    ]
+  },
+  "crawl": {
+    "totalRequests": 19702,
+    "activeDays": 68,
+    "avgResponseMs": 174,
+    "hosts": [
+      {
+        "host": "arthalabs.id",
+        "requests": 19393,
+        "status": "Tidak ada masalah"
+      },
+      {
+        "host": "www.arthalabs.id",
+        "requests": 309,
+        "status": "Tidak ada masalah"
+      }
+    ],
+    "responses": [
+      {
+        "label": "Oke (200)",
+        "percent": 99.13,
+        "estimatedRequests": 19531
+      },
+      {
+        "label": "Dipindahkan secara permanen (301)",
+        "percent": 0.78,
+        "estimatedRequests": 154
+      },
+      {
+        "label": "Tidak ditemukan (404)",
+        "percent": 0.08,
+        "estimatedRequests": 16
+      },
+      {
+        "label": "Halaman tidak dapat dijangkau",
+        "percent": 0.01,
+        "estimatedRequests": 2
+      },
+      {
+        "label": "robots.txt tidak tersedia",
+        "percent": 0.01,
+        "estimatedRequests": 2
+      }
+    ],
+    "fileTypes": [
+      {
+        "label": "Gambar",
+        "percent": 73.36,
+        "estimatedRequests": 14453
+      },
+      {
+        "label": "Jenis file lainnya",
+        "percent": 14,
+        "estimatedRequests": 2758
+      },
+      {
+        "label": "HTML",
+        "percent": 7.54,
+        "estimatedRequests": 1486
+      },
+      {
+        "label": "JavaScript",
+        "percent": 4.61,
+        "estimatedRequests": 908
+      },
+      {
+        "label": "CSS",
+        "percent": 0.32,
+        "estimatedRequests": 63
+      },
+      {
+        "label": "JSON",
+        "percent": 0.07,
+        "estimatedRequests": 14
+      },
+      {
+        "label": "Tidak dikenal (permintaan gagal)",
+        "percent": 0.1,
+        "estimatedRequests": 20
+      }
+    ],
+    "purposes": [
+      {
+        "label": "Penemuan",
+        "percent": 73.23,
+        "estimatedRequests": 14428
+      },
+      {
+        "label": "Refresh",
+        "percent": 26.77,
+        "estimatedRequests": 5274
+      }
+    ],
+    "googlebotTypes": [
+      {
+        "label": "Gambar",
+        "percent": 73.55,
+        "estimatedRequests": 14491
+      },
+      {
+        "label": "Desktop",
+        "percent": 14.63,
+        "estimatedRequests": 2882
+      },
+      {
+        "label": "Jenis agen lainnya",
+        "percent": 6.87,
+        "estimatedRequests": 1354
+      },
+      {
+        "label": "Ponsel cerdas",
+        "percent": 2.71,
+        "estimatedRequests": 534
+      },
+      {
+        "label": "Pemuatan aset halaman",
+        "percent": 2.13,
+        "estimatedRequests": 420
+      },
+      {
+        "label": "AdsBot",
+        "percent": 0.11,
+        "estimatedRequests": 22
+      }
+    ]
+  },
+  "targets": {
+    "note": "Target proses, bukan janji hasil. Diukur ulang hari ke-28/60/90 setelah deploy.",
+    "coreWebVitals": {
+      "lcpMs": 2500,
+      "inpMs": 200,
+      "cls": 0.1,
+      "source": "web.dev/vitals - ambang 'baik' persentil ke-75"
+    },
+    "indexing": "Rasio terindeks/diketahui naik dari baseline; antrean P0 seluruhnya INDEXED atau punya alasan tercatat."
+  }
+}
