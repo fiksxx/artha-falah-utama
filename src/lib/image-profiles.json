@@ -1,0 +1,16 @@
+{
+  "$comment": "Standar gambar Artha Labs (Desember 2026). Dipakai BERSAMA oleh scripts/optimize-images.mjs (membuat varian WebP) dan src/lib/image-loader.ts (memilih varian di browser). Ubah di satu tempat ini saja. 'match' = awalan path publik; profil pertama yang cocok dipakai. 'widths' = lebar varian (px); varian yang lebih lebar dari gambar asli dibuat selebar aslinya (tidak pernah diperbesar). Setelah mengubah file ini jalankan: npm run images:optimize",
+  "version": 1,
+  "outputDir": "_img",
+  "profiles": [
+    { "name": "produk", "match": "/images/products/", "widths": [320, 640, 960], "quality": 80 },
+    { "name": "kartu-kategori-beranda", "match": "/images/card_beranda/", "widths": [400, 800], "quality": 82 },
+    { "name": "kategori", "match": "/images/kategori/", "widths": [400, 800], "quality": 82 },
+    { "name": "logo-brand", "match": "/brands/", "widths": [160, 320], "quality": 90 },
+    { "name": "logo-brand-lama", "match": "/images/brands/", "widths": [160, 320], "quality": 90 },
+    { "name": "logo-situs", "match": "/logo", "widths": [160, 320, 480], "quality": 90 },
+    { "name": "foto-artikel", "match": "/images/activities/", "widths": [480, 960, 1600], "quality": 80 },
+    { "name": "foto-kunjungan", "match": "/images/kunjungan/", "widths": [480, 960, 1600], "quality": 80 },
+    { "name": "banner-dan-foto-lain", "match": "/", "widths": [640, 1080, 1600, 2400], "quality": 80 }
+  ]
+}

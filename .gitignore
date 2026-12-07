@@ -51,3 +51,9 @@ yarn-error.log*
 /seo-inventory.md
 *service-account*.json
 *gsc-credentials*.json
+
+# Varian gambar WebP hasil `npm run images:optimize` (dibuat ulang otomatis
+# sebelum `npm run dev` / `npm run build`; cache di .next/cache/images-optimizer)
+/public/_img/
+# Backup gambar asli (`npm run images:backup`) - simpan di luar repo bila perlu
+/image-backups/

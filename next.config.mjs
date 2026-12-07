@@ -26,8 +26,18 @@ const nextConfig = {
   poweredByHeader: false,
   compress: true,
   images: {
-    // Format modern otomatis + lazy-load bawaan next/image
-    formats: ["image/avif", "image/webp"],
+    /**
+     * Desember 2026: Image Optimization Vercel (/_next/image) DIMATIKAN.
+     * Kuota "Image Optimization - Transformations" habis (5.000/5.000) karena
+     * ±2.400 foto produk x banyak lebar x 2 format diproses di Vercel.
+     * Sekarang varian WebP dibuat lokal sebelum build oleh
+     * scripts/optimize-images.mjs (Sharp) ke public/_img/, dan loader kustom
+     * di bawah hanya memilih varian yang sesuai -> 0 transformasi Vercel.
+     * next/image tetap dipakai (srcset/sizes, lazy-load, priority, pencegah
+     * layout shift). Standar ukuran: src/lib/image-profiles.json.
+     */
+    loader: "custom",
+    loaderFile: "./src/lib/image-loader.ts",
     deviceSizes: [375, 640, 768, 1024, 1280, 1440, 1920],
     imageSizes: [96, 128, 256, 384],
   },
