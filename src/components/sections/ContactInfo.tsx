@@ -8,7 +8,7 @@ import {
   PhoneIcon,
   WhatsappIcon,
 } from "@/components/ui/icons";
-import { siteConfig, socialLinks } from "@/lib/site";
+import { officeLocations, siteConfig, socialLinks } from "@/lib/site";
 import type { SocialIcon } from "@/types";
 
 const socialIconMap: Record<SocialIcon, typeof MailIcon> = {
@@ -32,19 +32,18 @@ export function ContactInfo() {
         Informasi kontak
       </h2>
       <ul className="mt-8 divide-y divide-line border-y border-line text-sm">
-        <li className="flex gap-3 py-4">
-          <MapPinIcon className="mt-0.5 shrink-0 text-brand-600" />
-          <div>
-            <p className="font-medium text-ink-muted">Alamat kantor</p>
-            <address className="mt-1 text-base not-italic leading-relaxed text-ink">
-              {contact.addressLines.map((line) => (
-                <span key={line} className="block">
-                  {line}
-                </span>
-              ))}
-            </address>
-          </div>
-        </li>
+        {/* Alamat kantor (Des 2026): pusat Parepare + cabang Bandung, berlabel.
+            Tautan peta ada di section "Lokasi kantor" halaman Kontak.
+            Satu sumber: officeLocations (lib/site.ts). */}
+        {officeLocations.map((office) => (
+          <li key={office.id} className="flex gap-3 py-4">
+            <MapPinIcon className="mt-0.5 shrink-0 text-brand-600" />
+            <div>
+              <p className="font-medium text-ink-muted">{office.label}</p>
+              <address className="mt-1 text-base not-italic leading-relaxed text-ink">{office.address}</address>
+            </div>
+          </li>
+        ))}
 
         <li className="flex gap-3 py-4">
           <MailIcon className="mt-0.5 shrink-0 text-brand-600" />
@@ -121,7 +120,7 @@ export function ContactInfo() {
   );
 }
 
-/** Embed Google Maps */
+/** Embed Google Maps - tempat kantor pusat Parepare (cabang Bandung: tautan Google Maps di section Lokasi kantor). */
 export function MapEmbed() {
   const src =
     process.env.NEXT_PUBLIC_MAPS_EMBED_SRC ||
@@ -132,7 +131,7 @@ export function MapEmbed() {
     <div className="overflow-hidden rounded-xl border border-line">
       <iframe
         src={src}
-        title={`Peta lokasi ${siteConfig.name}`}
+        title={`Peta ${siteConfig.name} - Kantor Pusat Parepare`}
         width="100%"
         height="420"
         loading="lazy"

@@ -292,7 +292,7 @@ export default async function ActivityDetailPage({ params }: ActivityPageProps) 
       {related.length > 0 ? (
         <Section tone="muted" width="wide" spacing="sm">
           <SectionHeading title="Informasi lainnya" as="h2" />
-          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid-cards mt-8 [--card-min:18rem]">
             {related.map((item) => (
               <li key={item.id} className="h-full">
                 <ActivityCard activity={item} />

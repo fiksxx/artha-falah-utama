@@ -45,24 +45,30 @@ const websiteJsonLd = {
 };
 
 /**
- * Halaman About.
+ * BERANDA (Desember 2026)
+ * =======================
  *
- * Susunan sejak Tahap R2 (redesign beranda):
+ * Sebelumnya halaman "/" sekaligus menjadi "Tentang Kami". Kini keduanya
+ * dipisah: "/" = Beranda (halaman utama), profil lengkap di /tentang-kami.
+ * URL "/" tidak berubah, jadi sinyal SEO beranda tetap.
  *
- *   1. Hero              : perkenalan + foto gedung (struktur tidak diubah)
- *   2. Brand Mitra       : marquee logo (tidak diubah)
- *   3. Kategori          : dua panel kategori katalog + lini bisnis ringkas
- *   4. Dari katalog      : 4 produk pertama urutan katalog
- *   5. Testimoni         : hanya tampil bila datanya ada
- *   6. Panduan           : 1 tulisan utama + daftar tulisan terbaru
- *   7. Pita ajakan       : menuju halaman Kontak / WhatsApp
- *   8. Footer            : dirender global di layout.tsx
+ * Revisi 4 Des 2026: section "Tentang Artha Labs" dan "Mengapa Artha Labs"
+ * dihapus (profil cukup di /tentang-kami). Revisi lanjutan 4 Des: brand
+ * pindah ke antara hero dan Kategori Produk, Aktivitas & Artikel dikembalikan,
+ * pita ajakan dibuat terpusat dengan ruang sendiri.
  *
- * Section di bawah hero muncul halus saat masuk layar lewat komponen `Reveal`
- * (lihat catatan di components/ui/Reveal.tsx: isi tidak pernah tersembunyi di
- * HTML dari server).
+ *   1. Hero ("Distributor Alat Laboratorium dan Reagen") : teks + carousel foto + 2 tombol kategori
+ *   2. Brand yang kami sediakan : marquee logo brand (-> /brand/<slug>)
+ *   3. Kartu kategori           : grid asimetris (CategoryBento) -> landing page kategori,
+ *                                 langsung di bawah brand (tanpa judul & tanpa
+ *                                 "Jenis alat populer" sejak revisi 4 Des sore)
+ *   4. Produk dari katalog      : produk aktif urutan katalog
+ *   5. Aktivitas & Artikel      : kegiatan + tulisan terbaru (-> /activity/<slug>)
+ *   6. Testimoni                : hanya tampil bila datanya ada (saat ini kosong)
+ *   7. Pita ajakan (terpusat)   : Kontak / WhatsApp
+ *   8. Footer                   : dirender global di layout.tsx
  */
-export default function AboutPage() {
+export default function HomePage() {
   return (
     <>
       <script
@@ -70,23 +76,17 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: jsonLdScript(websiteJsonLd) }}
       />
 
-      {/* 1. Hero / Company Introduction */}
       <HomeHero />
 
-      {/* 2. Brand Mitra Artha Labs - daftar brand yang sama dengan halaman Artha Labs */}
-      <BrandMarquee
-        title="Brand yang kami sediakan"
-        headingId="brand-marquee-about"
-        className="py-7 lg:py-8"
-      />
+      {/* Revisi X (7 Des): latar putih & jarak atas-bawah diatur di BrandMarquee. */}
+      <BrandMarquee title="Brand yang kami sediakan" headingId="brand-marquee-home" />
 
-      {/* 3. Kategori katalog + lini bisnis - teks dari category-pages.ts & about.ts */}
       <HomeCategories />
 
-      {/* 4. Cuplikan katalog */}
       <HomeCatalogRow />
 
-      {/* 5. Testimoni Pelanggan - data di lib/data/testimonials.ts (saat ini dummy) */}
+      <HomeGuides />
+
       {testimonials.length > 0 ? (
         <Section id="testimoni" tone="soft" spacing="sm" width="wide">
           <SectionHeading
@@ -99,11 +99,7 @@ export default function AboutPage() {
         </Section>
       ) : null}
 
-      {/* 6. Tulisan terbaru (menggantikan carousel Activity) */}
-      <HomeGuides />
-
-      {/* 7. Pita ajakan */}
-      <CtaBand />
+      <CtaBand layout="center" />
     </>
   );
 }

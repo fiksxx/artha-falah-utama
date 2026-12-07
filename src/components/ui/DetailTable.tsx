@@ -19,7 +19,7 @@ export function DetailTable({
 
   return (
     <div className="scrollbar-soft overflow-x-auto overflow-y-hidden rounded-xl border border-line bg-surface">
-      <table className="w-full min-w-[20rem] table-fixed border-collapse text-left text-sm">
+      <table className="w-full min-w-[16rem] table-fixed border-collapse text-left text-sm">
         {caption ? <caption className="sr-only">{caption}</caption> : null}
         <thead>
           <tr className="bg-surface-muted text-ink">

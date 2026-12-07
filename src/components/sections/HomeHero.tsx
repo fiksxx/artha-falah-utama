@@ -1,50 +1,112 @@
-import Image from "next/image";
+import Link from "next/link";
 
 import { Container } from "@/components/layout/Container";
-import { Button } from "@/components/ui/Button";
-import { COMPANY_PHOTO } from "@/lib/images";
+import { ArrowRightIcon } from "@/components/ui/icons";
 import { siteConfig } from "@/lib/site";
 
+import { HeroCarousel, type HeroSlide } from "./HeroCarousel";
+
 /**
- * Hero halaman About - full-bleed, foto tampak depan gedung perusahaan.
+ * Hero halaman Beranda - slideshow foto penuh (kiri sampai kanan) dengan teks
+ * rata tengah di atasnya.
  *
- * Susunan lapisan (bawah ke atas):
- *  1. next/image `fill` + object-cover -> foto memenuhi SELURUH area hero
- *  2. .hero-scrim                      -> dua lapis gradient gelap (globals.css)
- *  3. Konten teks                      -> putih dengan aksen hijau Artha Labs
+ * Riwayat singkat (Desember 2026):
+ *   VII  - teks kiri + foto kanan (mengikuti referensi), carousel dengan tombol.
+ *   VIII - foto hanya berganti otomatis, agak transparan.
+ *   IX   - foto memenuhi seluruh lebar hero, copywriting di tengah.
+ *   X    - hero diringkas (teks kiri + kartu foto kanan), tombol CTA baru.
+ *   XI   - (7 Des, permintaan pemilik) tata letak IX DIKEMBALIKAN: foto penuh,
+ *          teks di tengah, tinggi & lapisan terang sama seperti IX. Yang
+ *          dipertahankan dari X: desain tombol CTA dan tombol Sebelumnya/
+ *          Berikutnya + titik (kini pil kecil di bawah-tengah foto).
  *
- * Catatan teknis:
- * - `priority` dipakai karena foto ini adalah elemen LCP halaman depan.
- * - Animasi masuk memakai keyframe `fade-up` bawaan Tailwind dengan delay
- *   bertingkat. `.hero-zoom` memberi zoom-out 24 detik sekali jalan supaya
- *   terasa hidup tanpa mengganggu. Keduanya mati otomatis pada
- *   prefers-reduced-motion (diatur di globals.css).
- * - MENGGANTI FOTO: timpa file `public/images/about/building.png` dengan foto
- *   asli (rasio 16:9, minimal 2000px lebar). Tidak ada kode yang perlu diubah.
+ * Keterbacaan teks di atas foto (sama seperti IX): lapisan putih merata 70%
+ * di ponsel / 45% mulai 768 px, plus cahaya putih elips di tengah mulai
+ * 768 px. Eyebrow brand-900, paragraf ink. Kontras diuji dari piksel foto.
+ *
+ * Foto (urutan sesuai permintaan pemilik, file tidak diubah sama sekali):
+ *   1. /images/beranda-first-section-1.png (1150x639)
+ *   2. /images/beranda-first-section-2.png (1154x665)
+ *   3. /images/beranda-first-section-3.jpg (2400x1286) - berkas aslinya .jpg
+ * `position*` hanya mengatur titik fokus crop (object-position).
+ *
+ * `.hero-scrim` / `.hero-zoom` tetap ada di globals.css (dipakai PageHero dan
+ * CollectionView).
  */
+const HERO_SLIDES: HeroSlide[] = [
+  {
+    src: "/images/beranda-first-section-1.png",
+    alt: "Kunjungan ke ruang pamer produsen alat laboratorium, pengunjung melihat instrumen yang dipajang di meja",
+    position: "34% 30%",
+    positionWide: "50% 20%",
+  },
+  {
+    src: "/images/beranda-first-section-2.png",
+    alt: "Peserta kunjungan melihat biosafety cabinet di ruang pamer produsen alat laboratorium",
+    position: "52% 30%",
+    positionWide: "50% 25%",
+  },
+  {
+    src: "/images/beranda-first-section-3.jpg",
+    alt: "Ilustrasi gedung CV Artha Falah Utama, distributor alat dan bahan laboratorium",
+    // Papan nama gedung tidak ditaruh tepat di belakang judul: di ponsel bagian
+    // tengah gedung (pintu masuk) yang tampil, di layar lebar papan nama naik
+    // ke atas eyebrow (crop dari langit, bukan dari gedung).
+    position: "38% 50%",
+    positionWide: "50% 100%",
+  },
+];
+
+/** Cahaya putih elips di tengah hero, di belakang teks (>= 768 px). */
+const CENTER_GLOW =
+  "radial-gradient(ellipse 62% 72% at 50% 50%, rgb(var(--color-surface) / 0.82) 0%, rgb(var(--color-surface) / 0.6) 55%, rgb(var(--color-surface) / 0) 100%)";
+
+/**
+ * Tombol CTA hero (revisi X).
+ *   - Ukuran sama: tinggi 48 px, padding 24 px, teks 15 px semibold, sudut 16 px (rounded-xl).
+ *     Kedua tombol selalu sama lebar (grid kolom setara), teks tidak patah baris.
+ *     (Desain tombol revisi X dipertahankan di revisi XI.)
+ *   - Primary "Lihat Alat Laboratorium": hijau brand-600 (lebih segar dari
+ *     brand-700), teks putih 5,6:1; hover brand-700.
+ *   - Secondary "Lihat Reagen": outline - latar putih, garis & teks hijau;
+ *     hover latar hijau sangat muda. Teks brand-700 di atas putih 7,7:1.
+ *   - Panah kecil bergeser 2 px saat hover; fokus keyboard: cincin hijau.
+ *   - Transisi hanya warna & bayangan (200 ms); mati pada reduced motion.
+ */
+const ctaBase =
+  "group/cta inline-flex h-12 w-full items-center whitespace-nowrap justify-center gap-2 rounded-xl px-6 text-[0.9375rem] font-semibold tracking-[-0.005em] outline-none transition-[background-color,border-color,color,box-shadow] duration-200 ease-smooth focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 focus-visible:ring-offset-surface motion-reduce:transition-none";
+const ctaPrimary = `${ctaBase} bg-brand-600 text-white shadow-[0_6px_16px_-8px_rgb(var(--color-brand-700)/0.55)] hover:bg-brand-700 hover:shadow-[0_8px_20px_-8px_rgb(var(--color-brand-700)/0.6)] active:bg-brand-800`;
+const ctaSecondary = `${ctaBase} border-[1.5px] border-brand-600/70 bg-surface text-brand-700 hover:border-brand-600 hover:bg-brand-50 active:bg-brand-100`;
+const ctaArrow =
+  "shrink-0 transition-transform duration-200 ease-smooth group-hover/cta:translate-x-0.5 motion-reduce:transform-none";
+
 export function HomeHero() {
   return (
-    <section className="relative isolate flex items-center overflow-hidden bg-brand-950 text-white">
-      {/* Lapis 1 - foto gedung. alt kosong: dekoratif, pesannya sudah ada di teks. */}
-      <Image
-        src={COMPANY_PHOTO}
-        alt=""
-        fill
-        priority
+    <section className="relative isolate overflow-hidden bg-surface">
+      {/* Foto penuh di belakang teks. */}
+      <HeroCarousel
+        slides={HERO_SLIDES}
+        label="Foto Artha Labs"
         sizes="100vw"
-        className="hero-zoom -z-20 object-cover object-center"
-      />
+        className="absolute inset-0"
+        viewportClassName="h-full w-full"
+        controlsClassName="bottom-3 sm:bottom-4"
+      >
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-[15] bg-surface/70 md:bg-surface/45" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-[15] hidden md:block"
+          style={{ backgroundImage: CENTER_GLOW }}
+        />
+      </HeroCarousel>
 
-      {/* Lapis 2 - dark overlay bertingkat, menjaga kontras teks di semua ukuran */}
-      <div aria-hidden="true" className="hero-scrim absolute inset-0 -z-10" />
-
-      {/* Garis emas tipis sebagai transisi elegan ke section berikutnya */}
-      <div aria-hidden="true" className="divider-gold absolute inset-x-0 bottom-0 z-10 h-px" />
-
-      <Container width="wide" className="relative py-12 lg:py-[4.5rem]">
-        {/* Tahap R2: area teks dilebarkan agar judul memakai ruang horizontal (2 baris di desktop). */}
-        <div className="max-w-5xl">
-          <p className="flex animate-fade-up items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-accent-300">
+      <Container
+        width="wide"
+        className="relative flex min-h-[clamp(30rem,62vw,34rem)] items-center justify-center md:min-h-[clamp(30rem,45vw,52rem)]"
+      >
+        {/* pb lebih besar dari pt: ruang untuk pil kontrol carousel di bawah-tengah. */}
+        <div className="mx-auto max-w-[48rem] pb-[5.5rem] pt-14 text-center sm:pb-24 sm:pt-16">
+          <p className="flex animate-fade-up items-center justify-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-brand-900">
             <span
               aria-hidden="true"
               className="inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-accent-400"
@@ -52,32 +114,27 @@ export function HomeHero() {
             {siteConfig.shortName}
           </p>
 
-          {/* Judul memakai skala `display-lg` yang sama dengan header halaman lain,
-              bukan ukuran lepas - supaya tipografi seluruh situs tetap satu sistem.
-              SEO (Nov 2026): H1 menyebut jenis bisnis secara langsung; kalimat
-              "Solusi terintegrasi ..." dipertahankan sebagai pembuka paragraf. */}
-          <h1 className="mt-5 max-w-[50rem] animate-fade-up text-[clamp(1.75rem,1.15rem+1.95vw,2.75rem)] leading-[1.12] tracking-[-0.022em] text-white [animation-delay:90ms]">
-            Supplier <span className="text-brand-300">Alat Laboratorium, Reagen, dan Alat Kesehatan</span>
+          {/* SEO (Nov 2026): H1 menyebut jenis bisnis secara langsung. */}
+          <h1 className="mx-auto mt-4 max-w-[44rem] animate-fade-up text-balance text-[clamp(2rem,1rem+2.6vw,3.75rem)] font-semibold leading-[1.08] tracking-[-0.025em] text-brand-950 [animation-delay:90ms]">
+            Distributor <span className="text-brand-700">Alat Laboratorium dan Reagen</span>
           </h1>
 
-          <span
-            aria-hidden="true"
-            className="mt-6 block h-[3px] w-12 animate-fade-up rounded-full bg-accent-400 [animation-delay:150ms]"
-          />
-
-          <p className="mt-6 max-w-[42rem] animate-fade-up text-base leading-[1.65] text-white/85 [animation-delay:200ms] lg:text-[1.0625rem]">
-            Solusi terintegrasi kebutuhan alat, reagen, dan bahan laboratorium presisi. Melalui
-            Artha Labs, kami menyediakan reagen, instrumen laboratorium, dan alat kesehatan dari
-            brand mitra, beserta dokumen pendukung, bantuan instalasi, dan layanan purna jual.
+          <p className="mx-auto mt-5 max-w-[40rem] animate-fade-up text-base leading-[1.65] text-ink [animation-delay:160ms] md:text-[1.0625rem]">
+            Artha Labs adalah penyedia reagen, alat laboratorium, dan instrumen laboratorium dari
+            {" "}CV Artha Falah Utama. Telusuri produk per kategori dan brand, lihat spesifikasi
+            produk, lalu kirim permintaan penawaran sesuai kebutuhan laboratorium Anda.
           </p>
 
-          <div className="mt-8 flex animate-fade-up flex-wrap gap-3 [animation-delay:280ms]">
-            <Button href="/artha-labs" variant="accent" size="lg">
-              Lihat Katalog Produk
-            </Button>
-            <Button href="/contact" variant="inverted" size="lg">
-              Hubungi Kami
-            </Button>
+          {/* < 640 px: bertumpuk selebar konten (mudah ditekan). >= 640 px: 2 kolom sama lebar. */}
+          <div className="mx-auto mt-8 grid w-full max-w-[22rem] animate-fade-up gap-3 [animation-delay:240ms] sm:w-fit sm:max-w-none sm:grid-cols-2">
+            <Link href="/alat-laboratorium" className={ctaPrimary}>
+              Lihat Alat Laboratorium
+              <ArrowRightIcon width={16} height={16} className={ctaArrow} />
+            </Link>
+            <Link href="/reagen" className={ctaSecondary}>
+              Lihat Reagen
+              <ArrowRightIcon width={16} height={16} className={ctaArrow} />
+            </Link>
           </div>
         </div>
       </Container>

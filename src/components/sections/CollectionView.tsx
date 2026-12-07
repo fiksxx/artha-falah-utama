@@ -1,62 +1,66 @@
-import Link from "next/link";
+import Image from "next/image";
 
 import { WhatsappLink } from "@/components/analytics/WhatsappLink";
 import { Container } from "@/components/layout/Container";
+import { CollectionCatalog } from "@/components/sections/CollectionCatalog";
+import { CollectionNavMenu, CollectionSidebar } from "@/components/sections/CollectionNav";
 import { ProductCard } from "@/components/sections/ProductCard";
-import { RelatedGuides } from "@/components/sections/RelatedGuides";
 import { Breadcrumb, type BreadcrumbItem } from "@/components/ui/Breadcrumb";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Pagination } from "@/components/ui/Pagination";
-import { Section, SectionHeading } from "@/components/ui/Section";
+import { Section } from "@/components/ui/Section";
 import { MailIcon, WhatsappIcon } from "@/components/ui/icons";
-import { getGuidesForProducts } from "@/lib/data/article-catalog-links";
 import {
   BRAND_INDEX_PATH,
   COLLECTION_PAGE_SIZE,
   type Collection,
-  brandLinksWithin,
-  brandSubcategoryLinks,
-  childCollectionsOf,
+  collectionFacets,
   collectionPageCount,
   collectionPageItems,
   collectionPagePath,
-  refinementsOf,
 } from "@/lib/data/collections";
 import { absoluteUrl, itemListJsonLd, jsonLdScript, pageJsonLd } from "@/lib/seo";
 import { productPath } from "@/lib/seo-product";
 import { siteConfig } from "@/lib/site";
-import { cn } from "@/lib/utils";
 
 /**
  * LANDING PAGE KOLEKSI PRODUK
  * ===========================
  *
- * Dipakai halaman kategori, subkategori, jenis produk, dan brand (lihat
- * lib/data/collections.ts). Komponen server murni: tidak menambah JavaScript
- * di browser selain yang sudah dipakai kartu produk.
+ * Template TUNGGAL untuk semua halaman kategori, subkategori, jenis produk,
+ * dan brand (lihat lib/data/collections.ts). Yang berbeda antar-halaman hanya
+ * data koleksinya (URL, judul, deskripsi, produk, metadata, breadcrumb).
  *
- *   Breadcrumb -> H1 + pengantar (halaman 1) -> tautan penyaring
- *   -> grid kartu produk (ProductCard yang sama dengan katalog)
- *   -> paginasi <a href> asli -> panduan terkait -> ajakan penawaran
+ *   Katalog Produk Artha Labs (langsung di bagian atas halaman):
+ *     pita hijau ringkas: breadcrumb, label, H1 (tanpa deskripsi & pemilih kategori)
+ *     kartu alat (cari + filter + urutan) yang menumpang di tepi bawah pita
+ *     navigasi kategori + subkategori + jenis alat (NAVIGASI, URL berbeda; tanpa "Semua")
+ *     pencarian + urutan + filter Brand / Jenis Produk / Ketersediaan (DI DALAM halaman)
+ *     grid kartu produk server + paginasi <a href> asli (bisa dirayapi)
+ *   -> ajakan penawaran
  *
- * Pencarian & filter lengkap tetap di katalog /artha-labs; tombol "Saring di
- * katalog" membukanya dalam keadaan sudah tersaring ke koleksi ini.
+ * Revisi 4 Des 2026 (malam): pita atas memakai foto latar + lapisan gelap
+ * seperti hero halaman Aktivitas; section "Panduan terkait <kategori>"
+ * dihapus dari halaman katalog (artikelnya tetap ada di /activity).
+ *
+ * Revisi UI 4 Des 2026: section pengantar panjang (paragraf, jumlah produk,
+ * daftar brand, "Jenis alat populer") dihapus atas permintaan pemilik.
+ *
+ * Revisi 4 Des 2026: katalog gabungan /artha-labs dihapus (dialihkan ke
+ * /alat-laboratorium), sehingga tidak ada lagi tombol "Saring di katalog".
  */
 
-const KIND_LABEL: Record<Collection["kind"], string> = {
-  category: "Kategori produk",
-  subcategory: "Subkategori produk",
-  type: "Jenis produk",
-  brand: "Brand",
-};
-
-const chipClass =
-  "inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-line bg-surface px-3.5 text-sm font-medium text-ink-muted transition-colors duration-200 ease-smooth hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700";
+/**
+ * Foto latar pita katalog: foto ruang pamer Artha Falah Utama yang juga dipakai
+ * hero Aktivitas (public/images/artha-labs-hero.png), dikonversi ke WebP
+ * (1024 x 549 px, ±70 KB, dari PNG 782 KB). next/image menyajikan
+ * AVIF/WebP sesuai lebar layar.
+ */
+const CATALOG_HERO_IMAGE = "/images/katalog-hero.webp";
 
 function breadcrumbFor(collection: Collection, page: number): BreadcrumbItem[] {
   const items: BreadcrumbItem[] = [
     { label: "Beranda", href: "/" },
-    { label: "Artha Labs", href: "/artha-labs" },
   ];
 
   if (collection.kind === "brand") {
@@ -80,53 +84,12 @@ function breadcrumbFor(collection: Collection, page: number): BreadcrumbItem[] {
   return items;
 }
 
-function ChipGroup({
-  title,
-  links,
-  nofollow = false,
-}: {
-  title: string;
-  links: Array<{ label: string; href: string; count: number }>;
-  /** true untuk tautan ke katalog tersaring (URL ber-parameter, canonical /artha-labs). */
-  nofollow?: boolean;
-}) {
-  if (links.length === 0) return null;
-  return (
-    <div>
-      <h2 className="text-[0.9375rem] font-semibold text-ink">{title}</h2>
-      <ul className="mt-3 flex flex-wrap gap-2">
-        {links.map((link) => (
-          <li key={link.href}>
-            <Link href={link.href} rel={nofollow ? "nofollow" : undefined} className={chipClass}>
-              {link.label}
-              <span className="font-mono text-[0.8125rem] text-ink-subtle">{link.count}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
 export function CollectionView({ collection, page }: { collection: Collection; page: number }) {
   const pageCount = collectionPageCount(collection);
   const items = collectionPageItems(collection, page);
   const offset = (page - 1) * COLLECTION_PAGE_SIZE;
   const total = collection.products.length;
-  const isFirstPage = page === 1;
   const currentPath = collectionPagePath(collection, page);
-
-  const toLinks = (list: Collection[]) =>
-    list.map((item) => ({ label: item.label, href: item.path, count: item.products.length }));
-
-  const refinements = toLinks(refinementsOf(collection));
-  const popularTypes =
-    collection.kind === "category" && collection.category
-      ? toLinks(childCollectionsOf(collection.category.slug).filter((item) => item.kind === "type" && item.indexable))
-      : [];
-  const brandLinks = brandLinksWithin(collection);
-  const brandCategoryLinks = brandSubcategoryLinks(collection);
-  const guides = isFirstPage ? getGuidesForProducts(collection.products) : [];
 
   const whatsappMessage = `Halo Artha Labs, saya ingin meminta penawaran untuk ${collection.label}. Halaman: ${absoluteUrl(collection.path)}`;
   const whatsappHref = `https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
@@ -154,100 +117,74 @@ export function CollectionView({ collection, page }: { collection: Collection; p
         />
       ))}
 
-      <section className="border-b border-line bg-surface">
-        <Container width="wide" className="py-8 lg:py-12">
-          <Breadcrumb items={breadcrumbFor(collection, page)} />
+      {/* KATALOG PRODUK ARTHA LABS (revisi UI 4 Des 2026)
+          1. Pita atas ringkas: breadcrumb, label, dan H1 di atas foto latar
+             (CATALOG_HERO_IMAGE) dengan lapisan gelap `hero-scrim` - pendekatan
+             yang sama dengan hero halaman Aktivitas, ditambah lapisan tipis
+             `bg-brand-950/15` karena pita ini lebih pendek (teks lebih dekat
+             ke bagian foto yang terang). Tanpa animasi zoom.
+          2. Kartu alat (cari, filter, urutan) MENUMPANG di tepi bawah pita.
+          3. Navigasi kategori & subkategori (sidebar / dropdown) + hasil + paginasi.
+          Kategori = navigasi halaman (URL berbeda), filter = penyempit di dalam
+          halaman ini (CollectionCatalog). Meta description, canonical, dan
+          structured data tidak berubah. */}
+      <section id="katalog" className="bg-surface pb-[3.25rem] lg:pb-20">
+        <div className="relative isolate overflow-hidden bg-brand-950 text-white">
+          {/* Dekoratif: alt kosong. `fill` + object-cover = tanpa distorsi; tinggi
+              pita ditentukan isi teks sehingga tidak ada pergeseran layout. */}
+          <Image
+            src={CATALOG_HERO_IMAGE}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="-z-20 object-cover object-[74%_40%] sm:object-[center_42%]"
+          />
+          <div aria-hidden="true" className="hero-scrim absolute inset-0 -z-10" />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-brand-950/15" />
 
-          <p className="mt-5 text-[0.9375rem] font-semibold text-brand-700">
-            {KIND_LABEL[collection.kind]}
-          </p>
-          <h1 className="mt-2 max-w-4xl text-[clamp(1.75rem,1.1rem+2.2vw,2.75rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-ink">
-            {collection.heading}
-          </h1>
-
-          {isFirstPage ? (
-            <div className="mt-5 max-w-content space-y-3">
-              {collection.intro.map((paragraph) => (
-                <p key={paragraph} className="text-base leading-relaxed text-ink-muted">
-                  {paragraph}
-                </p>
-              ))}
-            </div>
-          ) : (
-            <p className="mt-4 text-base text-ink-muted">
-              Halaman {page} dari {pageCount}.{" "}
-              <Link href={collection.path} className="font-semibold text-brand-700 underline-offset-4 hover:underline">
-                Kembali ke halaman pertama
-              </Link>
+          <Container width="full" className="pb-[4.5rem] pt-5 sm:pb-[5rem] lg:pb-[5.5rem] lg:pt-7">
+            <Breadcrumb tone="invert" items={breadcrumbFor(collection, page)} />
+            <p className="mt-4 flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-accent-300 lg:mt-5">
+              <span aria-hidden="true" className="inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-accent-400" />
+              Katalog Produk Artha Labs
             </p>
-          )}
+            <h1 className="mt-2.5 text-balance text-[clamp(1.75rem,0.9rem+2.1vw,2.75rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-white [text-shadow:0_1px_18px_rgb(var(--color-brand-950)/0.45)]">
+              {collection.heading}
+            </h1>
+          </Container>
+        </div>
 
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Button href="/contact" size="lg">
-              <MailIcon aria-hidden="true" width={18} height={18} />
-              Minta Penawaran
-            </Button>
-            <Link
-              href={collection.catalogHref}
-              rel="nofollow"
-              className={buttonClasses("secondary", "lg")}
-            >
-              Saring di katalog
-            </Link>
-          </div>
+        <Container width="full" className="relative z-10 -mt-12 sm:-mt-14">
+          <CollectionCatalog
+            scope={collection.scope}
+            facets={collectionFacets(collection)}
+            label={collection.label}
+            showBrandFilter={collection.kind !== "brand"}
+            pageInfo={{ from: offset + 1, to: offset + items.length, total }}
+            sidebar={<CollectionSidebar collection={collection} />}
+            mobileNav={<CollectionNavMenu collection={collection} />}
+          >
+            <ul className="grid-cards [--card-min:min(100%,15rem)]">
+              {items.map((product, index) => (
+                <li key={product.id} className="h-full">
+                  <ProductCard product={product} eager={index < 2} />
+                </li>
+              ))}
+            </ul>
 
-          {refinements.length > 0 || popularTypes.length > 0 || brandLinks.length > 0 || brandCategoryLinks.length > 0 ? (
-            <div className="mt-8 space-y-6 border-t border-line pt-6">
-              <ChipGroup
-                title={collection.kind === "category" ? "Subkategori" : "Jenis terkait"}
-                links={refinements}
-              />
-              <ChipGroup title="Jenis alat populer" links={popularTypes} />
-              <ChipGroup title="Saring per brand" links={brandLinks} nofollow />
-              <ChipGroup title={`Produk ${collection.label} per subkategori`} links={brandCategoryLinks} nofollow />
-            </div>
-          ) : null}
+            <Pagination
+              page={page}
+              pageCount={pageCount}
+              hrefFor={(value) => collectionPagePath(collection, value)}
+              label={`Halaman ${collection.label}`}
+              className="mt-10"
+            />
+          </CollectionCatalog>
         </Container>
       </section>
 
-      <Section width="wide" spacing="sm">
-        <p aria-live="polite" className="text-[0.9375rem] text-ink-muted">
-          Menampilkan{" "}
-          <span className="font-semibold text-ink">
-            {offset + 1}–{offset + items.length}
-          </span>{" "}
-          dari {total} produk
-        </p>
-
-        <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {items.map((product, index) => (
-            <li key={product.id} className="h-full">
-              <ProductCard
-                product={product}
-                eager={index < 2}
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-              />
-            </li>
-          ))}
-        </ul>
-
-        <Pagination
-          page={page}
-          pageCount={pageCount}
-          hrefFor={(value) => collectionPagePath(collection, value)}
-          label={`Halaman ${collection.label}`}
-          className="mt-10"
-        />
-      </Section>
-
-      {guides.length > 0 ? (
-        <Section width="wide" spacing="sm" className="border-t border-line">
-          <SectionHeading title="Panduan terkait" />
-          <RelatedGuides guides={guides} className="mt-6 max-w-4xl" />
-        </Section>
-      ) : null}
-
-      <Section width="wide" spacing="sm" className={cn(guides.length === 0 && "pt-0")}>
+      <Section width="full" spacing="sm" className="pt-0 lg:pt-0">
         <div className="flex flex-col gap-4 rounded-xl border border-line bg-surface-muted p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>
             <h2 className="text-xl font-semibold text-ink">Butuh penawaran {collection.label}?</h2>

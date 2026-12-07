@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 
 import { ProductViewTracker } from "@/components/analytics/ProductViewTracker";
 import { WhatsappLink } from "@/components/analytics/WhatsappLink";
+import { FloatingWhatsappContext } from "@/components/layout/FloatingWhatsapp";
 import { ProductCard } from "@/components/sections/ProductCard";
 import { ProductHeader } from "@/components/sections/ProductHeader";
 import { ProductTabs, type ProductTab } from "@/components/sections/ProductTabs";
@@ -17,7 +18,7 @@ import { getGuidesForProduct } from "@/lib/data/article-catalog-links";
 import { getProductCategoryTrail } from "@/lib/data/category-pages";
 import { getSeriesComparison, getSeriesSiblings } from "@/lib/data/product-series";
 import { getProductBySlug, getRelatedProducts, products } from "@/lib/data/products";
-import { quoteHref, whatsappQuoteHref, whatsappQuoteMessage } from "@/lib/quote";
+import { quoteHref, whatsappInquiryMessage, whatsappQuoteHref, whatsappQuoteMessage } from "@/lib/quote";
 import { absoluteUrl, createPageMetadata, jsonLdScript } from "@/lib/seo";
 import {
   productJsonLd,
@@ -26,6 +27,7 @@ import {
   productTitle,
 } from "@/lib/seo-product";
 import { siteConfig } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 type ProductPageProps = {
   params: Promise<{ slug: string }>;
@@ -104,7 +106,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
   const hasHighlights = highlights.length > 0;
   const detailPanel = (
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-      <div className={hasHighlights ? "lg:col-span-8" : "lg:col-span-12"}>
+      <div className={cn("min-w-0", hasHighlights ? "lg:col-span-8" : "lg:col-span-12")}>
         {paragraphs.length > 0 ? (
           <div className="max-w-content space-y-4">
             {/* TODO: ganti dengan konten asli */}
@@ -147,7 +149,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       </div>
 
       {hasHighlights ? (
-        <aside className="lg:col-span-4">
+        <aside className="min-w-0 lg:col-span-4">
           <div className="rounded-xl border border-line bg-surface-muted p-6">
             <h4 className="text-base font-semibold text-ink">
               Poin Penting
@@ -173,7 +175,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
   const additionalPanel = hasAdditional ? (
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
       {packaging.length > 0 ? (
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <h3 className="text-heading font-semibold text-ink">Informasi packaging</h3>
           <p className="mt-2 text-sm leading-relaxed text-ink-muted">
             Rincian isi kemasan, dimensi, dan bobot pengiriman produk ini.
@@ -190,7 +192,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       ) : null}
 
       {additionalGroups.length > 0 ? (
-        <div className={packaging.length > 0 ? "space-y-6 lg:col-span-5" : "space-y-6 lg:col-span-8"}>
+        <div className={packaging.length > 0 ? "min-w-0 space-y-6 lg:col-span-5" : "min-w-0 space-y-6 lg:col-span-8"}>
           {additionalGroups.map((group) => (
             <div key={group.id} className="rounded-xl border border-line bg-surface p-6">
               <h3 className="text-base font-semibold text-ink">{group.title}</h3>
@@ -255,6 +257,17 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           item_category2: product.subcategory,
           item_category3: product.productType,
         }}
+      />
+
+      {/* Tombol WhatsApp mengambang (layout.tsx) memakai pesan berisi produk ini. */}
+      <FloatingWhatsappContext
+        itemId={product.id}
+        message={whatsappInquiryMessage({
+          name: product.name,
+          brand: product.brand,
+          model: product.model,
+          productUrl,
+        })}
       />
 
       <ProductHeader product={product} />
@@ -329,7 +342,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       {relatedProducts.length > 0 ? (
         <Section tone="muted" width="wide" spacing="sm">
           <SectionHeading title="Produk Terkait" />
-          <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid-cards mt-8 [--card-min:16rem]">
             {relatedProducts.map((item) => (
               <li key={item.id} className="h-full">
                 <ProductCard product={item} />

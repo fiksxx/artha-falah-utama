@@ -69,6 +69,37 @@ export function whatsappQuoteMessage({
   return lines.join("\n");
 }
 
+/** Pesan awal tombol WhatsApp mengambang (semua halaman selain detail produk). */
+export const WHATSAPP_GENERAL_MESSAGE =
+  "Halo Arthalabs, saya ingin menanyakan informasi produk laboratorium.";
+
+/**
+ * Pesan awal tombol WhatsApp mengambang di halaman detail produk: nama, brand,
+ * model, dan tautan produk sesuai data katalog. Field kosong tidak dicantumkan;
+ * tanpa harga.
+ */
+export function whatsappInquiryMessage({
+  name,
+  brand,
+  model,
+  productUrl,
+}: {
+  name: string;
+  brand?: string;
+  model?: string;
+  productUrl: string;
+}) {
+  const clean = (value?: string) => (value ?? "").replace(/\s+/g, " ").trim();
+  return [
+    "Halo Arthalabs, saya ingin menanyakan informasi produk berikut:",
+    "",
+    `Nama Produk: ${clean(name)}`,
+    ...(clean(brand) ? [`Brand: ${clean(brand)}`] : []),
+    ...(clean(model) ? [`Model: ${clean(model)}`] : []),
+    `Link Produk: ${productUrl}`,
+  ].join("\n");
+}
+
 /** Tautan wa.me dengan pesan penawaran yang sudah terisi (URL-encoded). */
 export function whatsappQuoteHref(whatsappNumber: string, message: string) {
   const number = whatsappNumber.replace(/\D/g, "");

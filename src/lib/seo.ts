@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { siteConfig, socialLinks } from "@/lib/site";
+import { officeLocations, siteConfig, socialLinks } from "@/lib/site";
 
 /** Gambar Open Graph bawaan - satu-satunya gambar yang ukurannya dijamin 1200x630. */
 const DEFAULT_OG_IMAGE = "/og-image.png";
@@ -27,7 +27,7 @@ export const HOME_TITLE = `Jual Alat Laboratorium & Reagen Indonesia | ${TITLE_B
 
 /** Meta description beranda (≤ 160 karakter) - dipakai page.tsx dan layout default. */
 export const HOME_DESCRIPTION =
-  "Artha Labs menyediakan alat laboratorium, reagen, instrumen analitik, dan alat kesehatan untuk industri, universitas, rumah sakit, dan laboratorium pengujian.";
+  "Artha Labs menyediakan alat laboratorium, instrumen analitik, dan reagen untuk industri, universitas, laboratorium klinik, dan laboratorium pengujian.";
 
 /**
  * META DESCRIPTION
@@ -209,6 +209,7 @@ export function organizationJsonLd() {
       availableLanguage: ["id"],
     },
     ...(sameAs.length > 0 ? { sameAs } : {}),
+    // Alamat organisasi = kantor pusat (tidak berubah).
     address: {
       "@type": "PostalAddress",
       streetAddress: STREET_ADDRESS,
@@ -217,12 +218,25 @@ export function organizationJsonLd() {
       postalCode: "91121",
       addressCountry: "ID",
     },
+    // Des 2026: semua lokasi kantor (pusat + cabang Bandung) sebagai Place,
+    // hanya nama & alamat dari data pemilik - tanpa koordinat, telepon, atau
+    // jam buka cabang.
+    location: officeLocations.map((office) => ({
+      "@type": "Place",
+      name: `${siteConfig.name} - ${office.label}`,
+      address: {
+        "@type": "PostalAddress",
+        ...office.postal,
+        addressCountry: "ID",
+      },
+    })),
   };
 }
 
 /**
  * JSON-LD jenis halaman (Tahap S4): CollectionPage untuk halaman daftar
- * (katalog, kategori, subkategori, daftar tulisan) dan ContactPage untuk Kontak.
+ * (katalog, kategori, subkategori, daftar tulisan), ContactPage untuk Kontak,
+ * dan AboutPage untuk Tentang Kami (Desember 2026).
  *
  * `name` diisi teks H1 halaman dan `description` diisi meta description-nya,
  * jadi tidak ada teks baru. Penerbit merujuk blok Organization yang dicetak di
@@ -234,7 +248,7 @@ export function pageJsonLd({
   name,
   description,
 }: {
-  type: "CollectionPage" | "ContactPage";
+  type: "CollectionPage" | "ContactPage" | "AboutPage";
   path: string;
   name: string;
   description: string;
@@ -250,8 +264,8 @@ export function pageJsonLd({
     description,
     inLanguage: "id-ID",
     publisher: { "@id": ORGANIZATION_ID },
-    // Halaman Kontak membahas organisasi itu sendiri.
-    ...(type === "ContactPage" ? { mainEntity: { "@id": ORGANIZATION_ID } } : {}),
+    // Halaman Kontak & Tentang Kami membahas organisasi itu sendiri.
+    ...(type === "ContactPage" || type === "AboutPage" ? { mainEntity: { "@id": ORGANIZATION_ID } } : {}),
   };
 }
 

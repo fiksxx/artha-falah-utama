@@ -1,3 +1,4 @@
+import { activityPageCount, activityPagePath, articleEntries, baseArticleList } from "@/lib/activity-pagination";
 import { activities } from "@/lib/data/activities";
 import {
   BRAND_INDEX_PATH,
@@ -54,6 +55,12 @@ function buildSegments(): SitemapSegment[] {
     ),
   );
 
+  // Des 2026: halaman 2 dst. daftar tulisan /activity/halaman/n (canonical sendiri).
+  const activityPages = activityPageCount(baseArticleList(articleEntries(activities)).length);
+  const activityPagination = Array.from({ length: Math.max(0, activityPages - 1) }, (_, index) =>
+    entry(activityPagePath(index + 2)),
+  );
+
   const byBrand = new Map<string, { label: string; entries: SitemapEntry[] }>();
   for (const product of products) {
     const id = brandSlug(product.brand);
@@ -70,7 +77,7 @@ function buildSegments(): SitemapSegment[] {
   return [
     { id: "halaman", label: "Halaman utama", entries: pages },
     { id: "landing", label: "Landing kategori, jenis, brand (halaman 1)", entries: landing },
-    { id: "paginasi", label: "Halaman paginasi koleksi", entries: pagination },
+    { id: "paginasi", label: "Halaman paginasi koleksi & daftar tulisan", entries: [...pagination, ...activityPagination] },
     ...[...byBrand.entries()]
       .sort(([a], [b]) => a.localeCompare(b))
       .map(([id, group]) => ({ id: `produk-${id}`, label: `Produk ${group.label}`, entries: group.entries })),

@@ -1,7 +1,7 @@
 import Link from "next/link";
 
-import { Container } from "@/components/layout/Container";
 import { Logo } from "@/components/layout/Logo";
+import { RouteContainer } from "@/components/layout/RouteContainer";
 import {
   ClockIcon,
   FacebookIcon,
@@ -12,7 +12,7 @@ import {
   PhoneIcon,
   WhatsappIcon,
 } from "@/components/ui/icons";
-import { navItems, siteConfig, socialLinks } from "@/lib/site";
+import { navItems, officeLocations, siteConfig, socialLinks } from "@/lib/site";
 import type { SocialIcon } from "@/types";
 
 const socialIconMap: Record<SocialIcon, typeof MailIcon> = {
@@ -38,7 +38,12 @@ function ColumnHeading({ children }: { children: React.ReactNode }) {
 const linkClass =
   "inline-flex text-sm text-white/70 transition-colors duration-200 hover:text-accent-300 focus-visible:text-accent-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-950";
 
-export function Footer() {
+/**
+ * @param fullWidthPaths Halaman yang kontennya memakai Container "full"
+ *   (katalog per kategori/brand). Di sana isi footer ikut melebar agar
+ *   sejajar dengan navbar & katalog di layar lebar (revisi 4 Des 2026).
+ */
+export function Footer({ fullWidthPaths = [] }: { fullWidthPaths?: string[] }) {
   const year = new Date().getFullYear();
 
   return (
@@ -46,7 +51,7 @@ export function Footer() {
       {/* Garis aksen hijau -> emas sebagai pembuka footer */}
       <div aria-hidden="true" className="rule-accent h-0.5 w-full" />
 
-      <Container width="wide" className="py-14 lg:py-16">
+      <RouteContainer fullWidthPaths={fullWidthPaths} className="py-14 lg:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
           {/* Kolom 1 - Company */}
           <div className="sm:col-span-2 lg:col-span-5">
@@ -119,16 +124,16 @@ export function Footer() {
                   {contact.whatsappDisplay}
                 </a>
               </li>
-              <li className="flex gap-3">
-                <MapPinIcon aria-hidden="true" className="mt-0.5 shrink-0 text-accent-400" />
-                <address className="not-italic text-white/70">
-                  {contact.addressLines.map((line) => (
-                    <span key={line} className="block">
-                      {line}
-                    </span>
-                  ))}
-                </address>
-              </li>
+              {/* Lokasi kantor (Des 2026): pusat Parepare + cabang Bandung, berlabel. */}
+              {officeLocations.map((office) => (
+                <li key={office.id} className="flex gap-3">
+                  <MapPinIcon aria-hidden="true" className="mt-0.5 shrink-0 text-accent-400" />
+                  <div>
+                    <p className="font-semibold text-white/90">{office.label}</p>
+                    <address className="mt-0.5 not-italic text-white/70">{office.address}</address>
+                  </div>
+                </li>
+              ))}
               <li className="flex gap-3">
                 <ClockIcon aria-hidden="true" className="mt-0.5 shrink-0 text-accent-400" />
                 <span className="text-white/70">{contact.officeHours}</span>
@@ -136,18 +141,16 @@ export function Footer() {
             </ul>
           </div>
         </div>
-      </Container>
+      </RouteContainer>
 
       {/* Copyright */}
       <div className="border-t border-white/10">
-        <Container
-          width="wide"
-          className="py-6 text-xs text-white/55"
-        >
-          <p>
+        <RouteContainer fullWidthPaths={fullWidthPaths} className="py-6 text-xs text-white/55">
+          {/* Ruang kanan agar teks tidak tertutup tombol WhatsApp mengambang. */}
+          <p className="pr-16 sm:pr-20">
             &copy; {year} {siteConfig.legalName}. Hak cipta dilindungi.
           </p>
-        </Container>
+        </RouteContainer>
       </div>
     </footer>
   );

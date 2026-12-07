@@ -1,12 +1,14 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { type MouseEvent, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 
 import { ActivityCard } from "@/components/sections/ActivityCard";
 import { Button } from "@/components/ui/Button";
 import { FilterTabs } from "@/components/ui/FilterTabs";
 import { CloseIcon, SearchIcon } from "@/components/ui/icons";
+import { Pagination } from "@/components/ui/Pagination";
 import {
   activityCategories,
   activityCategoryDescription,
@@ -14,8 +16,17 @@ import {
   guideTopics,
   type ActivityListItem,
 } from "@/lib/activity-meta";
+import {
+  ACTIVITY_PATH,
+  activityPageCount,
+  activityPagePath,
+  activityPageSlice,
+  baseArticleList,
+  featuredArticle,
+  parseActivityPage,
+} from "@/lib/activity-pagination";
 import { DURATION, EASE_SMOOTH } from "@/lib/motion";
-import { normalizeText } from "@/lib/utils";
+import { normalizeText, slugify } from "@/lib/utils";
 import type { ActivityCategory, ActivityTopic } from "@/types";
 
 type Filter = ActivityCategory | "Semua";
@@ -30,24 +41,36 @@ type ActivityGridProps = {
    * sehingga tidak bisa membaca berkas gambar sendiri.
    *
    * CATATAN PERFORMA: komponen ini sengaja tidak mengimpor lib/data/activities.ts
-   * agar isi seluruh artikel tidak ikut diunduh sebagai JavaScript. Semua yang
-   * dihitung di bawah (jumlah per kategori, indeks pencarian, sorotan) dibentuk
-   * dari props ini.
+   * agar isi seluruh artikel tidak ikut diunduh sebagai JavaScript. Data kartu
+   * di sini ringkas (tanpa isi artikel); yang DIRENDER hanya kartu halaman aktif
+   * (12), bukan seluruh tulisan.
    */
   activities: ActivityListItem[];
+  /**
+   * Halaman tab "Semua" yang dirender server untuk URL ini
+   * (1 = /activity, n = /activity/halaman/n). Lihat lib/activity-pagination.ts.
+   */
+  page: number;
 };
 
 /**
- * Jumlah kartu per batch. Kelipatan 3 agar baris grid selalu penuh di desktop.
- * Daftar tumbuh menjadi puluhan tulisan, jadi sisanya dimuat lewat tombol
- * "Tampilkan lebih banyak" - pola yang sama dengan katalog Artha Labs.
+ * URL tampilan berfilter (selalu di /activity; canonical tetap /activity).
+ * Contoh: /activity?kategori=panduan&topik=cara-penggunaan&halaman=2
  */
-const PAGE_SIZE = 9;
+function filteredUrl(state: { filter: Filter; topic: TopicFilter; query: string; page: number }) {
+  const params = new URLSearchParams();
+  if (state.filter !== "Semua") params.set("kategori", slugify(state.filter));
+  if (state.topic !== "Semua topik") params.set("topik", slugify(state.topic));
+  if (state.query.trim()) params.set("q", state.query.trim());
+  if (state.page > 1) params.set("halaman", String(state.page));
+  const search = params.toString();
+  return search ? `${ACTIVITY_PATH}?${search}` : ACTIVITY_PATH;
+}
 
 /**
- * Pilihan filter, jumlah per kategori/topik, indeks pencarian, dan entri
- * sorotan - semuanya dari daftar entri. Dihitung sekali per daftar (useMemo),
- * bukan tiap ketikan.
+ * Pilihan filter dan indeks pencarian - dari daftar entri. Dihitung sekali per
+ * daftar (useMemo), bukan tiap ketikan. (6 Des 2026: angka jumlah tulisan pada
+ * tab kategori & topik dihapus atas permintaan pemilik.)
  */
 function buildActivityIndex(list: readonly ActivityListItem[]) {
   /** Kategori yang benar-benar dipakai minimal satu entri - filter tidak pernah kosong. */
@@ -61,25 +84,6 @@ function buildActivityIndex(list: readonly ActivityListItem[]) {
 
   const filters: readonly Filter[] = ["Semua", ...usedCategories];
   const topicFilters: readonly TopicFilter[] = ["Semua topik", ...usedTopics];
-
-  /** Jumlah tulisan per kategori - tampil pada tab filter. */
-  const filterCounts: Record<Filter, number> = {
-    Semua: list.length,
-    Insight: 0,
-    Panduan: 0,
-    Kegiatan: 0,
-  };
-  list.forEach((activity) => {
-    filterCounts[activity.category] += 1;
-  });
-
-  /** Jumlah artikel Panduan per topik - tampil pada filter tingkat dua. */
-  const topicCounts: Partial<Record<TopicFilter, number>> = {
-    "Semua topik": filterCounts.Panduan,
-  };
-  list.forEach((activity) => {
-    if (activity.topic) topicCounts[activity.topic] = (topicCounts[activity.topic] ?? 0) + 1;
-  });
 
   /**
    * Indeks pencarian: judul, ringkasan, kategori, topik Panduan, lokasi, dan tag
@@ -101,10 +105,7 @@ function buildActivityIndex(list: readonly ActivityListItem[]) {
     ]),
   );
 
-  /** Tulisan sorotan: entri bertanda `featured`, atau entri terbaru bila tidak ada. */
-  const featuredActivity = list.find((activity) => activity.featured) ?? list[0];
-
-  return { filters, topicFilters, filterCounts, topicCounts, searchIndex, featuredActivity };
+  return { filters, topicFilters, searchIndex };
 }
 
 /**
@@ -117,15 +118,20 @@ function buildActivityIndex(list: readonly ActivityListItem[]) {
  * sedang menelusuri sesuatu yang spesifik, jadi daftar langsung disajikan
  * tanpa perantara dan tanpa ada entri yang tampil dua kali.
  */
-export function ActivityGrid({ activities }: ActivityGridProps) {
+export function ActivityGrid({ activities, page }: ActivityGridProps) {
+  const router = useRouter();
   const [activeFilter, setActiveFilter] = useState<Filter>("Semua");
   const [activeTopic, setActiveTopic] = useState<TopicFilter>("Semua topik");
   const [query, setQuery] = useState("");
-  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  /** Halaman tampilan berfilter (kategori/topik/pencarian), dikelola di browser. */
+  const [clientPage, setClientPage] = useState(1);
+  const [urlLoaded, setUrlLoaded] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
   const prefersReducedMotion = useReducedMotion();
 
-  const { filters, topicFilters, filterCounts, topicCounts, searchIndex, featuredActivity } =
-    useMemo(() => buildActivityIndex(activities), [activities]);
+  const { filters, topicFilters, searchIndex } = useMemo(() => buildActivityIndex(activities), [activities]);
+  const featuredActivity = useMemo(() => featuredArticle(activities), [activities]);
+  const baseList = useMemo(() => baseArticleList(activities), [activities]);
 
   /** Penyaringan memakai nilai "tertunda" agar ketikan tetap ringan saat daftar besar. */
   const deferredQuery = useDeferredValue(query);
@@ -147,37 +153,91 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
     [activities, activeFilter, topicFilter, isSearching, needle, searchIndex],
   );
 
-  const selectCategory = (next: Filter) => {
-    setActiveFilter(next);
-    setActiveTopic("Semua topik");
+  /**
+   * Dua mode paginasi:
+   *  - "Semua" tanpa topik/pencarian = halaman SERVER (/activity, /activity/halaman/n):
+   *    tulisan sorotan di atas halaman 1, grid = daftar tanpa sorotan.
+   *  - Berfilter = paginasi di browser atas hasil filter, mulai dari halaman 1
+   *    setiap kali filter berubah. Tidak ada halaman kosong (nomor dijepit).
+   */
+  const isFiltered = activeFilter !== "Semua" || topicFilter !== "Semua topik" || isSearching;
+  const pagedList = isFiltered ? matches : baseList;
+  const pageCount = activityPageCount(pagedList.length);
+  const currentPage = isFiltered ? Math.min(Math.max(clientPage, 1), pageCount) : Math.min(page, pageCount);
+  const paged = activityPageSlice(pagedList, currentPage);
+  const showFeatured = !isFiltered && currentPage === 1 && Boolean(featuredActivity);
+
+  /* Baca status filter dari URL sekali saat dibuka (?kategori=&topik=&q=&halaman=). */
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const kategori = params.get("kategori");
+    const topik = params.get("topik");
+    const nextFilter = filters.find((option) => slugify(option) === kategori);
+    const nextTopic = topicFilters.find((option) => slugify(option) === topik);
+    if (nextFilter) setActiveFilter(nextFilter);
+    if (nextFilter === "Panduan" && nextTopic) setActiveTopic(nextTopic);
+    const q = params.get("q");
+    if (q) setQuery(q);
+    setClientPage(parseActivityPage(params.get("halaman")) ?? 1);
+    setUrlLoaded(true);
+    // Sengaja hanya sekali saat dibuka.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  /*
+   * Tulis status filter ke URL (replaceState, tanpa memuat ulang). Hanya di
+   * /activity (halaman 1); di /activity/halaman/n URL tidak diubah.
+   */
+  useEffect(() => {
+    if (!urlLoaded || page !== 1) return;
+    const next = isFiltered
+      ? filteredUrl({ filter: activeFilter, topic: topicFilter, query: deferredQuery, page: currentPage })
+      : ACTIVITY_PATH;
+    if (`${window.location.pathname}${window.location.search}` !== next) {
+      window.history.replaceState(window.history.state, "", next);
+    }
+  }, [urlLoaded, page, isFiltered, activeFilter, topicFilter, deferredQuery, currentPage]);
+
+  /** Gulir ke awal daftar - hanya bila awal daftar sudah terlewat (di atas layar). */
+  const scrollToList = () => {
+    const element = rootRef.current;
+    if (!element || element.getBoundingClientRect().top >= 0) return;
+    element.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
   };
 
-  const showFeatured = activeFilter === "Semua" && !isSearching && Boolean(featuredActivity);
+  const selectCategory = (next: Filter) => {
+    if (next === activeFilter && activeTopic === "Semua topik") return;
+    // Di /activity/halaman/n: pindah kategori = kembali ke halaman pertama (/activity).
+    if (page > 1) {
+      router.push(next === "Semua" ? `${ACTIVITY_PATH}#tulisan` : `${filteredUrl({ filter: next, topic: "Semua topik", query: "", page: 1 })}#tulisan`);
+      return;
+    }
+    setActiveFilter(next);
+    setActiveTopic("Semua topik");
+    setClientPage(1);
+  };
 
-  // Entri sorotan sudah tampil di atas - jangan diulang di grid.
-  const listed = useMemo(
-    () => (showFeatured ? matches.filter((item) => item.id !== featuredActivity?.id) : matches),
-    [matches, showFeatured, featuredActivity],
-  );
+  const selectTopic = (next: TopicFilter) => {
+    setActiveTopic(next);
+    setClientPage(1);
+  };
 
-  useEffect(() => {
-    setVisibleCount(PAGE_SIZE);
-  }, [activeFilter, topicFilter, needle]);
+  const changeQuery = (value: string) => {
+    setQuery(value);
+    setClientPage(1);
+  };
 
-  const paged = listed.slice(0, visibleCount);
-  /**
-   * Kartu yang belum ditampilkan ("Tampilkan lebih banyak"). Tetap dirender di
-   * HTML dalam daftar tersembunyi agar setiap tulisan tertaut dari halaman ini
-   * dan dapat ditemukan mesin pencari tanpa menjalankan JavaScript. Isinya sama
-   * persis dengan kartu yang akan tampil setelah tombol ditekan, dan selalu
-   * mengikuti filter/pencarian yang aktif.
-   */
-  const hiddenRest = listed.slice(visibleCount);
-  const remainingCount = hiddenRest.length;
+  /** Paginasi berfilter: pindah halaman di browser lalu gulir ke awal daftar. */
+  const goToClientPage = (target: number, event: MouseEvent<HTMLAnchorElement>) => {
+    event.preventDefault();
+    setClientPage(target);
+    scrollToList();
+  };
 
   const resetAll = () => {
     selectCategory("Semua");
     setQuery("");
+    setClientPage(1);
   };
 
   /** Keterangan di bawah filter: topik bila dipilih, kalau tidak kategori. */
@@ -189,7 +249,7 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
         : activityCategoryDescription[activeFilter];
 
   return (
-    <div>
+    <div ref={rootRef} className="scroll-mt-24">
       {showFeatured && featuredActivity ? (
         <div className="mb-6 lg:mb-8">
           <ActivityCard activity={featuredActivity} variant="featured" eager />
@@ -209,7 +269,6 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
           options={filters}
           value={activeFilter}
           onChange={selectCategory}
-          counts={filterCounts}
         />
 
         <div className="relative w-full lg:w-80">
@@ -224,7 +283,7 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
             id="activity-search"
             type="text"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => changeQuery(event.target.value)}
             placeholder="Cari topik atau alat..."
             autoComplete="off"
             className="h-11 w-full rounded-lg border border-line-strong bg-surface pl-11 pr-11 text-[0.9375rem] text-ink transition-colors duration-200 placeholder:text-ink-subtle hover:border-brand-300 focus:border-brand-500 focus:outline-none"
@@ -232,7 +291,7 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
           {query ? (
             <button
               type="button"
-              onClick={() => setQuery("")}
+              onClick={() => changeQuery("")}
               aria-label="Hapus kata kunci pencarian"
               className="absolute right-1.5 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-md text-ink-subtle transition-colors duration-200 hover:bg-brand-50 hover:text-brand-700"
             >
@@ -252,8 +311,7 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
             label="Filter topik panduan"
             options={topicFilters}
             value={topicFilter}
-            onChange={setActiveTopic}
-            counts={topicCounts}
+            onChange={selectTopic}
             size="sm"
           />
         </div>
@@ -265,10 +323,15 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
         <p aria-live="polite" className="shrink-0">
           <span className="font-semibold text-ink">{matches.length}</span> tulisan
           {isSearching ? <> untuk &ldquo;{deferredQuery.trim()}&rdquo;</> : null}
+          {pageCount > 1 ? (
+            <>
+              {" · "}Halaman {currentPage} dari {pageCount}
+            </>
+          ) : null}
         </p>
       </div>
 
-      <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid-cards mt-8 [--card-min:18rem]">
         <AnimatePresence mode="popLayout" initial={false}>
           {paged.map((activity, index) => (
             <motion.li
@@ -286,31 +349,27 @@ export function ActivityGrid({ activities }: ActivityGridProps) {
         </AnimatePresence>
       </ul>
 
-      {/* Sisa kartu: ada di HTML, disembunyikan sampai "Tampilkan lebih banyak" ditekan.
-          Atribut `hidden` juga menyembunyikannya dari pembaca layar. Sengaja tanpa
-          class tata letak (mis. `grid`): class display akan mengalahkan `hidden`. */}
-      {hiddenRest.length > 0 ? (
-        <ul hidden>
-          {hiddenRest.map((activity) => (
-            <li key={activity.id}>
-              <ActivityCard activity={activity} />
-            </li>
-          ))}
-        </ul>
-      ) : null}
-
-      {remainingCount > 0 ? (
-        <div className="mt-10 flex flex-col items-center gap-2.5">
-          <Button
-            type="button"
-            variant="secondary"
-            onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
-          >
-            Tampilkan lebih banyak
-          </Button>
-          <p className="text-sm text-ink-subtle">{remainingCount} tulisan lainnya belum ditampilkan</p>
-        </div>
-      ) : null}
+      {/* Paginasi (6 Des 2026, menggantikan "Tampilkan lebih banyak"): 12 tulisan
+          per halaman. Mode "Semua" = tautan <a href> ke halaman server
+          /activity/halaman/n (bisa dirayapi); mode berfilter = paginasi di
+          browser (tautan tetap ber-href ke URL berfilter). Tidak tampil bila
+          hasil cukup satu halaman. */}
+      <Pagination
+        page={currentPage}
+        pageCount={pageCount}
+        hrefFor={(target) =>
+          isFiltered
+            ? page === 1
+              ? filteredUrl({ filter: activeFilter, topic: topicFilter, query: deferredQuery, page: target })
+              : "#tulisan"
+            : `${activityPagePath(target)}#tulisan`
+        }
+        onNavigate={isFiltered ? goToClientPage : undefined}
+        label="Halaman daftar tulisan"
+        showDisabledEnds
+        compactLabels
+        className="mt-10"
+      />
 
       {matches.length === 0 ? (
         <div className="mt-8 rounded-xl border border-line bg-surface-muted px-6 py-14 text-center">

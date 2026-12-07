@@ -17,6 +17,12 @@ type MultiSelectProps = {
   values: readonly string[];
   onChange: (values: string[]) => void;
   searchPlaceholder?: string;
+  /**
+   * Tampilan ringkas (katalog, Des 2026): label tidak tampil di atas tombol
+   * (tetap terbaca pembaca layar), nama filter tampil di dalam tombol
+   * ("Brand" / "Brand: DLAB"), dan panel pilihan boleh lebih lebar dari tombol.
+   */
+  compact?: boolean;
   className?: string;
 };
 
@@ -39,6 +45,7 @@ export function MultiSelect({
   values,
   onChange,
   searchPlaceholder = "Cari...",
+  compact = false,
   className,
 }: MultiSelectProps) {
   const [open, setOpen] = useState(false);
@@ -93,12 +100,13 @@ export function MultiSelect({
       : values.length === 1
         ? (values[0] as string)
         : `${values.length} ${noun} dipilih`;
+  const compactSummary = values.length === 0 ? label : `${label}: ${summary}`;
 
   return (
     <div ref={containerRef} className={cn("relative", className)}>
       <label
         htmlFor={id}
-        className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-subtle"
+        className={compact ? "sr-only" : "text-xs font-semibold uppercase tracking-[0.16em] text-ink-subtle"}
       >
         {label}
       </label>
@@ -111,13 +119,18 @@ export function MultiSelect({
         aria-expanded={open}
         aria-controls={panelId}
         className={cn(
-          "mt-2.5 flex h-12 w-full items-center justify-between gap-2 rounded-lg border bg-surface px-3.5 text-left text-[0.9375rem] transition-colors duration-200",
+          "flex w-full items-center justify-between gap-2 rounded-lg border bg-surface text-left transition-colors duration-200",
+          compact ? "h-12 rounded-xl px-3.5 text-sm font-medium" : "mt-2.5 h-12 px-3.5 text-[0.9375rem]",
           values.length > 0
-            ? "border-brand-500 text-ink"
-            : "border-line-strong text-ink-muted hover:border-brand-300",
+            ? compact
+              ? "border-brand-600 bg-brand-50 text-brand-800"
+              : "border-brand-500 text-ink"
+            : compact
+              ? "border-line-strong text-ink hover:border-brand-300 hover:bg-brand-50/60"
+              : "border-line-strong text-ink-muted hover:border-brand-300",
         )}
       >
-        <span className="truncate">{summary}</span>
+        <span className="truncate">{compact ? compactSummary : summary}</span>
         <span className="flex shrink-0 items-center gap-1.5">
           {values.length > 1 ? (
             <span className="grid h-5 min-w-[1.25rem] place-items-center rounded-full bg-brand-700 px-1 text-[0.6875rem] font-bold text-white">
@@ -137,7 +150,11 @@ export function MultiSelect({
       {open ? (
         <div
           id={panelId}
-          className="absolute left-0 right-0 z-30 mt-2 overflow-hidden rounded-lg border border-line-strong bg-surface shadow-card-hover"
+          className={cn(
+            "absolute left-0 z-30 mt-2 overflow-hidden rounded-lg border border-line-strong bg-surface shadow-card-hover",
+            // Ringkas: panel selebar isinya (min. selebar tombol), tidak melewati layar.
+            compact ? "min-w-full w-[min(22rem,calc(100vw_-_2_*_var(--gutter)))]" : "right-0",
+          )}
         >
           {showSearch ? (
             <div className="border-b border-line p-2.5">

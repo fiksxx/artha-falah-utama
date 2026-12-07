@@ -85,12 +85,12 @@ export const visitActivities: ActivitySeed[] = [
     title: "Company Visit dan Factory Visit Artha Labs ke BIOBASE Co., Ltd., China",
     seoTitle: "Factory Visit Artha Labs ke BIOBASE Co., Ltd. China",
     metaDescription:
-      "Dokumentasi company visit dan factory visit Artha Labs ke BIOBASE Co., Ltd. di China: produk laboratorium, alat kesehatan, dan fasilitas produksinya.",
+      "Dokumentasi company visit dan factory visit Artha Labs ke BIOBASE Co., Ltd. di China: produk peralatan laboratorium dan fasilitas produksinya.",
     category: "Kegiatan",
     date: "2026-11-19",
     location: "China",
     excerpt:
-      "Dokumentasi kunjungan Artha Labs ke BIOBASE Co., Ltd. di China, produsen peralatan laboratorium dan alat kesehatan, untuk mengenal produk dan fasilitas produksinya serta memperkuat kerja sama.",
+      "Dokumentasi kunjungan Artha Labs ke BIOBASE Co., Ltd. di China, produsen peralatan laboratorium, untuk mengenal produk dan fasilitas produksinya serta memperkuat kerja sama.",
     tags: ["Kunjungan pabrik", "Company visit", "Factory visit", "BIOBASE"],
     visit: {
       company: "BIOBASE Co., Ltd.",
@@ -98,14 +98,14 @@ export const visitActivities: ActivitySeed[] = [
       photoDir: "biobase",
     },
     body: [
-      p("Artha Labs mengunjungi BIOBASE Co., Ltd. di China dalam rangka company visit dan factory visit. BIOBASE adalah produsen yang produknya mencakup peralatan laboratorium sekaligus alat kesehatan. Di katalog Artha Labs, produk BIOBASE hadir di banyak subkategori, antara lain instrumen analitik, sentrifugasi, inkubator, alat laboratorium klinik, dan alat sterilisasi medis."),
+      p("Artha Labs mengunjungi BIOBASE Co., Ltd. di China dalam rangka company visit dan factory visit. BIOBASE adalah produsen peralatan laboratorium dengan lini produk yang luas. Di katalog Artha Labs, produk BIOBASE hadir di banyak subkategori, antara lain instrumen analitik, sentrifugasi, inkubator, instrumen laboratorium klinik, dan sterilisasi."),
 
       h("Latar belakang dan tujuan"),
-      p("Dengan lini produk yang luas dan dipakai di laboratorium maupun fasilitas kesehatan, pemahaman yang baik tentang produsennya menjadi penting. Kunjungan ini diarahkan untuk beberapa hal berikut."),
+      p("Dengan lini produk yang luas dan dipakai di berbagai jenis laboratorium, pemahaman yang baik tentang produsennya menjadi penting. Kunjungan ini diarahkan untuk beberapa hal berikut."),
       ul(
         "Mengenal perusahaan, struktur lini produk, dan fokus pengembangannya.",
         "Melihat fasilitas produksi secara langsung.",
-        "Memperdalam pemahaman tentang produk laboratorium dan alat kesehatan yang kami tawarkan.",
+        "Memperdalam pemahaman tentang produk laboratorium yang kami tawarkan.",
         "Memperkuat komunikasi dan kerja sama antara Artha Labs dan BIOBASE.",
       ),
 

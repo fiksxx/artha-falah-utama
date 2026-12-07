@@ -15,7 +15,7 @@ import { createPageMetadata, itemListJsonLd, jsonLdScript, pageJsonLd } from "@/
  */
 const HEADING = "Brand Alat Laboratorium & Reagen";
 const DESCRIPTION =
-  "Daftar brand alat laboratorium, reagen, dan alat kesehatan di katalog Artha Labs. Pilih brand untuk melihat produk, spesifikasi, dan minta penawaran.";
+  "Daftar brand alat laboratorium dan reagen di katalog Artha Labs. Pilih brand untuk melihat produk, spesifikasi, dan minta penawaran.";
 
 export const metadata = createPageMetadata({
   title: HEADING,
@@ -47,7 +47,6 @@ export default function BrandIndexPage() {
           <Breadcrumb
             items={[
               { label: "Beranda", href: "/" },
-              { label: "Artha Labs", href: "/artha-labs" },
               { label: "Brand" },
             ]}
           />
@@ -59,7 +58,7 @@ export default function BrandIndexPage() {
       </section>
 
       <Section width="wide" spacing="sm">
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid-cards [--card-min:17rem]">
           {brandCollections.map((collection) => {
             const logo = logoOf(collection.label);
             return (

@@ -19,7 +19,7 @@ Legenda: ✅ terpenuhi di kode · 🔎 perlu verifikasi runtime (butuh `npm inst
 | Marquee: otomatis, seamless, pause on hover | ✅ | Dua grup identik + `translate3d(0 → -50%)`, `hover:[animation-play-state:paused]` |
 | Marquee: data brand mudah ditambah/kurang | ✅ | `lib/data/brands.ts` (durasi otomatis via prop `durationSeconds`) |
 | Produk: grid + gambar, nama, kategori, deskripsi | ✅ | `sections/ProductGrid.tsx` + `lib/data/products.ts` (9 produk) |
-| Produk: filter kategori (Semua/Reagen/Alat Lab/Alat Kesehatan) | ✅ | `ui/FilterTabs.tsx` + `AnimatePresence` |
+| Produk: filter kategori (Semua/Reagen/Alat Laboratorium) | ✅ | `ui/FilterTabs.tsx` + `AnimatePresence` |
 | Activity: grid kegiatan (judul, tanggal, kategori, gambar, deskripsi) | ✅ | `sections/ActivityGrid.tsx` + `lib/data/activities.ts` (6 kegiatan) |
 | Activity: urut terbaru → terlama + filter kategori | ✅ | `sortedActivities` + FilterTabs |
 | CTA ke Contact Us di Labs, Exp, Activity | ✅ | `sections/CtaSection.tsx` |

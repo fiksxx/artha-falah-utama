@@ -109,14 +109,17 @@ export function PageHero({
               className="mt-6 block h-[3px] w-12 animate-fade-up rounded-full bg-accent-400 [animation-delay:150ms]"
             />
 
-            <p
-              className={cn(
-                "mt-6 max-w-[42rem] animate-fade-up text-base leading-[1.65] [animation-delay:200ms] lg:text-[1.0625rem]",
-                wide ? "text-white/85" : "text-white/80",
-              )}
-            >
-              {description}
-            </p>
+            {/* Deskripsi boleh kosong (mis. Tentang Kami, Des 2026): tanpa <p> kosong. */}
+            {description ? (
+              <p
+                className={cn(
+                  "mt-6 max-w-[42rem] animate-fade-up text-base leading-[1.65] [animation-delay:200ms] lg:text-[1.0625rem]",
+                  wide ? "text-white/85" : "text-white/80",
+                )}
+              >
+                {description}
+              </p>
+            ) : null}
 
             {actions ? (
               <div className="mt-8 flex animate-fade-up flex-wrap gap-3 [animation-delay:280ms]">

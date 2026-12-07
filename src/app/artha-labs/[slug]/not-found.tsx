@@ -19,8 +19,8 @@ export default function ProductNotFound() {
           Silakan kembali ke katalog untuk menelusuri produk lain.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Button href="/artha-labs#katalog" size="lg">
-            Back to Artha Labs
+          <Button href="/alat-laboratorium" size="lg">
+            Lihat katalog
           </Button>
           <Button href="/contact" variant="secondary" size="lg">
             Hubungi kami

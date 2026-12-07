@@ -25,8 +25,8 @@ export default function NotFound() {
         Tautan yang Anda buka mungkin sudah dipindahkan atau tidak pernah ada.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <Button href="/">Kembali ke Tentang Kami</Button>
-        <Button href="/artha-labs" variant="secondary">
+        <Button href="/">Kembali ke Beranda</Button>
+        <Button href="/alat-laboratorium" variant="secondary">
           Buka katalog
         </Button>
         <Button href="/contact" variant="secondary">

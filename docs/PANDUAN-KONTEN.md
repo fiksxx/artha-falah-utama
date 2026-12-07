@@ -183,7 +183,7 @@ Semua produk ada di **satu file**: `src/lib/data/products.ts`, di dalam array be
 | `id` | Ya | teks | Kode unik internal, mis. `"product-10"`. Tidak tampil di website |
 | `name` | Ya | teks | Nama produk. URL dibuat otomatis dari sini |
 | `brandId` | Ya | teks | Harus cocok dengan `id` di `brands.ts` |
-| `category` | Ya | pilihan | `"Reagen"`, `"Alat Lab"`, atau `"Alat Kesehatan"` |
+| `category` | Ya | pilihan | `"Reagen"` atau `"Alat Lab"` |
 | `model` | Ya | teks | **Ini kolom SKU/kode produk Anda.** Ikut dicari oleh pencarian |
 | `image` | Ya | path | Mis. `"/images/products/product-10.png"` |
 | `imageAlt` | Ya | teks | Deskripsi gambar untuk aksesibilitas & SEO |
@@ -434,13 +434,13 @@ Kategori didefinisikan di **dua tempat** yang harus selalu sinkron:
 1. `src/types/index.ts`:
 
    ```ts
-   export type ProductCategory = "Reagen" | "Alat Lab" | "Alat Kesehatan";
+   export type ProductCategory = "Reagen" | "Alat Lab";
    ```
 
 2. `src/lib/data/products.ts`:
 
    ```ts
-   export const productCategories: ProductCategory[] = ["Reagen", "Alat Lab", "Alat Kesehatan"];
+   export const productCategories: ProductCategory[] = ["Reagen", "Alat Lab"];
    ```
 
 Tempat pertama membuat TypeScript **menolak** kategori yang salah tulis. Kalau Anda mengetik
@@ -452,7 +452,7 @@ yang mencegah produk hilang dari filter karena salah ejaan.
 **Langkah 1** — buka `src/types/index.ts`, ubah menjadi:
 
 ```ts
-export type ProductCategory = "Reagen" | "Alat Lab" | "Alat Kesehatan" | "Consumable";
+export type ProductCategory = "Reagen" | "Alat Lab" | "Consumable";
 ```
 
 **Langkah 2** — buka `src/lib/data/products.ts`, ubah menjadi:
@@ -461,7 +461,6 @@ export type ProductCategory = "Reagen" | "Alat Lab" | "Alat Kesehatan" | "Consum
 export const productCategories: ProductCategory[] = [
   "Reagen",
   "Alat Lab",
-  "Alat Kesehatan",
   "Consumable",
 ];
 ```
@@ -963,7 +962,8 @@ sebelum menambah produk.
 
 Kategori sekarang punya dua lapis:
 
-1. **Kategori induk** - tetap 3: `Reagen`, `Alat Lab`, `Alat Kesehatan`.
+1. **Kategori induk** - 2 kategori: `Reagen` dan `Alat Lab`. (Kategori `Alat Kesehatan`
+   dihapus Desember 2026; inventarisnya ada di `docs/archive/alat-kesehatan-2026-12/`.)
 2. **Subkategori** - lapisan baru yang jauh lebih spesifik, misalnya
    `Sentrifugasi`, `Spektroskopi`, `Buffer & Larutan`.
 
@@ -1124,8 +1124,8 @@ deskripsi singkat. Dua hal yang membantu:
 
 Katalog tidak lagi tampil urut nomor produk.
 
-- **Tiga kartu teratas selalu mewakili tiga kategori utama** secara berurutan:
-  Reagen, lalu Alat Lab, lalu Alat Kesehatan.
+- **Dua kartu teratas selalu mewakili dua kategori utama** secara berurutan:
+  Reagen, lalu Alat Lab.
 - Sisanya diacak.
 - Untuk menentukan produk mana yang mewakili sebuah kategori di tiga slot
   teratas, beri `featured: true` pada produk andalan Anda. Bila tidak ada yang
@@ -1172,7 +1172,7 @@ Urutan section halaman About sekarang:
 1. Hero / perkenalan perusahaan (foto gedung full-width)
 2. Brand Mitra Artha Labs (marquee logo berjalan)
 3. Navigation Cards (Artha Labs, Aktivitas, Hubungi Kami)
-4. Lini bisnis (Jual Reagen, Alat Laboratorium, dan Alat Kesehatan)
+4. Lini bisnis (Jual Reagen dan Alat Laboratorium)
 5. Testimoni Pelanggan (3 kartu, bergeser 1 kartu tiap 4 detik)
 6. Activity (3 kartu, bergeser 1 kartu tiap 3 detik)
 

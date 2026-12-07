@@ -4,6 +4,10 @@ import type { ProductAvailability, ProductCategory } from "@/types";
  * TAKSONOMI KATEGORI PRODUK ARTHA LABS
  * ====================================
  *
+ * Artha Labs berfokus pada DUA kelompok produk: Reagen dan Alat Laboratorium.
+ * Kategori "Alat Kesehatan" dihapus pada Desember 2026 - inventaris produk
+ * yang dipindahkan/dihapus ada di docs/archive/alat-kesehatan-2026-12/.
+ *
  * Ini adalah SATU-SATUNYA tempat daftar kategori & subkategori didefinisikan.
  * Filter di halaman katalog dibangun otomatis dari file ini, jadi Anda tidak
  * pernah perlu menyentuh kode komponen saat menambah kategori baru.
@@ -52,15 +56,10 @@ export const categoryTree = {
     "Inkubator",
     "Pemurnian Air",
     "Pengujian Farmasi",
-  ],
-  "Alat Kesehatan": [
-    "Alat Diagnostik",
-    "Alat Laboratorium Klinik",
-    "Alat Pemantauan Pasien",
-    "Alat Sterilisasi Medis",
-    "Peralatan Bedah Minor",
-    "Alat Habis Pakai Medis",
-    "Alat Bantu & Rehabilitasi",
+    // Desember 2026: analyzer kimia klinik, hematologi, imunoasai, gas darah,
+    // urin, dll. Dulu di kategori "Alat Kesehatan" (sudah dihapus); kini
+    // diposisikan sebagai instrumen laboratorium klinik/veteriner.
+    "Instrumen Laboratorium Klinik",
   ],
 } as const satisfies Record<ProductCategory, readonly string[]>;
 
@@ -74,7 +73,7 @@ export type ProductSubcategory = (typeof categoryTree)[ProductCategory][number];
 /** Urutan kategori induk. Dipakai filter dan aturan 3 produk teratas katalog. */
 export const productCategories = Object.keys(categoryTree) as ProductCategory[];
 
-/** Semua subkategori dalam urutan taksonomi (Reagen -> Alat Lab -> Alat Kesehatan). */
+/** Semua subkategori dalam urutan taksonomi (Reagen -> Alat Lab). */
 export const allSubcategories = productCategories.flatMap(
   (category) => categoryTree[category] as readonly ProductSubcategory[],
 );

@@ -28,7 +28,7 @@ const navIconMap: Record<QuickNavCard["icon"], typeof ToolsIcon> = {
 export function QuickNavCards() {
   return (
     <nav aria-label="Navigasi cepat">
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid-cards [--card-min:16rem]">
         {quickNavCards.map((card) => {
           const Icon = navIconMap[card.icon];
           return (

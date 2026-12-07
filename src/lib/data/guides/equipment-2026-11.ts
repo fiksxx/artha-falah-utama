@@ -400,7 +400,7 @@ export const equipmentGuidesNov2026: ActivitySeed[] = [
         "Ketersediaan reagen, kalibrator, kontrol, suku cadang, pelatihan operator, dan layanan purna jual di lokasi Anda.",
       ),
       note("Perizinan", "Chemistry analyzer dan reagennya termasuk alat kesehatan diagnostik in vitro. Pastikan produk yang dibeli memiliki izin edar alat kesehatan yang berlaku di Indonesia."),
-      p("Pilihan chemistry analyzer semi-otomatis hingga otomatis tersedia di kategori Alat Laboratorium Klinik pada katalog Artha Labs. Sampaikan jumlah sampel harian dan menu pemeriksaan Anda agar tim kami dapat membantu mencocokkan jenis alatnya."),
+      p("Pilihan chemistry analyzer semi-otomatis hingga otomatis tersedia di subkategori Instrumen Laboratorium Klinik (kategori Alat Laboratorium) pada katalog Artha Labs. Sampaikan jumlah sampel harian dan menu pemeriksaan Anda agar tim kami dapat membantu mencocokkan jenis alatnya."),
     ],
   },
 

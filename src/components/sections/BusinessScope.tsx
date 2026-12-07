@@ -27,7 +27,7 @@ export function BusinessScope() {
     >
       <SectionHeading
         tone="invert"
-        title="Jual Reagen, Alat Laboratorium, dan Alat Kesehatan"
+        title="Jual Reagen dan Alat Laboratorium"
         description="Artha Labs menyediakan kebutuhan laboratorium, dari reagen dan bahan habis pakai hingga instrumen dan peralatan, untuk penelitian, pendidikan, pengujian, dan kegiatan operasional."
       />
 

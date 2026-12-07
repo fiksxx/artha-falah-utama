@@ -67,18 +67,35 @@ type ProductCardProps = {
   className?: string;
 };
 
+/** Warna titik status ketersediaan (status tetap tertulis sebagai teks). */
+const AVAILABILITY_DOT: Record<string, string> = {
+  Tersedia: "bg-brand-500",
+  "Pre-Order": "bg-accent-500",
+  Indent: "bg-accent-600",
+};
+
 /**
- * Kartu produk katalog - dipakai di beranda, grid Artha Labs,
- * dan section Produk Terkait. Tampilan sejak Tahap R3A: border tipis tanpa
- * bayangan, foto utuh di ubin abu muda, model memakai huruf mono, harga dan
- * status dalam satu baris.
- * Seluruh area kartu bisa diklik menuju halaman detail (overlay `after:` pada judul),
- * sementara CTA "Minta penawaran" tetap menjadi link terpisah di atasnya (z-10).
+ * Kartu produk katalog - dipakai di halaman kategori, beranda, dan Produk
+ * Terkait.
+ *
+ * Desember 2026 (revisi UI katalog): kartu putih bergaris tipis dengan ubin
+ * foto lebih lega, status ketersediaan sebagai label kecil di atas foto, lalu
+ * hierarki teks: brand + subkategori (kecil) -> nama produk (maks. 2 baris,
+ * tinggi tetap) -> nomor model (mono, 1 baris). Baris penutup: "Lihat detail"
+ * dan "Minta penawaran". Tinggi teks dibatasi line-clamp agar kartu yang
+ * berdampingan sama tinggi berapa pun panjang nama produknya. Tidak ada
+ * spesifikasi teknis di kartu - lengkapnya di halaman detail.
+ *
+ * Seluruh area kartu bisa diklik menuju halaman detail (overlay `after:` pada
+ * judul), sementara "Minta penawaran" tetap link terpisah di atasnya (z-10).
  */
 export function ProductCard({
   product,
   eager = false,
-  sizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw",
+  // Grid katalog fluid (.grid-cards): 1 kolom di ponsel, 2-3 kolom di tablet,
+  // 3-6 kolom di desktop. Ukuran ini mencegah browser mengunduh gambar jauh
+  // lebih besar dari kartunya di layar lebar.
+  sizes = "(max-width: 480px) 100vw, (max-width: 1024px) 45vw, (max-width: 1600px) 25vw, 18vw",
   className,
 }: ProductCardProps) {
   const safeImageSrc = getSafeImageUrl(product.image);
@@ -88,76 +105,84 @@ export function ProductCard({
   return (
     <article
       className={cn(
-        "group/card relative flex h-full flex-col overflow-hidden rounded-xl border border-brand-200/80 bg-brand-50 transition duration-300 ease-smooth hover:-translate-y-[3px] hover:border-brand-300 focus-within:border-brand-300 motion-reduce:transform-none",
+        "group/card relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface transition duration-300 ease-smooth hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-card-hover focus-within:border-brand-400 motion-reduce:transform-none",
         className,
       )}
     >
-      {/* Ubin gambar: foto produk tampil UTUH (object-contain) di atas latar abu
-          muda. mix-blend-multiply membuat latar putih foto menyatu dengan ubin. */}
-      <div className="aspect-[4/3] bg-surface p-5">
-        <div className="relative h-full w-full">
+      {/* Ubin foto: produk tampil UTUH (object-contain). mix-blend-multiply
+          membuat latar putih foto menyatu dengan ubin. */}
+      <div className="relative aspect-[5/4] border-b border-line/70 bg-white">
+        <div className="absolute inset-[7%]">
           <Image
             src={safeImageSrc}
             alt={product.imageAlt || product.name || "Gambar produk"}
             fill
             sizes={sizes}
             loading={eager ? "eager" : "lazy"}
-            className="object-contain mix-blend-multiply transition-transform duration-300 ease-smooth group-hover/card:scale-[1.02] motion-reduce:transform-none"
+            className="object-contain mix-blend-multiply transition-transform duration-300 ease-smooth group-hover/card:scale-[1.03] motion-reduce:transform-none"
           />
         </div>
+        <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full border border-line bg-white/95 px-2.5 py-1 text-xs font-medium text-ink-muted">
+          <span
+            aria-hidden="true"
+            className={cn("h-1.5 w-1.5 rounded-full", AVAILABILITY_DOT[product.availability] ?? "bg-ink-subtle")}
+          />
+          {product.availability}
+        </span>
       </div>
 
-      <div className="flex flex-1 flex-col px-5 pb-2 pt-4">
-        <p className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 text-[0.8125rem]">
-          <span className="font-semibold text-brand-700">{product.brand}</span>
-          {/* Nomor model / katalog memakai huruf mono agar mudah dibandingkan */}
-          <span className="break-words font-mono text-ink-subtle">{product.model}</span>
+      <div className="flex flex-1 flex-col px-4 pb-3 pt-3.5 sm:px-5 sm:pt-4">
+        <p className="flex min-w-0 items-baseline gap-1.5 text-xs">
+          <span className="shrink-0 font-semibold uppercase tracking-[0.08em] text-brand-700">{product.brand}</span>
+          <span aria-hidden="true" className="text-line-strong">
+            ·
+          </span>
+          <span className="truncate text-ink-subtle">{product.subcategory}</span>
         </p>
 
-        <h3 className="mt-2 text-[1.0625rem] font-semibold leading-snug text-ink">
+        <h3 className="mt-2 line-clamp-2 min-h-[2.75rem] text-[1rem] font-semibold leading-[1.375rem] text-ink [overflow-wrap:anywhere]">
           {/* Overlay link: membuat seluruh kartu clickable tanpa nested anchor */}
           <Link
             href={`/artha-labs/${product.slug}`}
+            title={product.name}
             className="rounded transition-colors duration-200 after:absolute after:inset-0 after:content-[''] group-hover/card:text-brand-700"
           >
             {product.name}
           </Link>
         </h3>
-        <p className="mt-1.5 text-sm text-ink-subtle">{product.subcategory}</p>
+        {/* Nomor model / katalog memakai huruf mono agar mudah dibandingkan */}
+        <p className="mt-1.5 truncate font-mono text-[0.8125rem] text-ink-subtle" title={product.model}>
+          {product.model}
+        </p>
 
-        <div className="mt-auto pt-4">
-          <div className="flex flex-wrap items-center justify-between gap-x-4 border-t border-brand-100 pt-1.5">
-            <p className="flex items-center gap-3 text-sm">
-              {/* HARGA - hanya bila produk punya harga publik (lib/pricing.ts). Produk
-                  berbasis penawaran tidak menampilkan angka; CTA "Minta penawaran"
-                  di sebelah kanan menjadi jalur harganya. */}
-              {price !== null ? (
-                <span className="font-semibold text-ink">{formatRupiah(price)}</span>
-              ) : null}
-              {/* Status stok - warna hanya pendukung, statusnya tetap tertulis sebagai teks */}
-              <span className="inline-flex items-center gap-1.5 text-ink-muted">
-                <span
-                  aria-hidden="true"
-                  className={cn(
-                    "h-2 w-2 rounded-full",
-                    product.availability === "Tersedia" ? "bg-brand-500" : "bg-accent-500",
-                  )}
-                />
-                {product.availability}
-              </span>
-            </p>
-            {/* CTA tetap ada & tetap bisa diklik di atas overlay kartu */}
-            <Link
-              href={quoteHref(product)}
-              // URL formulir ber-parameter (canonical /contact): nofollow agar
-              // crawler tidak merayapi ribuan variasi /contact?product=...
-              rel="nofollow"
-              aria-label={`Minta penawaran untuk ${product.name}`}
-              className="relative z-10 inline-flex min-h-[44px] items-center text-sm font-semibold text-brand-700 underline-offset-4 transition-colors duration-200 hover:text-brand-600 hover:underline"
-            >
-              Minta penawaran
-            </Link>
-          </div>
+        {/* HARGA - hanya bila produk punya harga publik (lib/pricing.ts). */}
+        {price !== null ? <p className="mt-2 text-[0.9375rem] font-semibold text-ink">{formatRupiah(price)}</p> : null}
+
+        <div className="mt-auto pt-3.5">
+        {/* Dua aksi dalam satu baris; pada kartu sempit "Minta penawaran" turun
+            ke baris berikutnya (setiap aksi tidak pernah terpotong di tengah). */}
+        <div className="flex flex-wrap items-center justify-between gap-x-2 border-t border-line/70 pt-2 text-[0.8125rem]">
+          <span
+            aria-hidden="true"
+            className="inline-flex min-h-[40px] items-center gap-1 whitespace-nowrap font-semibold text-brand-700 transition-colors duration-200 group-hover/card:text-brand-600"
+          >
+            Lihat detail
+            <span className="transition-transform duration-200 ease-smooth group-hover/card:translate-x-0.5 motion-reduce:transform-none">
+              &rarr;
+            </span>
+          </span>
+          {/* CTA tetap ada & tetap bisa diklik di atas overlay kartu */}
+          <Link
+            href={quoteHref(product)}
+            // URL formulir ber-parameter (canonical /contact): nofollow agar
+            // crawler tidak merayapi ribuan variasi /contact?product=...
+            rel="nofollow"
+            aria-label={`Minta penawaran untuk ${product.name}`}
+            className="relative z-10 -mr-2 inline-flex min-h-[40px] items-center whitespace-nowrap rounded-md px-2 font-medium text-ink-muted transition-colors duration-200 hover:bg-brand-50 hover:text-brand-700"
+          >
+            Minta penawaran
+          </Link>
+        </div>
         </div>
       </div>
     </article>

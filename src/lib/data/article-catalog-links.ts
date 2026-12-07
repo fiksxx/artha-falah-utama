@@ -128,8 +128,8 @@ const articleCatalogLinks: Record<string, ArticleCatalogLink> = {
   "kelas-anak-timbang-dan-pemeriksaan-harian-timbangan": BALANCE,
   "merawat-dan-membersihkan-elektroda-ph-meter": PH_METER,
   "mengenal-chemistry-analyzer-dan-prinsip-kerjanya": {
-    category: "Alat Kesehatan",
-    subcategory: "Alat Laboratorium Klinik",
+    category: "Alat Lab",
+    subcategory: "Instrumen Laboratorium Klinik",
     productType: /Chemistry/i,
   },
   "jenis-autoklaf-dan-fungsinya": AUTOCLAVE,

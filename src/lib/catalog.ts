@@ -2,16 +2,16 @@ import { productCategories } from "@/lib/data/categories";
 import { publicPrice } from "@/lib/pricing";
 import { expandSearchQuery } from "@/lib/search-synonyms";
 import { compactText, normalizeText } from "@/lib/utils";
-import type { Product, ProductAvailability, ProductCategory } from "@/types";
+import type { Product, ProductCategory } from "@/types";
 
 /**
  * LOGIKA KATALOG YANG AMAN DIPAKAI DI BROWSER
  * ===========================================
  *
  * CATATAN PERFORMA: file ini sengaja TIDAK mengimpor lib/data/products.ts.
- * Komponen katalog (ProductGrid) berjalan di browser; bila ia mengimpor data
- * produk, seluruh 884 produk beserta spesifikasi & informasi tambahannya
- * (±2 MB JavaScript) ikut diunduh setiap kali halaman /artha-labs dibuka.
+ * Filter & pencarian di halaman kategori (CollectionCatalog) berjalan di
+ * browser; bila ia mengimpor data produk, seluruh produk beserta spesifikasi
+ * & informasi tambahannya (MB-an JavaScript) ikut diunduh di setiap halaman.
  *
  * Sebagai gantinya, katalog memakai indeks ringan (/data/katalog.json) yang
  * hanya berisi kolom untuk kartu produk, filter, dan pencarian. Indeks itu
@@ -26,36 +26,75 @@ export const CATALOG_INDEX_URL = "/data/katalog.json";
    URL KATALOG BERFILTER
    ========================================================================== */
 
-/** Halaman katalog utama dan id section katalog di halaman itu. */
-export const CATALOG_PATH = "/artha-labs";
-export const CATALOG_ANCHOR = "katalog";
-
-/** Nama parameter URL filter katalog. Dipakai ProductGrid, tautan kategori, dan redirect. */
-export const CATALOG_PARAM = {
-  category: "kategori",
-  subcategory: "subkategori",
-  /** Slug brand, mis. ?brand=biobase atau ?brand=biobase,jeio-tech. */
-  brand: "brand",
-} as const;
+/**
+ * Tujuan bawaan tautan "katalog" (Desember 2026, revisi 4 Des).
+ *
+ * Tidak ada lagi katalog gabungan seluruh produk: setiap kategori memiliki
+ * halaman sendiri (lib/data/collections.ts). Tautan umum "lihat katalog"
+ * menuju kategori utama Alat Laboratorium. URL lama /artha-labs dialihkan
+ * permanen di src/middleware.ts.
+ */
+export const CATALOG_PATH = "/alat-laboratorium";
 
 /**
- * Tautan ke katalog dengan filter kategori/subkategori terpasang, mis.
- * /artha-labs?kategori=reagen&subkategori=reagen-analitik#katalog.
- * Tanpa argumen: katalog tanpa filter (/artha-labs#katalog).
+ * Parameter URL FILTER di halaman kategori, mis.
+ * /alat-laboratorium?brand=dlab-scientific&jenis=magnetic-stirrer&ketersediaan=pre-order
+ *
+ * Kategori BUKAN parameter: kategori = halaman (URL berbeda). URL ber-parameter
+ * tetap ber-canonical ke halaman kategorinya, tidak ditautkan sebagai <a>, dan
+ * tidak masuk sitemap - jadi tidak menghasilkan halaman duplikat yang terindeks.
+ */
+export const CATALOG_PARAM = {
+  /** Slug brand, boleh lebih dari satu: ?brand=biobase,infitek */
+  brand: "brand",
+  /** Slug jenis produk (productType), boleh lebih dari satu. */
+  type: "jenis",
+  /** Slug ketersediaan, satu nilai: ?ketersediaan=pre-order */
+  availability: "ketersediaan",
+  /** Urutan selain bawaan: ?urut=nama-asc */
+  sort: "urut",
+  /** Kata kunci pencarian di dalam kategori: ?q=centrifuge */
+  query: "q",
+} as const;
+
+/** Cakupan produk sebuah halaman koleksi (lihat Collection.scope). */
+export type CollectionScope = {
+  /** Nilai `category` di data produk, mis. "Alat Lab". */
+  category?: ProductCategory;
+  /** Nama subkategori persis seperti di data produk. */
+  subcategory?: string;
+  /** Daftar `productType` (koleksi jenis produk terkurasi). */
+  productTypes?: string[];
+  /** Nama brand (koleksi brand). */
+  brand?: string;
+};
+
+/** true bila produk termasuk cakupan koleksi. */
+export function inScope(
+  item: Pick<CatalogItem, "category" | "subcategory" | "productType" | "brand">,
+  scope: CollectionScope,
+) {
+  if (scope.category && item.category !== scope.category) return false;
+  if (scope.subcategory && item.subcategory !== scope.subcategory) return false;
+  if (scope.productTypes && !scope.productTypes.includes(item.productType)) return false;
+  if (scope.brand && item.brand !== scope.brand) return false;
+  return true;
+}
+
+/**
+ * Tautan ke halaman kategori/subkategori (bukan lagi katalog gabungan).
+ * Brand ikut sebagai filter (?brand=) bila ada kategori; brand saja menuju
+ * halaman brand. Tanpa argumen: kategori utama Alat Laboratorium.
  */
 export function catalogHref({
   categorySlug,
   subcategorySlug,
   brandSlug,
 }: { categorySlug?: string; subcategorySlug?: string; brandSlug?: string } = {}) {
-  const params = new URLSearchParams();
-  if (categorySlug) params.set(CATALOG_PARAM.category, categorySlug);
-  if (subcategorySlug) params.set(CATALOG_PARAM.subcategory, subcategorySlug);
-  if (brandSlug) params.set(CATALOG_PARAM.brand, brandSlug);
-  const query = params.toString();
-  return `${CATALOG_PATH}${query ? `?${query}` : ""}#${CATALOG_ANCHOR}`;
+  if (!categorySlug) return brandSlug ? `/brand/${brandSlug}` : CATALOG_PATH;
+  const path = subcategorySlug ? `/${categorySlug}/${subcategorySlug}` : `/${categorySlug}`;
+  return brandSlug ? `${path}?${CATALOG_PARAM.brand}=${encodeURIComponent(brandSlug)}` : path;
 }
-
 
 /**
  * Satu produk di indeks katalog: kolom yang dipakai kartu produk, filter, dan
@@ -88,18 +127,13 @@ export type CatalogItem = Pick<
 };
 
 /**
- * Pilihan filter katalog - dihitung di server dari data produk dan dikirim
- * bersama HTML. Pilihan "Aplikasi" TIDAK ikut di sini karena jumlahnya
- * ribuan (±144 KB); daftar itu dibentuk di browser dari indeks katalog
- * (lihat applicationOptionsOf).
+ * Pilihan filter sebuah halaman kategori - dihitung di server dari produk
+ * halaman itu saja (lihat collectionFacets di lib/data/collections.ts).
  */
 export type CatalogFacets = {
-  categories: ProductCategory[];
-  /** Subkategori (urut taksonomi) beserta kategori induk yang memakainya. */
-  subcategories: Array<{ name: string; categories: ProductCategory[] }>;
   brands: string[];
   types: string[];
-  availabilities: ProductAvailability[];
+  availabilities: string[];
   /**
    * true bila minimal satu produk punya harga publik. Selama false, pilihan
    * urut "Harga terendah/tertinggi" disembunyikan karena tidak bermakna.
@@ -107,33 +141,8 @@ export type CatalogFacets = {
   hasPublicPrices: boolean;
 };
 
-/**
- * Navigasi kategori katalog: kategori yang memiliki produk, beserta
- * subkategorinya. Dihitung di server dari data produk. `href` = URL katalog
- * yang sudah tersaring (lihat catalogHref) sehingga setiap kategori dan
- * subkategori punya tautan asli yang bisa dibagikan, dibuka di tab baru, dan
- * dirayapi mesin pencari - tanpa halaman perantara.
- */
-export type CatalogCategoryNavItem = {
-  /** Nilai kategori di data produk, mis. "Alat Lab". */
-  category: ProductCategory;
-  /** Nilai parameter URL `kategori`, mis. "alat-laboratorium". */
-  slug: string;
-  /** Nama tampilan, mis. "Alat Laboratorium". */
-  label: string;
-  href: string;
-  count: number;
-  /** Urut dari jumlah produk terbanyak. `slug` = nilai parameter URL `subkategori`. */
-  subcategories: Array<{ name: string; slug: string; count: number; href: string }>;
-};
-
 /** Urutkan teks mengikuti aturan alfabet Indonesia. */
 export const sortID = (values: string[]) => [...values].sort((a, b) => a.localeCompare(b, "id"));
-
-/** Bidang penggunaan unik dari seluruh katalog (opsi filter "Aplikasi"). */
-export function applicationOptionsOf(items: readonly Pick<Product, "applications">[]) {
-  return sortID([...new Set(items.flatMap((item) => item.applications ?? []))]);
-}
 
 /* ==========================================================================
    URUTAN KATALOG
@@ -157,8 +166,8 @@ function mulberry32(seed: number) {
 }
 
 /**
- * Urutan katalog: acak, TETAPI tiga produk teratas selalu mewakili tiga
- * kategori utama secara berurutan - Reagen, Alat Lab, lalu Alat Kesehatan.
+ * Urutan katalog: acak, TETAPI produk teratas selalu mewakili kategori utama
+ * secara berurutan - Reagen lalu Alat Lab.
  *
  * Wakil tiap kategori diambil dari produk `featured: true` lebih dahulu; bila
  * tidak ada yang ditandai, produk mana pun dari kategori itu dipakai. Jadi
@@ -240,7 +249,7 @@ export function buildSearchIndex(items: readonly CatalogItem[]): CatalogSearchIn
 }
 
 export const catalogSortOptions = [
-  { id: "katalog", label: "Urutan katalog" },
+  { id: "katalog", label: "Urutan bawaan" },
   { id: "nama-asc", label: "Nama A - Z" },
   { id: "nama-desc", label: "Nama Z - A" },
   { id: "harga-asc", label: "Harga terendah" },
@@ -256,13 +265,11 @@ export function sortOptionsFor(facets: Pick<CatalogFacets, "hasPublicPrices">) {
   );
 }
 
+/** Pilihan pengunjung di dalam satu halaman kategori (kategori bukan filter). */
 export type CatalogCriteria = {
   query: string;
-  categories: string[];
-  subcategories: string[];
   brands: string[];
   types: string[];
-  applications: string[];
   availabilities: string[];
   sort: CatalogSortId;
 };
@@ -279,21 +286,12 @@ export function filterCatalog<T extends CatalogItem>(
     normalized: variant,
     compact: compactText(variant),
   }));
-  const { categories, subcategories, brands, types, applications, availabilities, sort } =
-    criteria;
+  const { brands, types, availabilities, sort } = criteria;
 
   const result = catalog.filter((product) => {
-    if (categories.length > 0 && !categories.includes(product.category)) return false;
-    if (subcategories.length > 0 && !subcategories.includes(product.subcategory)) return false;
     if (brands.length > 0 && !brands.includes(product.brand)) return false;
     if (types.length > 0 && !types.includes(product.productType)) return false;
     if (availabilities.length > 0 && !availabilities.includes(product.availability)) return false;
-    if (
-      applications.length > 0 &&
-      !(product.applications ?? []).some((item) => applications.includes(item))
-    ) {
-      return false;
-    }
 
     if (needle === "") return true;
 
@@ -323,14 +321,4 @@ export function filterCatalog<T extends CatalogItem>(
   });
 
   return sorted;
-}
-
-/** Subkategori yang tersedia untuk kategori terpilih (semua bila tidak ada). */
-export function subcategoriesFor(facets: CatalogFacets, categories: readonly string[]) {
-  return facets.subcategories
-    .filter(
-      (option) =>
-        categories.length === 0 || option.categories.some((category) => categories.includes(category)),
-    )
-    .map((option) => option.name);
 }

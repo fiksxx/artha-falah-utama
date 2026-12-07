@@ -3,12 +3,12 @@ import { Suspense } from "react";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { ContactInfo, MapEmbed } from "@/components/sections/ContactInfo";
 import { PageHero } from "@/components/sections/PageHero";
-import { Button } from "@/components/ui/Button";
+import { Button, buttonClasses } from "@/components/ui/Button";
 import { Section, SectionHeading } from "@/components/ui/Section";
-import { WhatsappIcon } from "@/components/ui/icons";
+import { MapPinIcon, WhatsappIcon } from "@/components/ui/icons";
 import { CONTACT_FORM_ANCHOR } from "@/lib/quote";
 import { createPageMetadata, jsonLdScript, pageJsonLd } from "@/lib/seo";
-import { siteConfig } from "@/lib/site";
+import { officeLocations, siteConfig } from "@/lib/site";
 
 /** Dipakai meta description dan JSON-LD halaman agar keduanya selalu sama. */
 const PAGE_DESCRIPTION =
@@ -78,10 +78,34 @@ export default function ContactPage() {
         </div>
       </Section>
 
+      {/* Lokasi kantor (Des 2026): kartu kantor pusat & cabang Bandung, masing-
+          masing dengan tautan Google Maps (cabang: pencarian berdasarkan teks
+          alamat, tanpa koordinat perkiraan) + peta tersemat kantor pusat. */}
       <Section tone="muted" width="wide" spacing="sm">
         <SectionHeading title="Lokasi kantor" />
-        <div className="mt-8">
-          <MapEmbed />
+        <div className="mt-8 grid gap-6 lg:grid-cols-12 lg:items-start">
+          <ul className="grid gap-4 sm:grid-cols-2 lg:col-span-4 lg:grid-cols-1">
+            {officeLocations.map((office) => (
+              <li key={office.id} className="rounded-xl border border-line bg-surface p-5">
+                <p className="text-base font-semibold text-brand-900">{office.label}</p>
+                <p className="mt-1 text-sm leading-relaxed text-ink-muted">{office.area}</p>
+                <a
+                  href={office.mapsLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonClasses("secondary", "md", "mt-4")}
+                >
+                  <MapPinIcon aria-hidden="true" width={18} height={18} />
+                  Buka di Google Maps
+                  <span className="sr-only">: {office.label} (tab baru)</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <figure className="lg:col-span-8">
+            <MapEmbed />
+            <figcaption className="mt-2 text-sm text-ink-muted">Peta: Kantor Pusat Parepare</figcaption>
+          </figure>
         </div>
       </Section>
     </>

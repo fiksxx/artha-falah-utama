@@ -1,6 +1,6 @@
 # CV Artha Falah Utama — Company Profile Website
 
-Website company profile 4 halaman untuk **CV Artha Falah Utama**, distributor alat dan bahan laboratorium melalui lini bisnis **Artha Labs** (reagen, alat lab, alat kesehatan).
+Website company profile 4 halaman untuk **CV Artha Falah Utama**, distributor alat dan bahan laboratorium melalui lini bisnis **Artha Labs** (reagen dan alat laboratorium).
 
 Struktur kode sudah final. Data produk, brand, kegiatan, dan informasi kontak masih berisi
 placeholder yang ditandai komentar `TODO: ganti dengan konten asli` — tinggal diganti dengan data asli.
@@ -183,7 +183,8 @@ Semua kombinasi teks/latar minimal 4.5:1 (WCAG AA): teks putih di atas `brand-70
 | --- | --- |
 | `/artha-labs` | Katalog (satu-satunya pusat penelusuran produk): brand marquee, search real-time, filter kategori, subkategori, brand, jenis, aplikasi, ketersediaan, grid product card |
 | `/artha-labs?kategori=<slug>&subkategori=<slug>&brand=<slug>#katalog` | Katalog yang langsung tersaring (canonical tetap `/artha-labs`) |
-| `/alat-laboratorium`, `/reagen`, `/alat-kesehatan` | Landing page kategori (SEO) - langsung menampilkan produk, paginasi `/halaman/<n>` |
+| `/alat-laboratorium`, `/reagen` | Landing page kategori (SEO) - langsung menampilkan produk, paginasi `/halaman/<n>` |
+| `/alat-kesehatan/...` | **Dihapus Desember 2026.** 301 ke pengganti relevan (`next.config.mjs`) atau 410 Gone (`src/middleware.ts`). Inventaris: `docs/archive/alat-kesehatan-2026-12/` |
 | `/<kategori>/<subkategori-atau-jenis>` | Landing page subkategori (mis. `/alat-laboratorium/sentrifugasi`) dan jenis produk terkurasi (mis. `/alat-laboratorium/autoclave`) |
 | `/brand`, `/brand/<brand>` | Daftar brand dan landing page per brand |
 | `/artha-labs/[slug]` | Halaman detail produk (dibuat otomatis dari data, `generateStaticParams`) |
@@ -439,7 +440,7 @@ Ringkasan teknis. Panduan langkah demi langkah untuk pengelola konten ada di
   mengambil seed sesi dari `sessionStorage`. Filter diterapkan SETELAH urutan
   dibentuk, sehingga posisi produk tidak bergeser saat difilter atau saat
   batch berikutnya dimuat.
-- **Tiga kartu teratas** dipaksa mewakili Reagen, Alat Lab, dan Alat Kesehatan;
+- **Dua kartu teratas** dipaksa mewakili Reagen dan Alat Lab;
   wakilnya diambil dari produk `featured: true` lebih dahulu.
 
 ### Kategori & subkategori: filter katalog + landing page SEO

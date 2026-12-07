@@ -23,7 +23,7 @@ export type Brand = {
   website?: string;
 };
 
-export type ProductCategory = "Reagen" | "Alat Lab" | "Alat Kesehatan";
+export type ProductCategory = "Reagen" | "Alat Lab";
 
 /**
  * Status ketersediaan produk - dipakai filter "Ketersediaan" di katalog.

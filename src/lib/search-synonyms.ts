@@ -9,7 +9,7 @@
  * pengunjung memuat salah satu istilah (utuh, bukan potongan kata), pencarian
  * juga mencoba istilah lain dalam kelompok itu.
  *
- * Hanya memengaruhi pencarian di /artha-labs (di browser). Tidak menambah teks
+ * Hanya memengaruhi pencarian di halaman kategori (di browser). Tidak menambah teks
  * di halaman mana pun, tidak memengaruhi metadata atau indeks Google.
  *
  * Daftar disusun dari uji pencarian 30 Nov 2026: kata kunci berikut sebelumnya

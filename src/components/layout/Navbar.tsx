@@ -20,7 +20,7 @@ const matchesPath = (pathname: string, href: string) =>
 /**
  * Aktif bila path persis sama; untuk sub-path (mis. /activity/xxx) tetap aktif.
  * `sectionPaths` = path tambahan yang termasuk bagian menu itu (mis. landing
- * page kategori & brand termasuk menu katalog "/artha-labs").
+ * page kategori, brand, & produk termasuk menu katalog "Arthalabs").
  */
 function isActivePath(pathname: string, href: string, sectionPaths: Record<string, string[]>) {
   if (href === "/") return pathname === "/";
@@ -30,8 +30,20 @@ function isActivePath(pathname: string, href: string, sectionPaths: Record<strin
   );
 }
 
-export function Navbar({ sectionPaths = {} }: { sectionPaths?: Record<string, string[]> }) {
+export function Navbar({
+  sectionPaths = {},
+  fullWidthPaths = [],
+}: {
+  sectionPaths?: Record<string, string[]>;
+  /**
+   * Halaman yang kontennya memakai Container "full" (katalog per kategori,
+   * Des 2026). Di halaman itu isi navbar ikut melebar agar logo sejajar
+   * dengan breadcrumb & katalog di layar lebar.
+   */
+  fullWidthPaths?: string[];
+}) {
   const pathname = usePathname();
+  const containerWidth = fullWidthPaths.some((path) => matchesPath(pathname, path)) ? "full" : "wide";
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -79,7 +91,7 @@ export function Navbar({ sectionPaths = {} }: { sectionPaths?: Record<string, st
         isScrolled && "shadow-nav",
       )}
     >
-      <Container width="wide">
+      <Container width={containerWidth}>
         <nav
           aria-label="Navigasi utama"
           className="flex h-[var(--nav-height)] items-center justify-between gap-4"
@@ -153,7 +165,7 @@ export function Navbar({ sectionPaths = {} }: { sectionPaths?: Record<string, st
             transition={{ duration: DURATION.fast, ease: EASE_SMOOTH }}
             className="overflow-hidden border-t border-line bg-surface lg:hidden"
           >
-            <Container width="wide" className="py-4">
+            <Container width={containerWidth} className="py-4">
               <ul className="flex flex-col gap-1">
                 {navItems.map((item) => {
                   const active = isActivePath(pathname, item.href, sectionPaths);

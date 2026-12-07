@@ -70,7 +70,7 @@ export function ArticleCatalogLinks({
       </div>
 
       {products.length > 0 ? (
-        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid-cards mt-8 [--card-min:16rem]">
           {products.map((product) => (
             <li key={product.id} className="h-full">
               <ProductCard product={product} />

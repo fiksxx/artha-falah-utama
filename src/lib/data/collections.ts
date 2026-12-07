@@ -1,4 +1,4 @@
-import { CATALOG_PATH, catalogHref } from "@/lib/catalog";
+import type { CatalogFacets, CollectionScope } from "@/lib/catalog";
 import {
   categoryHref,
   categoryPages,
@@ -9,6 +9,7 @@ import {
   type SubcategoryEntry,
 } from "@/lib/data/category-pages";
 import { productBrands, products } from "@/lib/data/products";
+import { publicPrice } from "@/lib/pricing";
 import { slugify } from "@/lib/utils";
 import type { Product } from "@/types";
 
@@ -26,9 +27,13 @@ import type { Product } from "@/types";
  *
  * Halaman-halaman ini BUKAN halaman perantara: setiap halaman langsung
  * menampilkan kartu produk (komponen ProductCard yang sama dengan katalog),
- * dengan paginasi berupa tautan asli yang bisa dirayapi. Katalog interaktif
- * /artha-labs (pencarian + filter) tetap menjadi pusat penelusuran; setiap
- * landing page menautkannya lewat tombol "Saring di katalog".
+ * dengan paginasi berupa tautan asli yang bisa dirayapi.
+ *
+ * Desember 2026 (revisi 4 Des): TIDAK ADA LAGI katalog gabungan "semua
+ * produk". /artha-labs dialihkan permanen ke /alat-laboratorium (lihat
+ * middleware.ts). Kategori = navigasi antar-halaman ini; pencarian & filter
+ * (Brand, Jenis Produk, Ketersediaan) bekerja DI DALAM setiap halaman koleksi,
+ * hanya pada produk dalam `scope` koleksi tersebut (CollectionCatalog.tsx).
  *
  * Semua daftar, jumlah, dan nama brand dihitung dari lib/data/products.ts,
  * jadi menambah produk otomatis menambah produk di landing page, paginasi,
@@ -84,8 +89,12 @@ export type Collection = {
   category?: CategoryPage;
   /** Subkategori induk (subkategori, jenis). */
   subcategory?: SubcategoryEntry;
-  /** Katalog interaktif yang sudah tersaring ke koleksi ini. */
-  catalogHref: string;
+  /**
+   * Cakupan produk koleksi ini dalam bentuk yang bisa dikirim ke browser.
+   * Filter di halaman (Brand, Jenis Produk, Ketersediaan) hanya menyaring
+   * produk di dalam cakupan ini - tidak pernah produk kategori lain.
+   */
+  scope: CollectionScope;
   /** false = noindex,follow dan tidak masuk sitemap. */
   indexable: boolean;
 };
@@ -117,14 +126,9 @@ export const TYPE_COLLECTIONS: TypeCollectionSeed[] = [
     category: "Alat Lab",
     productTypes: [
       "Vertical Autoclave",
-      "Horizontal Autoclave",
-      "Horizontal Pulse Vacuum Autoclave",
       "Portable Autoclave",
       "Benchtop Class B Autoclave",
       "Benchtop Class N Autoclave",
-      "Class B Autoclave",
-      "Vertical Class B Autoclave",
-      "Biosafety Autoclave",
       "Cassette Autoclave",
     ],
     intro:
@@ -267,7 +271,6 @@ export const TYPE_COLLECTIONS: TypeCollectionSeed[] = [
       "Pocket pH Tester",
       "Benchtop pH/Ion Meter",
       "Portable pH/Ion Meter",
-      "Wireless pH Tester",
     ],
     intro:
       "pH meter mengukur keasaman atau kebasaan larutan dengan elektroda. Pilihan meliputi model benchtop, portable, dan pocket tester, termasuk pH/ion meter.",
@@ -280,7 +283,6 @@ export const TYPE_COLLECTIONS: TypeCollectionSeed[] = [
       "Benchtop Conductivity Meter",
       "Portable Conductivity Meter",
       "Pocket Conductivity Tester",
-      "Wireless Conductivity Tester",
     ],
     intro:
       "Conductivity meter mengukur daya hantar listrik larutan, yang berkaitan dengan kadar ion terlarut, untuk uji kualitas air dan larutan.",
@@ -399,20 +401,19 @@ const SUBCATEGORY_HEADING: Record<string, string> = {
   "Pemurnian Air": "Sistem Pemurnian Air Laboratorium",
   "Alat Timbang": "Timbangan Laboratorium",
   "Pendinginan & Penyimpanan": "Kulkas & Freezer Laboratorium",
+  "Instrumen Laboratorium Klinik": "Analyzer & Instrumen Laboratorium Klinik",
 };
 
 /** H1 kategori (kunci = slug kategori). */
 const CATEGORY_HEADING: Record<string, string> = {
   "alat-laboratorium": "Alat Laboratorium",
   reagen: "Reagen & Bahan Kimia Laboratorium",
-  "alat-kesehatan": "Alat Kesehatan",
 };
 
 /** Kata kategori untuk judul halaman brand (kunci = nama kategori di data). */
 const CATEGORY_WORD: Record<Product["category"], string> = {
   "Alat Lab": "Alat Laboratorium",
   Reagen: "Reagen",
-  "Alat Kesehatan": "Alat Kesehatan",
 };
 
 /* ==========================================================================
@@ -534,7 +535,7 @@ function buildCategoryCollections(): Collection[] {
       intro: [page.intro, summarySentence(page.products, "produk")],
       products: interleaveByBrand(page.products),
       category: page,
-      catalogHref: catalogHref({ categorySlug: page.slug }),
+      scope: { category: page.category },
       indexable: page.products.length >= MIN_INDEXABLE_PRODUCTS,
     };
   });
@@ -557,7 +558,7 @@ function buildSubcategoryCollections(): Collection[] {
         products: interleaveByBrand(entry.products),
         category: page,
         subcategory: entry,
-        catalogHref: catalogHref({ categorySlug: page.slug, subcategorySlug: entry.slug }),
+        scope: { category: page.category, subcategory: entry.name },
         indexable: entry.products.length >= MIN_INDEXABLE_PRODUCTS,
       };
     }),
@@ -594,10 +595,7 @@ function buildTypeCollections(): Collection[] {
         products: interleaveByBrand(items),
         category: page,
         subcategory,
-        catalogHref: catalogHref({
-          categorySlug: page.slug,
-          subcategorySlug: subcategory?.slug,
-        }),
+        scope: { category: seed.category, productTypes: seed.productTypes },
         indexable: items.length >= MIN_INDEXABLE_PRODUCTS,
       },
     ];
@@ -645,7 +643,7 @@ function buildBrandCollections(): Collection[] {
         `Katalog ${brand.name} di Artha Labs memuat ${formatCount(items.length)} produk dalam kategori ${word.toLowerCase()}, antara lain ${joinIndonesian(topSubcategories.slice(0, 4))}. Halaman produk mencantumkan model, spesifikasi teknis, dan dokumen pendukung bila tersedia.`,
       ],
       products: interleaveByBrand(items),
-      catalogHref: catalogHref({ brandSlug: brandSlug(brand.name) }),
+      scope: { brand: brand.name },
       indexable: items.length >= MIN_INDEXABLE_PRODUCTS,
     };
   });
@@ -733,48 +731,16 @@ export function refinementsOf(collection: Collection): Collection[] {
   return [];
 }
 
-/** Rincian subkategori produk sebuah brand (untuk tautan katalog tersaring). */
-export function brandSubcategoryLinks(collection: Collection) {
-  if (collection.kind !== "brand") return [];
-  const map = new Map<string, { label: string; count: number; href: string }>();
-  collection.products.forEach((product) => {
-    const page = categoryPages.find((item) => item.category === product.category);
-    const entry = page?.subcategories.find((item) => item.name === product.subcategory);
-    if (!page || !entry) return;
-    const key = `${page.slug}/${entry.slug}`;
-    const current = map.get(key);
-    if (current) current.count += 1;
-    else
-      map.set(key, {
-        label: entry.name,
-        count: 1,
-        href: catalogHref({
-          categorySlug: page.slug,
-          subcategorySlug: entry.slug,
-          brandSlug: collection.slug,
-        }),
-      });
-  });
-  return [...map.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, "id"));
-}
-
 /**
- * Brand yang ada di sebuah kategori/subkategori beserta tautan katalog yang
- * tersaring ke brand itu. Tidak untuk koleksi jenis produk: katalog tidak
- * punya filter jenis lewat URL, sehingga jumlahnya tidak akan cocok.
+ * Pilihan filter untuk satu koleksi - dihitung dari produk koleksi itu saja,
+ * jadi filter tidak pernah menawarkan brand/jenis dari kategori lain.
  */
-export function brandLinksWithin(collection: Collection) {
-  if (collection.kind !== "category" && collection.kind !== "subcategory") return [];
-  return brandsByCount(collection.products).map((name) => ({
-    label: name,
-    count: collection.products.filter((product) => product.brand === name).length,
-    href: catalogHref({
-      categorySlug: collection.category?.slug,
-      subcategorySlug: collection.kind === "category" ? undefined : collection.subcategory?.slug,
-      brandSlug: brandSlug(name),
-    }),
-  }));
+export function collectionFacets(collection: Collection): CatalogFacets {
+  const sorted = (values: Iterable<string>) => [...new Set(values)].sort((a, b) => a.localeCompare(b, "id"));
+  return {
+    brands: brandsByCount(collection.products),
+    types: sorted(collection.products.map((product) => product.productType)),
+    availabilities: sorted(collection.products.map((product) => product.availability)),
+    hasPublicPrices: collection.products.some((product) => publicPrice(product.price) !== null),
+  };
 }
-
-/** Path katalog interaktif (dipakai tautan "Saring di katalog"). */
-export { CATALOG_PATH };

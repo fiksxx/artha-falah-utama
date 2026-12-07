@@ -2,10 +2,11 @@ import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Instrument_Sans } from "next/font/google";
 
 import { Analytics } from "@/components/analytics/Analytics";
+import { FloatingWhatsapp } from "@/components/layout/FloatingWhatsapp";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
-import { BRAND_INDEX_PATH, categoryCollections } from "@/lib/data/collections";
+import { BRAND_INDEX_PATH, brandCollections, categoryCollections } from "@/lib/data/collections";
 import { HOME_DESCRIPTION, HOME_TITLE, TITLE_TEMPLATE, jsonLdScript, organizationJsonLd } from "@/lib/seo";
 import { googleSiteVerification, siteConfig } from "@/lib/site";
 
@@ -85,21 +86,40 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
+/**
+ * Halaman katalog per kategori & brand (termasuk subkategori, jenis, dan
+ * paginasinya) memakai Container "full"; navbar & footer ikut melebar di sana.
+ */
+const fullWidthPaths = [
+  ...categoryCollections.map((item) => item.path),
+  ...brandCollections.map((item) => item.path),
+];
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id" className={`${fontSans.variable} ${fontMono.variable}`}>
       <body className="flex min-h-screen flex-col font-sans">
         <SkipLink />
-        {/* Landing page kategori & brand termasuk menu katalog "Arthalabs". */}
+        {/* Semua halaman kategori, brand, dan detail produk (/artha-labs/<slug>)
+            termasuk menu katalog "Arthalabs". */}
         <Navbar
           sectionPaths={{
-            "/artha-labs": [...categoryCollections.map((item) => item.path), BRAND_INDEX_PATH],
+            "/alat-laboratorium": [
+              ...categoryCollections.map((item) => item.path),
+              BRAND_INDEX_PATH,
+              "/artha-labs",
+            ],
           }}
+          fullWidthPaths={fullWidthPaths}
         />
         <main id="main" className="flex-1">
           {children}
         </main>
-        <Footer />
+        <Footer fullWidthPaths={fullWidthPaths} />
+
+        {/* Tombol WhatsApp mengambang (satu untuk seluruh situs). Di luar
+            template.tsx agar posisinya tidak ikut animasi pindah halaman. */}
+        <FloatingWhatsapp whatsappNumber={siteConfig.contact.whatsappNumber} />
 
         {/* Structured data organisasi untuk SEO */}
         <script

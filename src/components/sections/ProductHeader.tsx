@@ -5,6 +5,7 @@ import { Container } from "@/components/layout/Container";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { Button } from "@/components/ui/Button";
 import { ArrowLeftIcon, DownloadIcon, MailIcon } from "@/components/ui/icons";
+import { CATALOG_PATH } from "@/lib/catalog";
 import { getProductCategoryTrail } from "@/lib/data/category-pages";
 import {
   brandCollectionPath,
@@ -57,13 +58,13 @@ export function ProductHeader({ product }: { product: Product }) {
   return (
     <section className="border-b border-line bg-surface">
       <Container width="wide" className="py-8 lg:py-12">
-        {/* Breadcrumb: Beranda / Artha Labs / Kategori / Subkategori / Produk.
+        {/* Breadcrumb: Beranda / Kategori / Subkategori / Produk (Des 2026: tanpa
+            "Artha Labs" karena katalog gabungan /artha-labs sudah dialihkan).
             Kategori & subkategori menuju landing page-nya (lib/data/collections.ts),
             yang langsung menampilkan produk. */}
         <Breadcrumb
           items={[
             { label: "Beranda", href: "/" },
-            { label: "Artha Labs", href: "/artha-labs" },
             ...(trail.category
               ? [{ label: trail.category.label, href: categoryCollectionPath(trail.category.slug) }]
               : []),
@@ -80,11 +81,17 @@ export function ProductHeader({ product }: { product: Product }) {
         />
 
         <Link
-          href="/artha-labs#katalog"
+          href={
+            trail.category && trail.subcategory
+              ? subcategoryCollectionPath(trail.category.slug, trail.subcategory.slug)
+              : trail.category
+                ? categoryCollectionPath(trail.category.slug)
+                : CATALOG_PATH
+          }
           className="mt-3 inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-brand-700 transition-colors duration-200 hover:text-brand-600"
         >
           <ArrowLeftIcon aria-hidden="true" />
-          Kembali ke Artha Labs
+          Kembali ke {trail.subcategory?.name ?? trail.category?.label ?? "katalog"}
         </Link>
 
         <div className="mt-4 grid items-start gap-8 lg:grid-cols-12 lg:gap-14">
@@ -160,7 +167,7 @@ export function ProductHeader({ product }: { product: Product }) {
                   Download Brochure
                 </Button>
               ) : (
-                <Button href="/artha-labs#katalog" variant="secondary" size="lg">
+                <Button href={trail.category ? categoryCollectionPath(trail.category.slug) : CATALOG_PATH} variant="secondary" size="lg">
                   Lihat Katalog
                 </Button>
               )}

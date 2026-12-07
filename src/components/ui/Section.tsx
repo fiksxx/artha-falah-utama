@@ -10,7 +10,7 @@ type SectionProps = {
   containerClassName?: string;
   /** Latar section. `soft` = gradien halus putih -> off-white kehijauan. */
   tone?: "default" | "muted" | "soft" | "brand";
-  width?: "default" | "narrow" | "wide";
+  width?: "default" | "narrow" | "wide" | "full";
   /** Padding vertikal. */
   spacing?: "sm" | "md" | "lg";
 };

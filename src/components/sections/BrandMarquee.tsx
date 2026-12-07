@@ -49,19 +49,39 @@ export function BrandMarquee({
 }: BrandMarqueeProps) {
   /** Nama brand -> path landing page (hanya brand yang punya produk). */
   const brandPaths = new Map(brandCollections.map((collection) => [collection.label, collection.path]));
+  /**
+   * Desember 2026: hanya brand yang benar-benar memiliki produk di katalog.
+   * Logo brand lain di lib/data/brands.ts (belum ada produknya) tidak tampil.
+   */
+  const catalogBrands = brands.filter((brand) => brandPaths.has(brand.name));
+  /**
+   * Satu grup harus lebih lebar dari layar terlebar agar putaran tetap mulus.
+   * Dengan sedikit brand, daftar diulang di dalam grup; salinan ulangan
+   * diperlakukan sebagai dekoratif (aria-hidden, tidak bisa difokus).
+   */
+  const MIN_LOGOS_PER_GROUP = 14;
+  const repeats = Math.max(1, Math.ceil(MIN_LOGOS_PER_GROUP / Math.max(1, catalogBrands.length)));
+  const sequence = Array.from({ length: repeats }, (_, copy) =>
+    catalogBrands.map((brand) => ({ brand, copy })),
+  ).flat();
 
   const group = (hidden = false) => (
     <ul
       className="flex shrink-0 items-center gap-10 pr-10 sm:gap-14 sm:pr-14"
       aria-hidden={hidden || undefined}
     >
-      {brands.map((brand) => (
-        <li key={`${hidden ? "dup-" : ""}${brand.id}`} className="shrink-0">
+      {sequence.map(({ brand, copy }) => (
+        <li
+          key={`${hidden ? "dup-" : ""}${copy}-${brand.id}`}
+          className="shrink-0"
+          aria-hidden={!hidden && copy > 0 ? true : undefined}
+        >
           {(() => {
+            const decorative = hidden || copy > 0;
             const logo = (
               <Image
                 src={brand.logo}
-                alt={hidden ? "" : `Logo ${brand.name}`}
+                alt={decorative ? "" : `Logo ${brand.name}`}
                 width={320}
                 height={160}
                 sizes="160px"
@@ -75,8 +95,8 @@ export function BrandMarquee({
             return (
               <Link
                 href={path}
-                tabIndex={hidden ? -1 : undefined}
-                aria-label={hidden ? undefined : `Produk ${brand.name}`}
+                tabIndex={decorative ? -1 : undefined}
+                aria-label={decorative ? undefined : `Produk ${brand.name}`}
                 className="block rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
               >
                 {logo}
@@ -90,7 +110,10 @@ export function BrandMarquee({
 
   return (
     <section
-      className={cn("border-b border-line bg-surface-muted py-7 lg:py-8", className)}
+      // 7 Des 2026 (revisi X): latar putih (sebelumnya abu-abu muda + garis bawah)
+      // dan jarak atas-bawah lebih rapat, menyatu dengan hero dan kartu kategori
+      // tanpa garis batas. (Komponen ini hanya dipakai di Beranda.)
+      className={cn("bg-surface pb-4 pt-5 lg:pb-5 lg:pt-6", className)}
       aria-labelledby={headingId}
     >
       <Container width="wide">

@@ -3,7 +3,8 @@ import Link from "next/link";
 import { LoopCarousel } from "@/components/sections/LoopCarousel";
 import { ProductCard } from "@/components/sections/ProductCard";
 import { Section, SectionHeading } from "@/components/ui/Section";
-import { catalogTotal, getInitialCatalogItems } from "@/lib/data/catalog-index";
+import { CATALOG_PATH } from "@/lib/catalog";
+import { getInitialCatalogItems } from "@/lib/data/catalog-index";
 
 /** Jumlah produk yang dirotasi di beranda (4 terlihat sekaligus di desktop). */
 const ROW_SIZE = 8;
@@ -14,9 +15,9 @@ const INTERVAL_MS = 3000;
 /**
  * Beranda - cuplikan katalog (Tahap R2).
  *
- * Menampilkan beberapa produk PERTAMA dari urutan katalog yang sama dengan
- * halaman /artha-labs (getInitialCatalogItems), jadi tidak ada daftar "produk
- * unggulan" tersendiri yang harus dirawat. Memakai ProductCard yang sama.
+ * Menampilkan beberapa produk PERTAMA dari urutan katalog (getInitialCatalogItems:
+ * wakil Reagen & Alat Lab lebih dulu), jadi tidak ada daftar "produk unggulan"
+ * tersendiri yang harus dirawat. Memakai ProductCard yang sama.
  *
  * Tahap M4: deretan bergeser otomatis (LoopCarousel, pola "loop"). Carousel
  * berhenti saat kursor/fokus di atasnya dan menjadi deretan gulir manual bagi
@@ -29,12 +30,12 @@ export function HomeCatalogRow() {
   return (
     <Section id="dari-katalog" tone="muted" spacing="md" width="wide" className="border-y border-line">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <SectionHeading title="Dari katalog " />
+        <SectionHeading title="Produk dari katalog" />
         <Link
-          href="/artha-labs"
+          href={CATALOG_PATH}
           className="inline-flex min-h-[44px] shrink-0 items-center self-start text-base font-semibold text-brand-700 underline-offset-4 transition-colors duration-200 hover:text-brand-600 hover:underline sm:self-auto"
         >
-          Lihat semua {catalogTotal} produk
+          Lihat katalog alat laboratorium
         </Link>
       </div>
 

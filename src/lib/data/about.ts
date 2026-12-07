@@ -11,8 +11,8 @@ export const quickNavCards: QuickNavCard[] = [
   {
     id: "nav-artha-labs",
     title: "Artha Labs",
-    href: "/artha-labs",
-    description: "Katalog reagen, alat laboratorium, dan alat kesehatan yang kami sediakan.",
+    href: "/alat-laboratorium",
+    description: "Katalog reagen dan alat laboratorium yang kami sediakan.",
     icon: "tools",
   },
   {
@@ -32,14 +32,15 @@ export const quickNavCards: QuickNavCard[] = [
 ];
 
 /**
- * LINI BISNIS & CAKUPAN PRODUK (section "Jual Reagen, Alat Laboratorium, dan Alat Kesehatan").
+ * LINI BISNIS & CAKUPAN PRODUK (section "Jual Reagen dan Alat Laboratorium").
  *
  * Section ini berbentuk blok editorial yang panjang ke bawah: satu blok = satu gambar +
  * satu kelompok teks, dan posisi gambar bergantian kiri/kanan sesuai urutan array.
  * Menambah atau mengurangi blok cukup dengan menyunting `businessBlocks`.
  *
- * Fokus isi: kebutuhan laboratorium (reagen, bahan habis pakai, alat, instrumen, dan
- * alat kesehatan yang relevan) untuk penelitian, pendidikan, pengujian, dan operasional.
+ * Fokus isi: kebutuhan laboratorium (reagen, bahan habis pakai, alat, dan instrumen)
+ * untuk penelitian, pendidikan, pengujian, dan operasional. Sejak Desember 2026 Artha
+ * Labs hanya berfokus pada Reagen dan Alat Laboratorium (bukan alat kesehatan).
  * Sektor industri lain tidak dijadikan fokus. Aturan isi: tanpa klaim yang tidak dapat
  * dibuktikan ("terbaik", "terlengkap", "nomor satu", dan sejenisnya).
  */
@@ -78,7 +79,7 @@ export const businessBlocks: BusinessBlock[] = [
       "Reagen dan bahan kimia laboratorium.",
       "Bahan habis pakai (consumable) untuk kegiatan rutin.",
       "Alat, instrumen, dan peralatan laboratorium.",
-      "Alat kesehatan yang relevan dengan kebutuhan laboratorium.",
+      "Instrumen untuk laboratorium klinik dan laboratorium pengujian.",
     ],
     columns: 1,
     image: { src: "/images/artha-labs-hero.png", alt: "Fasilitas dan produk Artha Labs" },
@@ -102,7 +103,7 @@ export const businessBlocks: BusinessBlock[] = [
     id: "block-alat",
     eyebrow: "Alat, instrumen, dan peralatan",
     title: "Peralatan untuk analisis, preparasi, dan operasional harian",
-    text: "Dari instrumen analitik sampai peralatan pendukung yang dipakai setiap hari. Kami juga menyediakan alat kesehatan yang relevan dengan kebutuhan laboratorium, misalnya untuk laboratorium klinik dan fasilitas kesehatan.",
+    text: "Dari instrumen analitik sampai peralatan pendukung yang dipakai setiap hari, termasuk analyzer untuk laboratorium klinik dan laboratorium veteriner.",
     points: [
       "Instrumen analitik dan spektroskopi",
       "Mikroskop",

@@ -6,7 +6,8 @@ import { collectionMetadata, missingCollectionMetadata, resolveCollectionPage } 
 import { categoryCollections } from "@/lib/data/collections";
 
 /**
- * Landing page kategori: /alat-laboratorium, /reagen, /alat-kesehatan.
+ * Landing page kategori: /alat-laboratorium, /reagen. (/alat-kesehatan dihapus
+ * Desember 2026 - dialihkan di next.config.mjs.)
  * Daftar kategori & isinya dari lib/data/collections.ts. Slug lain -> 404
  * (dynamicParams = false), sehingga segmen dinamis di root tidak menangkap
  * URL sembarang.
